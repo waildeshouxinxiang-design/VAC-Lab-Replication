@@ -12,4 +12,6 @@ Requires Python 3.11 or later and Tectonic with its LaTeX bundle cached or insta
 
 Candidate Python code (C01-C06 and L2C01-L3C06) was originally evaluated on Windows 11 using native AppContainer zero-capability tokens and suspended Job Objects (vaclab/windows_sandbox.py). The offline runner replays saved actions and recomputes check outcomes without model API calls. On Linux and macOS, candidate-code execution falls back to a timed subprocess without Windows AppContainer kernel confinement. Cross-platform reproduction has not been independently validated for this release.
 
-This public repository is a submission candidate. The included LICENSE does not grant an open-source license; publication details may change after peer review.
+## License
+
+Original source code, tests, and runtime configuration are licensed under the MIT License (LICENSE-CODE). Original research data, stimuli, metrics, manuscript, tables, figures, and documentation are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0; LICENSE-DATA). The ZIP archives contain both kinds of material; each file follows its category. Third-party material retains any separate license or notice.

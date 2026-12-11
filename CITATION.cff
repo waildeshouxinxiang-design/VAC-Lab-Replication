@@ -4,4 +4,5 @@ title: "VAC-Lab Replication Package RC1"
 type: software
 authors:
   - name: "Lei Wan"
+    orcid: "https://orcid.org/0009-0003-6151-1197"
 repository-code: "https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication"

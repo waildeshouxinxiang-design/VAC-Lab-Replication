@@ -3,6 +3,7 @@
 **To:** The Editors-in-Chief, *Empirical Software Engineering*  
 **From:** {author_name}, {affiliation}  
 **Corresponding email:** {email}  
+{orcid_header}
 **Subject:** Submission of “When Verifier Feedback Harms LLM-Based State Revision: Repair Suppression, Error Propagation, and Measurement Validity”
 
 Dear Editors-in-Chief,

@@ -1,1 +1,7 @@
-Copyright (c) 2026 Lei Wan. No public reuse, modification, or redistribution license is granted by this repository. Contact the rights holder for permissions.
+VAC-Lab Replication Package: dual license
+
+Copyright (c) 2026 Lei Wan.
+
+Original source code, tests, and runtime configuration: MIT License. See LICENSE-CODE.
+Original research data, stimuli, metrics, manuscript, tables, figures, and documentation: Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE-DATA and https://creativecommons.org/licenses/by/4.0/.
+ZIP archives contain both categories; the applicable license follows each contained file. Third-party material retains any separate terms.

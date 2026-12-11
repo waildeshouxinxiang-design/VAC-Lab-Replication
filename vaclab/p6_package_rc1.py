@@ -115,9 +115,13 @@ def build() -> dict:
         "On Linux and macOS, candidate-code execution falls back to a timed "
         "subprocess without Windows AppContainer kernel confinement. Cross-platform "
         "reproduction has not been independently validated for this release.\n\n"
-        "This public repository is a submission candidate. The included LICENSE "
-        "does not grant an open-source license; publication details may change "
-        "after peer review.\n",
+        "## License\n\n"
+        "Original source code, tests, and runtime configuration are licensed under "
+        "the MIT License (LICENSE-CODE). Original research data, stimuli, metrics, "
+        "manuscript, tables, figures, and documentation are licensed under Creative "
+        "Commons Attribution 4.0 International (CC BY 4.0; LICENSE-DATA). The ZIP "
+        "archives contain both kinds of material; each file follows its category. "
+        "Third-party material retains any separate license or notice.\n",
         encoding="utf-8")
     (p/"reproduce_offline.py").write_text(
         '"""Reproduce the RC1 submission from frozen records without model calls."""\n'
@@ -127,11 +131,23 @@ def build() -> dict:
         "ensure_ascii=False, sort_keys=True))\n",
         encoding="utf-8")
     (p/"LICENSE").write_text(
-        "Copyright (c) 2026 Lei Wan. No public reuse, modification, or redistribution "
-        "license is granted by this repository. Contact the rights holder for permissions.\n",
+        "VAC-Lab Replication Package: dual license\n\n"
+        "Copyright (c) 2026 Lei Wan.\n\n"
+        "Original source code, tests, and runtime configuration: MIT License. "
+        "See LICENSE-CODE.\n"
+        "Original research data, stimuli, metrics, manuscript, tables, figures, "
+        "and documentation: Creative Commons Attribution 4.0 International "
+        "(CC BY 4.0). See LICENSE-DATA and "
+        "https://creativecommons.org/licenses/by/4.0/.\n"
+        "ZIP archives contain both categories; the applicable license follows "
+        "each contained file. Third-party material retains any separate terms.\n",
         encoding="utf-8")
+    copy(ROOT/"protocol/licenses/MIT.txt", p/"LICENSE-CODE")
+    copy(ROOT/"protocol/licenses/CC-BY-4.0.txt", p/"LICENSE-DATA")
     citation_authors = "".join(
         "  - name: " + json.dumps(author["name"], ensure_ascii=False) + "\n"
+        + ("    orcid: " + json.dumps("https://orcid.org/" + author["orcid"])
+           + "\n" if author.get("orcid") else "")
         for author in metadata["authors"])
     (p/"CITATION.cff").write_text(
         'cff-version: 1.2.0\nmessage: "Citation metadata are for the '

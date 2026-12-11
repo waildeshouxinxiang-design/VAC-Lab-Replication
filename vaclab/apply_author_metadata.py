@@ -56,9 +56,24 @@ def load_metadata(root: Path) -> dict:
                 raise ValueError(f"Missing or placeholder author {field}")
         if not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+", author["email"]):
             raise ValueError(f"Invalid author email: {author['email']}")
-    for field in ("funding", "competing_interests"):
+        orcid = author.get("orcid", "")
+        if orcid:
+            if not re.fullmatch(r"\d{4}-\d{4}-\d{4}-[\dX]{4}", orcid):
+                raise ValueError(f"Invalid ORCID format: {orcid}")
+            digits = orcid.replace("-", "")
+            total = 0
+            for digit in digits[:15]:
+                total = (total + int(digit)) * 2
+            check_digit = (12 - total % 11) % 11
+            if digits[-1] != ("X" if check_digit == 10 else str(check_digit)):
+                raise ValueError(f"Invalid ORCID check digit: {orcid}")
+    for field in ("funding", "competing_interests", "author_contributions",
+                  "data_availability_url", "data_availability_statement",
+                  "ai_usage_disclosure"):
         if not isinstance(data.get(field), str) or not data[field].strip():
             raise ValueError(f"Missing metadata field: {field}")
+    if data["data_availability_url"] not in data["data_availability_statement"]:
+        raise ValueError("Data availability statement must contain the repository URL")
     return data
 
 
@@ -75,7 +90,11 @@ def render_tex(source: str, data: dict) -> str:
     author_lines = []
     for author in authors:
         affiliation_parts = author["affiliation"].split(", ")
-        if len(affiliation_parts) >= 3:
+        if len(affiliation_parts) >= 5:
+            affiliation_lines = [affiliation_parts[0], affiliation_parts[1],
+                                 ", ".join(affiliation_parts[2:4]),
+                                 ", ".join(affiliation_parts[4:])]
+        elif len(affiliation_parts) >= 3:
             affiliation_lines = [affiliation_parts[0], affiliation_parts[1],
                                  ", ".join(affiliation_parts[2:])]
         else:
@@ -83,45 +102,27 @@ def render_tex(source: str, data: dict) -> str:
         fields = [tex_escape(author["name"])] + [
             tex_escape(line) for line in affiliation_lines]
         if author["corresponding"]:
-            fields.append(r"\texttt{" + tex_escape(author["email"]) + "}")
+            fields.append("Corresponding author: " + r"\texttt{"
+                          + tex_escape(author["email"]) + "}")
+        if author.get("orcid"):
+            orcid = author["orcid"]
+            fields.append("ORCID: " + r"\href{https://orcid.org/" + orcid
+                          + "}{" + orcid + "}")
         author_lines.append(r"\\".join(fields))
     source = replace_one(source, r"^\\author\{[^\r\n]*\}",
                          r"\author{" + r"\and ".join(author_lines) + "}")
     source = replace_one(source, r"^\\date\{[^\r\n]*\}", r"\date{}")
-    availability = (
-        "The complete replication package---including frozen P2--P5 raw JSONL "
-        "trajectories, task suites, deterministic stimuli, original and predicate-isolated "
-        "evaluators, analysis and figure-generation scripts, and a one-command offline "
-        "reproduction runner---is provided as supplementary material for peer review "
-        r"(\texttt{VAC-Lab-Replication-RC1.zip}) and will be permanently archived "
-        "on Zenodo with a public DOI upon acceptance."
-    )
-    if data.get("data_availability_url"):
-        availability += (" The public repository is " + r"\url{"
-                         + data["data_availability_url"] + "}.")
-    contributions = (
-        ", ".join(tex_escape(author["name"]) for author in authors)
-        + ": Conceptualization, investigation, methodology, validation, "
-        "formal analysis, supervision, and writing--review and editing. "
-        "AI systems assisted in software implementation, statistical auditing, "
-        "and draft preparation as detailed in the AI usage disclosure."
-    )
-    ai_disclosure = (
-        "In accordance with Springer Nature's AI disclosure policy, generative AI "
-        "systems (GPT-6.2, Gemini, and GPT-6 Luna) were used as collaborative "
-        "research instruments in problem formulation, experimental harness "
-        "implementation, statistical auditing, and manuscript drafting. Experimental "
-        "trajectories, evaluator source, and statistical outputs are supplied for offline "
-        "inspection. The human author retains full responsibility for data integrity, "
-        "scientific claims, and the final submitted text."
-    )
+    before, url, after = data["data_availability_statement"].partition(
+        data["data_availability_url"])
+    availability = (tex_escape(before) + r"\url{" + url + "}"
+                    + tex_escape(after))
     declarations = (
         r"\section*{Declarations}" + "\n"
         + r"\textbf{Funding.} " + tex_escape(data["funding"]) + r"\par" + "\n"
         + r"\textbf{Competing interests.} " + tex_escape(data["competing_interests"]) + r"\par" + "\n"
-        + r"\textbf{Author contributions.} " + contributions + r"\par" + "\n"
+        + r"\textbf{Author contributions.} " + tex_escape(data["author_contributions"]) + r"\par" + "\n"
         + r"\textbf{Data and code availability.} " + availability + r"\par" + "\n"
-        + r"\textbf{AI usage disclosure.} " + ai_disclosure + "\n\n"
+        + r"\textbf{AI usage disclosure.} " + tex_escape(data["ai_usage_disclosure"]) + "\n\n"
     )
     source = replace_one(source,
                          r"\\section\*\{Declarations\}.*?(?=\\bibliographystyle\{plain\})",
@@ -131,6 +132,8 @@ def render_tex(source: str, data: dict) -> str:
 
 def render_cover(template: str, data: dict) -> str:
     author = next(item for item in data["authors"] if item["corresponding"])
+    orcid_header = ("**ORCID:** https://orcid.org/" + author["orcid"] + "  "
+                    if author.get("orcid") else "")
     repository_url = data.get("data_availability_url")
     repository_sentence = (
         f"The complete replication package is publicly available at {repository_url}."
@@ -139,6 +142,7 @@ def render_cover(template: str, data: dict) -> str:
     )
     return template.format(author_name=author["name"],
                            affiliation=author["affiliation"], email=author["email"],
+                           orcid_header=orcid_header,
                            repository_sentence=repository_sentence)
 
 
