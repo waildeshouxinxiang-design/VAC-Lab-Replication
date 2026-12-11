@@ -1,0 +1,9 @@
+{
+  "experiment": "G2",
+  "stimuli_sha256": "08927ccc212a7d69a86ee6406d54cd615bff9196948af86cdc87351fc5739d24",
+  "actors": {
+    "A1": "gpt-5.4-mini-2026-03-17",
+    "A2": "deepseek-flash"
+  },
+  "scheduled_actor_requests": 480
+}

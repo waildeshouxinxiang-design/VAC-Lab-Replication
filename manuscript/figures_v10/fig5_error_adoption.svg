@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="700" viewBox="0 0 1170 700">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="43" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="start">Mixed-validity feedback: attempted adoption and measured damage</text>
+<text x="42" y="70" fill="#596A79" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Figure 5 | Completed, executor-rejected, and no invalid proposal are mutually exclusive</text>
+<line x1="42" y1="83" x2="1128" y2="83" stroke="#EDF2F6" stroke-width="2"/>
+<text x="55" y="112" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="start">A. Branches: completed invalid / attempted but rejected / no invalid proposal</text>
+<text x="55" y="164" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">P4-E2 A1</text>
+<rect x="235" y="145" width="426.25" height="25" rx="0" fill="#C65643"/>
+<rect x="661.25" y="145" width="193.75" height="25" rx="0" fill="#D99A29"/>
+<rect x="855.0" y="145" width="0.0" height="25" rx="0" fill="#EDF2F6"/>
+<text x="895" y="165" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">11 / 5 / 0  (n=16)</text>
+<text x="55" y="236" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">P5-G3 A1</text>
+<rect x="235" y="217" width="180.83333333333334" height="25" rx="0" fill="#C65643"/>
+<rect x="415.83333333333337" y="217" width="0.0" height="25" rx="0" fill="#D99A29"/>
+<rect x="415.83333333333337" y="217" width="439.1666666666667" height="25" rx="0" fill="#EDF2F6"/>
+<text x="895" y="237" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">14 / 0 / 34  (n=48)</text>
+<text x="55" y="308" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">P4-E2 A2</text>
+<rect x="235" y="289" width="193.75" height="25" rx="0" fill="#C65643"/>
+<rect x="428.75" y="289" width="0.0" height="25" rx="0" fill="#D99A29"/>
+<rect x="428.75" y="289" width="426.25" height="25" rx="0" fill="#EDF2F6"/>
+<text x="895" y="309" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">5 / 0 / 11  (n=16)</text>
+<text x="55" y="380" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">P5-G3 A2</text>
+<rect x="235" y="361" width="0.0" height="25" rx="0" fill="#C65643"/>
+<rect x="235.0" y="361" width="0.0" height="25" rx="0" fill="#D99A29"/>
+<rect x="235.0" y="361" width="620.0" height="25" rx="0" fill="#EDF2F6"/>
+<text x="895" y="381" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">0 / 0 / 48  (n=48)</text>
+<rect x="60" y="457" width="18" height="18" rx="0" fill="#C65643"/>
+<text x="85" y="471" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">completed</text>
+<rect x="202" y="457" width="18" height="18" rx="0" fill="#D99A29"/>
+<text x="227" y="471" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">rejected</text>
+<rect x="350" y="457" width="18" height="18" rx="0" fill="#EDF2F6"/>
+<text x="375" y="471" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">no invalid proposal</text>
+<line x1="45" y1="495" x2="1125" y2="495" stroke="#EDF2F6" stroke-width="2"/>
+<text x="55" y="526" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="start">B. P5-G3 A1 F-Mixed damaged check groups (48 branches)</text>
+<text x="55" y="564" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Frozen original</text>
+<rect x="240" y="545" width="522" height="23" rx="0" fill="#C65643"/>
+<text x="775" y="562" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">D=58  (mean 1.208/branch)</text>
+<text x="55" y="604" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Audited predicates</text>
+<rect x="240" y="585" width="180" height="23" rx="0" fill="#2A9D8F"/>
+<text x="775" y="602" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">D=20  (mean 0.417/branch)</text>
+<text x="55" y="644" fill="#C65643" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">The 38-group difference is whole-task exception fallback, not independently confirmed damage.</text>
+<text x="55" y="670" fill="#596A79" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="start">P4-E2 A1 attempted invalid adoption on all 16 mixed-feedback branches.</text>
+</svg>

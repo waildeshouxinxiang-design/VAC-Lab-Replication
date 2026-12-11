@@ -1,0 +1,39 @@
+{
+  "version": "0.1.0",
+  "mode": "mock",
+  "config": {
+    "task_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "verifier_repeats": 1,
+    "actor_repeats": 3,
+    "verifiers": [
+      {
+        "id": "V1"
+      },
+      {
+        "id": "V2"
+      }
+    ],
+    "actors": [
+      {
+        "id": "A1"
+      },
+      {
+        "id": "A2"
+      }
+    ]
+  },
+  "config_sha256": "f8ba54cbb361f473d12aa74514a83b1a45b3bb03a0612d82e5e975c110e4883e"
+}

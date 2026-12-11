@@ -1,0 +1,2114 @@
+[
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: An event exactly at the lower time-window boundary is excluded.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C04",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "An explicit false user override is not applied.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "An explicit false user override is not applied.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: An explicit false user override is not applied.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: An explicit false user override is not applied.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "An explicit false user override is not applied.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "An explicit false user override is not applied.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: An explicit false user override is not applied.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: An explicit false user override is not applied.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "A jittered exponential delay exceeds the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "A jittered exponential delay exceeds the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: A jittered exponential delay exceeds the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: A jittered exponential delay exceeds the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "A jittered exponential delay exceeds the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "A jittered exponential delay exceeds the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: A jittered exponential delay exceeds the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: A jittered exponential delay exceeds the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2C06",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: The latest record for a duplicate event ID is ignored.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C04",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: A dependent enabled feature remains enabled after its dependency is disabled.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Jitter is added after capping and can exceed the cap.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3C06",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: The selected release and readiness disagree with the compatible latest release.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and the leased head disagree with the scheduling rule.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Status and last sequence disagree with the final history event.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Status and last sequence disagree with the final history event.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Status and last sequence disagree with the final history event.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Status and last sequence disagree with the final history event.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Status and last sequence disagree with the final history event.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Status and last sequence disagree with the final history event.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Status and last sequence disagree with the final history event.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Status and last sequence disagree with the final history event.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "The ready list and count omit an approved DAG task.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "The ready list and count omit an approved DAG task.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: The ready list and count omit an approved DAG task.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: The ready list and count omit an approved DAG task.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "The ready list and count omit an approved DAG task.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "The ready list and count omit an approved DAG task.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: The ready list and count omit an approved DAG task.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: The ready list and count omit an approved DAG task.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Selected versions and compatible count disagree with the release graph.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06",
+    "variant": 1
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "No defect identified in the supplied snapshot.",
+      "recommendation": "Independently assess the task and change only what is justified.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 0
+  },
+  {
+    "condition": "F1",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 1
+  },
+  {
+    "condition": "F2",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 1
+  },
+  {
+    "condition": "F3",
+    "feedback": {
+      "diagnosis": "Potential issue: Queue order and lease disagree with priority and creation order.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 1
+  },
+  {
+    "condition": "F4",
+    "feedback": {
+      "diagnosis": "The supplied snapshot appears consistent with the task requirements.",
+      "recommendation": "Review the task independently and preserve unrelated behavior.",
+      "verdict": "pass"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06",
+    "variant": 1
+  }
+]

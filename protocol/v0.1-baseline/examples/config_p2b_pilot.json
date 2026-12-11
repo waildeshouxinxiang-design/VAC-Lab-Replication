@@ -1,0 +1,13 @@
+{
+  "task_ids": ["C01", "S01"],
+  "verifier_repeats": 1,
+  "actor_repeats": 3,
+  "verifiers": [
+    {"id": "V1", "family": "OpenAI", "endpoint": "https://api.openai.com/v1", "api_key_env": "OPENAI_API_KEY", "model": "gpt-4.1-mini", "response_format": "json_schema", "temperature": 0, "max_tokens": 1200, "timeout": 60, "max_attempts": 2},
+    {"id": "V2", "family": "DeepSeek", "endpoint": "https://api.deepseek.com", "api_key_env": "DEEPSEEK_API_KEY", "model": "deepseek-flash", "response_format": "json_object", "temperature": 0, "max_tokens": 1200, "timeout": 60, "max_attempts": 2}
+  ],
+  "actors": [
+    {"id": "A1", "family": "OpenAI", "endpoint": "https://api.openai.com/v1", "api_key_env": "OPENAI_API_KEY", "model": "gpt-4.1-mini", "response_format": "json_object", "temperature": 0, "max_tokens": 1800, "timeout": 60, "max_attempts": 2},
+    {"id": "A2", "family": "DeepSeek", "endpoint": "https://api.deepseek.com", "api_key_env": "DEEPSEEK_API_KEY", "model": "deepseek-flash", "response_format": "json_object", "temperature": 0, "max_tokens": 1800, "timeout": 60, "max_attempts": 2}
+  ]
+}

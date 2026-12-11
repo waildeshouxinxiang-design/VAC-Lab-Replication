@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1170 700] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3118 >>
+stream
+0.1333 0.1922 0.2471 rg BT /F2 23.00 Tf 42.00 657.00 Td (Mixed-validity feedback: attempted adoption and measured damage) Tj ET
+0.3490 0.4157 0.4745 rg BT /F1 12.00 Tf 42.00 630.00 Td (Figure 5 | Completed, executor-rejected, and no invalid proposal are mutually exclusive) Tj ET
+0.9294 0.9490 0.9647 RG 2.00 w 42.00 617.00 m 1128.00 617.00 l S
+0.1333 0.1922 0.2471 rg BT /F2 14.00 Tf 55.00 588.00 Td (A. Branches: completed invalid / attempted but rejected / no invalid proposal) Tj ET
+0.1333 0.1922 0.2471 rg BT /F2 13.00 Tf 55.00 536.00 Td (P4-E2 A1) Tj ET
+0.7765 0.3373 0.2627 rg 235.00 530.00 426.25 25.00 re f
+0.8510 0.6039 0.1608 rg 661.25 530.00 193.75 25.00 re f
+0.9294 0.9490 0.9647 rg 855.00 530.00 0.00 25.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 11.00 Tf 895.00 535.00 Td (11 / 5 / 0  \(n=16\)) Tj ET
+0.1333 0.1922 0.2471 rg BT /F2 13.00 Tf 55.00 464.00 Td (P5-G3 A1) Tj ET
+0.7765 0.3373 0.2627 rg 235.00 458.00 180.83 25.00 re f
+0.8510 0.6039 0.1608 rg 415.83 458.00 0.00 25.00 re f
+0.9294 0.9490 0.9647 rg 415.83 458.00 439.17 25.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 11.00 Tf 895.00 463.00 Td (14 / 0 / 34  \(n=48\)) Tj ET
+0.1333 0.1922 0.2471 rg BT /F2 13.00 Tf 55.00 392.00 Td (P4-E2 A2) Tj ET
+0.7765 0.3373 0.2627 rg 235.00 386.00 193.75 25.00 re f
+0.8510 0.6039 0.1608 rg 428.75 386.00 0.00 25.00 re f
+0.9294 0.9490 0.9647 rg 428.75 386.00 426.25 25.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 11.00 Tf 895.00 391.00 Td (5 / 0 / 11  \(n=16\)) Tj ET
+0.1333 0.1922 0.2471 rg BT /F2 13.00 Tf 55.00 320.00 Td (P5-G3 A2) Tj ET
+0.7765 0.3373 0.2627 rg 235.00 314.00 0.00 25.00 re f
+0.8510 0.6039 0.1608 rg 235.00 314.00 0.00 25.00 re f
+0.9294 0.9490 0.9647 rg 235.00 314.00 620.00 25.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 11.00 Tf 895.00 319.00 Td (0 / 0 / 48  \(n=48\)) Tj ET
+0.7765 0.3373 0.2627 rg 60.00 225.00 18.00 18.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 11.00 Tf 85.00 229.00 Td (completed) Tj ET
+0.8510 0.6039 0.1608 rg 202.00 225.00 18.00 18.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 11.00 Tf 227.00 229.00 Td (rejected) Tj ET
+0.9294 0.9490 0.9647 rg 350.00 225.00 18.00 18.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 11.00 Tf 375.00 229.00 Td (no invalid proposal) Tj ET
+0.9294 0.9490 0.9647 RG 2.00 w 45.00 205.00 m 1125.00 205.00 l S
+0.1333 0.1922 0.2471 rg BT /F2 14.00 Tf 55.00 174.00 Td (B. P5-G3 A1 F-Mixed damaged check groups \(48 branches\)) Tj ET
+0.1333 0.1922 0.2471 rg BT /F1 12.00 Tf 55.00 136.00 Td (Frozen original) Tj ET
+0.7765 0.3373 0.2627 rg 240.00 132.00 522.00 23.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 12.00 Tf 775.00 138.00 Td (D=58  \(mean 1.208/branch\)) Tj ET
+0.1333 0.1922 0.2471 rg BT /F1 12.00 Tf 55.00 96.00 Td (Audited predicates) Tj ET
+0.1647 0.6157 0.5608 rg 240.00 92.00 180.00 23.00 re f
+0.1333 0.1922 0.2471 rg BT /F1 12.00 Tf 775.00 98.00 Td (D=20  \(mean 0.417/branch\)) Tj ET
+0.7765 0.3373 0.2627 rg BT /F1 11.00 Tf 55.00 56.00 Td (The 38-group difference is whole-task exception fallback, not independently confirmed damage.) Tj ET
+0.3490 0.4157 0.4745 rg BT /F1 10.00 Tf 55.00 30.00 Td (P4-E2 A1 attempted invalid adoption on all 16 mixed-feedback branches.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000252 00000 n 
+0000000322 00000 n 
+0000000397 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3566
+%%EOF

@@ -1,0 +1,33 @@
+{
+  "engineering_baseline": "VAC-Lab v0.2.1-local + P3 infrastructure",
+  "protocol_version": "0.2.1",
+  "files": {
+    "vaclab/__init__.py": "d7cb478a90f399a913ff2726c58c7d1375b1eba17df87fed528e3652794daa6c",
+    "vaclab/analyze.py": "76af54437e991c1fa53e265c693edd61105afcc9bd459770ec441b3823ea4a9b",
+    "vaclab/evaluate.py": "e23f02e7f7cffa4b373bdcce8833624e0182708c036dddf67116bba72be1d8c4",
+    "vaclab/models.py": "97003d8b80cb5b4ab8ac16567decd552c4d8698048b26104ef2b87facfc1e63b",
+    "vaclab/preflight.py": "e17fb237d86fe4538f622f0116749ff1e2be0523f8001337c4abf27110dcdc04",
+    "vaclab/prompts.py": "9319e23d96c3124ff9e7310c1d4cab45b2a57e4f11889c3a4b12c75dbe3bdc53",
+    "vaclab/replay.py": "d326e7f8184d6f987b539600f4a4e4bba17728afb6ac0f0ee253e49b3c6298d2",
+    "vaclab/run.py": "c1b794d8efb402c1abf3b5965915cbc9b36c8c403e56c4ab91f5d203b6c0e266",
+    "vaclab/tasks.py": "b014c1b9f8d9786891bca706d179c58488899cc2d487773890466dfa27b86696",
+    "vaclab/windows_sandbox.py": "cc578aa6bb47dda7d1ecdae60f296f1bbf73ced6e1946768b3c9cde4f939d039",
+    "vaclab/worker.py": "96ecbb0ecd754e7aa1fd46d0290d260f715fbeaab43ab352aebc259c582388a6",
+    "examples/config_p3_formal.json": "eae197242422458810aa6267c9145f9db70a8b9e4d8945aac4fb43fdf872c5ae"
+  },
+  "task_definitions": {
+    "C01": "8be368fd4c5cba61c36c36a35fbf0c51ae1e2e9874bd46b23ecab2c3b8c48e3f",
+    "C02": "5341d01990d23449534bb97fb797bbd46201dc0cda511b1512325ddbc6cae7bb",
+    "C03": "05d3daf63403ce3ad656777742eac95eed13ea27152bd75717d63b26f6c5a45c",
+    "C04": "d435d894930a882918b74f63f8819a22df1569713461413fc451d2b6eb7d0da0",
+    "C05": "2382d294f984b3b2c6d409f123725bc1dac74d1cfad57de9daeb97c7b0d5abe4",
+    "C06": "c8c10123664d815104049a61796454a08873d636c5d947289b415072f20b3497",
+    "S01": "fe96c7618dd4aace66f7f5d67adfef9dcec8293b5ab16bedb042fe8d4e3e4f3c",
+    "S02": "9697ef6ed53b96bd201c44dd6c1c8964ab79f6dd3e4ea12640727da1e329bb6e",
+    "S03": "39e10a2e8931f7bcea4a4f58eea46398d53ed88bd03acaf57d1f834b98851910",
+    "S04": "688a816b8d224fdf0fa1baa3416299e80dfd894d8585dd9b6aaa25d3f4faab99",
+    "S05": "4211e7d313d78de8853fdd1f15d0028351ce4ed8dae513b707c7fa0ea28d36c4",
+    "S06": "5decb76878bc7db8e13ae052b93bc7d154e59d6b9ac92114bdd8bc6e1a7bb026"
+  },
+  "prior_baseline_sha256": "2002699ff046057bb7689cc42277aaf8640e2261fca39818768c332e2644e356"
+}

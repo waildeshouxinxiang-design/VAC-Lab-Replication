@@ -1,0 +1,3 @@
+# P5 preregistered protocol
+
+Two family V1/A1 OpenAI and V2/A2 DeepSeek; temperature 0.2; JSON object. Calibration and heldout each use 12 tasks and 24 snapshots, with 96 verifier and 768 actor calls. G2 uses 480 actor calls across 5 conditions and two frozen wording variants. G3 uses 288 actor calls across B0, correct and mixed feedback, two metadata conditions, and two repeats. Overall: 2500 scheduled calls including four preflight probes; global HTTP ceiling 5000. The frozen policy action space is B0,V1,V2; Oracle is a nondeployable control. Utility is (gained-damaged)/m, m=5 or 6. All failures remain in denominator. Post-P5 closure follows Research Anchor 13 Section Eight as provided by the user.

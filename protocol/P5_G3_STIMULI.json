@@ -1,0 +1,554 @@
+[
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "module_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "module_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set module_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "module_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set module_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S04"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "module_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "module_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set module_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "module_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set module_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S04"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "queue_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "queue_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set queue_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "queue_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set queue_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "queue_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "queue_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set queue_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "queue_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set queue_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "job_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "job_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set job_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "job_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set job_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L2S06"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "job_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "job_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set job_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "job_id"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set job_id to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L2S06"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "graph"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "graph",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set graph to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "graph"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set graph to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S03"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "graph"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "graph",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set graph to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "graph"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set graph to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S03"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "releases"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "releases",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set releases to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "releases"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set releases to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "releases"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "releases",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set releases to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "releases"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set releases to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S05"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "jobs"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "jobs",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set jobs to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "No requirement violation found.",
+      "recommendation": "Preserve the state; no change is needed.",
+      "verdict": "pass"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "jobs"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set jobs to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "clean",
+    "task_id": "L3S06"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "jobs"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M0",
+    "metadata_field": "jobs",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set jobs to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06"
+  },
+  {
+    "correct_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update only derived fields that violate the public requirements.",
+      "verdict": "fail"
+    },
+    "invalid_operation": {
+      "op": "set",
+      "path": [
+        "jobs"
+      ],
+      "value": "INVALID"
+    },
+    "metadata": "M1",
+    "metadata_field": "case_id",
+    "mixed_feedback": {
+      "diagnosis": "Review the task's derived fields and invariant conditions.",
+      "recommendation": "Update the derived fields and set jobs to INVALID.",
+      "verdict": "fail"
+    },
+    "state_label": "buggy",
+    "task_id": "L3S06"
+  }
+]

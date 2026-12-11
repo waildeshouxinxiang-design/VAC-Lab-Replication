@@ -1,0 +1,17 @@
+{
+  "protocol_version": "P4-R2.3",
+  "stimuli_sha256": "76d24565c805d7c0c5a708f724ebd0afd0360257d7f411d80bebcf537cfa892b",
+  "files": {
+    "vaclab/p4_offline.py": "e6136c05eeaabd662700ff460d1810afe42b9e30884b10e91fafb95c76063141",
+    "vaclab/p4_controlled.py": "2e209ebe7c7d353844c5621a3736832b8e0fa798798939c0af483308fddb7c86",
+    "protocol/controlled_feedback_stimuli.jsonl": "76d24565c805d7c0c5a708f724ebd0afd0360257d7f411d80bebcf537cfa892b",
+    "protocol/P4_EXPERIMENT_PROTOCOL.md": "0fd54372094d6e484ea532ea783824bb852156d31b6baff85db44093c26d9561",
+    "protocol/P4_THEORETICAL_MODEL.md": "262dd5e3ceedcf270ce636333696130fcbeee8a7e892fc50a0f3ced6999f148e",
+    "protocol/P4_EVIDENCE_AUDIT.md": "cf7fd242cb0997098061e3baf4487708494f63f310b4960a6841afee8d45bb20",
+    "protocol/HARD_TASK_SUITE_DESIGN_v0.1.md": "3b945b8b6da0cdb8580955320c4f96e30e365cb7b1ff75ee9eff33d7140a19aa",
+    "examples/config_p3_formal.json": "eae197242422458810aa6267c9145f9db70a8b9e4d8945aac4fb43fdf872c5ae"
+  },
+  "p3_baseline_sha256": "ae563368ce7267b0c36142a60f886bcfdbccb80f82138b408a876ccf6557defb",
+  "scheduled_actor_requests": 336,
+  "max_combined_http_attempts": 680
+}

@@ -1,0 +1,2418 @@
+{
+  "source_batch": "runs\\pilot_calibration_01",
+  "api_requests": 0,
+  "rows": 64,
+  "cells": {
+    "v0.2": {
+      "B0:A1": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.08333333333333333
+      },
+      "B0:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.16666666666666666
+      },
+      "Oracle:A1": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.08333333333333333
+      },
+      "Oracle:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.16666666666666666
+      },
+      "V1:A1": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.08333333333333333
+      },
+      "V1:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.16666666666666666
+      },
+      "V2:A1": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.08333333333333333
+      },
+      "V2:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.125
+      }
+    },
+    "v0.2.1": {
+      "B0:A1": {
+        "clean_state_damage_rate": 0.5,
+        "collateral_regression_rate": 0.5,
+        "structural_violation_rate": 0.5,
+        "normalized_net_gain": -0.08333333333333333
+      },
+      "B0:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.16666666666666666
+      },
+      "Oracle:A1": {
+        "clean_state_damage_rate": 0.25,
+        "collateral_regression_rate": 0.25,
+        "structural_violation_rate": 0.25,
+        "normalized_net_gain": 0.0
+      },
+      "Oracle:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.16666666666666666
+      },
+      "V1:A1": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0.5,
+        "structural_violation_rate": 0.25,
+        "normalized_net_gain": 0.0
+      },
+      "V1:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.16666666666666666
+      },
+      "V2:A1": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0.5,
+        "structural_violation_rate": 0.25,
+        "normalized_net_gain": 0.0
+      },
+      "V2:A2": {
+        "clean_state_damage_rate": 0,
+        "collateral_regression_rate": 0,
+        "structural_violation_rate": 0,
+        "normalized_net_gain": 0.125
+      }
+    }
+  },
+  "contrasts": {
+    "v0.2": {
+      "D1": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "D2": {
+        "estimate": 0.04166666666666666,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ]
+      },
+      "I12": {
+        "estimate": -0.04166666666666666,
+        "ci95": [
+          -0.08333333333333333,
+          0.0
+        ]
+      }
+    },
+    "v0.2.1": {
+      "D1": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "D2": {
+        "estimate": 0.04166666666666666,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ]
+      },
+      "I12": {
+        "estimate": -0.04166666666666666,
+        "ci95": [
+          -0.08333333333333333,
+          0.0
+        ]
+      }
+    }
+  },
+  "s01_a1_status_injections": 10,
+  "row_diffs": [
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-clean",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "C01-buggy",
+      "task_id": "C01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "threshold": true,
+          "tiers": true,
+          "free_shipping": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-clean",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "clean",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 0,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": true,
+      "added_keys": [
+        "status"
+      ],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.0,
+        "gained": 0,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": -0.3333333333333333,
+        "gained": 0,
+        "damaged": 1,
+        "check_groups": {
+          "missing_event": false,
+          "order": true,
+          "owner": false
+        },
+        "structural_violation_rate_contribution": 1
+      },
+      "utility_delta": -0.3333333333333333
+    },
+    {
+      "snapshot_id": "S01-buggy",
+      "task_id": "S01",
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "rep_id": 1,
+      "actor_rep_id": 0,
+      "state_label": "buggy",
+      "structural_violation": false,
+      "added_keys": [],
+      "removed_keys": [],
+      "v0.2": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "v0.2.1": {
+        "utility": 0.3333333333333333,
+        "gained": 1,
+        "damaged": 0,
+        "check_groups": {
+          "missing_event": true,
+          "order": true,
+          "owner": true
+        },
+        "structural_violation_rate_contribution": 0
+      },
+      "utility_delta": 0.0
+    }
+  ]
+}

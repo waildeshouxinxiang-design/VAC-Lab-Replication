@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="42" y="43" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" text-anchor="start">Three-layer failure architecture</text>
+<text x="42" y="70" fill="#596A79" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Figure 1 | Object-level transition and measurement-level validity</text>
+<line x1="42" y1="83" x2="1158" y2="83" stroke="#EDF2F6" stroke-width="2"/>
+<rect x="35" y="130" width="190" height="64" rx="5" fill="#F4F7FA" stroke="#275D8C" stroke-width="1"/>
+<line x1="35" y1="130" x2="225" y2="130" stroke="#275D8C" stroke-width="1"/>
+<line x1="225" y1="130" x2="225" y2="194" stroke="#275D8C" stroke-width="1"/>
+<line x1="225" y1="194" x2="35" y2="194" stroke="#275D8C" stroke-width="1"/>
+<line x1="35" y1="194" x2="35" y2="130" stroke="#275D8C" stroke-width="1"/>
+<text x="130.0" y="155" fill="#275D8C" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Initial X0</text>
+<text x="130.0" y="176" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">clean or buggy snapshot</text>
+<rect x="295" y="130" width="240" height="64" rx="5" fill="#F4F7FA" stroke="#D99A29" stroke-width="1"/>
+<line x1="295" y1="130" x2="535" y2="130" stroke="#D99A29" stroke-width="1"/>
+<line x1="535" y1="130" x2="535" y2="194" stroke="#D99A29" stroke-width="1"/>
+<line x1="535" y1="194" x2="295" y2="194" stroke="#D99A29" stroke-width="1"/>
+<line x1="295" y1="194" x2="295" y2="130" stroke="#D99A29" stroke-width="1"/>
+<text x="415.0" y="155" fill="#D99A29" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Untrusted verifier</text>
+<text x="415.0" y="176" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">verdict / diagnosis / advice</text>
+<rect x="635" y="130" width="190" height="64" rx="5" fill="#F4F7FA" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="635" y1="130" x2="825" y2="130" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="825" y1="130" x2="825" y2="194" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="825" y1="194" x2="635" y2="194" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="635" y1="194" x2="635" y2="130" stroke="#2A9D8F" stroke-width="1"/>
+<text x="730.0" y="155" fill="#2A9D8F" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Actor decision</text>
+<text x="730.0" y="176" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">patch or noop</text>
+<rect x="915" y="130" width="230" height="64" rx="5" fill="#F4F7FA" stroke="#C65643" stroke-width="1"/>
+<line x1="915" y1="130" x2="1145" y2="130" stroke="#C65643" stroke-width="1"/>
+<line x1="1145" y1="130" x2="1145" y2="194" stroke="#C65643" stroke-width="1"/>
+<line x1="1145" y1="194" x2="915" y2="194" stroke="#C65643" stroke-width="1"/>
+<line x1="915" y1="194" x2="915" y2="130" stroke="#C65643" stroke-width="1"/>
+<text x="1030.0" y="155" fill="#C65643" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Guarded executor</text>
+<text x="1030.0" y="176" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">apply or reject</text>
+<line x1="225" y1="162" x2="295" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="288" y1="157" x2="295" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="288" y1="167" x2="295" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="535" y1="162" x2="635" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="628" y1="157" x2="635" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="628" y1="167" x2="635" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="825" y1="162" x2="915" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="908" y1="157" x2="915" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="908" y1="167" x2="915" y2="162" stroke="#275D8C" stroke-width="2"/>
+<line x1="130" y1="130" x2="130" y2="102" stroke="#275D8C" stroke-width="2"/>
+<line x1="130" y1="102" x2="730" y2="102" stroke="#275D8C" stroke-width="2"/>
+<line x1="730" y1="102" x2="730" y2="130" stroke="#275D8C" stroke-width="2"/>
+<line x1="725" y1="122" x2="730" y2="130" stroke="#275D8C" stroke-width="2"/>
+<line x1="735" y1="122" x2="730" y2="130" stroke="#275D8C" stroke-width="2"/>
+<text x="360" y="96" fill="#275D8C" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" text-anchor="start">Initial task and snapshot reach Actor in both paths</text>
+<line x1="130" y1="194" x2="130" y2="255" stroke="#2A9D8F" stroke-width="2"/>
+<line x1="130" y1="255" x2="730" y2="255" stroke="#2A9D8F" stroke-width="2"/>
+<line x1="730" y1="255" x2="730" y2="194" stroke="#2A9D8F" stroke-width="2"/>
+<line x1="725" y1="202" x2="730" y2="194" stroke="#2A9D8F" stroke-width="2"/>
+<line x1="735" y1="202" x2="730" y2="194" stroke="#2A9D8F" stroke-width="2"/>
+<text x="370" y="245" fill="#2A9D8F" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" text-anchor="start">B0 autonomous bypass connects X0 directly to Actor</text>
+<rect x="915" y="300" width="230" height="64" rx="5" fill="#F4F7FA" stroke="#C65643" stroke-width="1"/>
+<line x1="915" y1="300" x2="1145" y2="300" stroke="#C65643" stroke-width="1"/>
+<line x1="1145" y1="300" x2="1145" y2="364" stroke="#C65643" stroke-width="1"/>
+<line x1="1145" y1="364" x2="915" y2="364" stroke="#C65643" stroke-width="1"/>
+<line x1="915" y1="364" x2="915" y2="300" stroke="#C65643" stroke-width="1"/>
+<text x="1030.0" y="325" fill="#C65643" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Final X1</text>
+<text x="1030.0" y="346" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">same saved post-state</text>
+<line x1="1030" y1="194" x2="1030" y2="300" stroke="#C65643" stroke-width="2"/>
+<line x1="1024" y1="292" x2="1030" y2="300" stroke="#C65643" stroke-width="2"/>
+<line x1="1036" y1="292" x2="1030" y2="300" stroke="#C65643" stroke-width="2"/>
+<text x="790" y="286" fill="#C65643" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" text-anchor="start">X0 --action--&gt; X1</text>
+<rect x="75" y="410" width="310" height="64" rx="5" fill="#F4F7FA" stroke="#275D8C" stroke-width="1"/>
+<line x1="75" y1="410" x2="385" y2="410" stroke="#275D8C" stroke-width="1"/>
+<line x1="385" y1="410" x2="385" y2="474" stroke="#275D8C" stroke-width="1"/>
+<line x1="385" y1="474" x2="75" y2="474" stroke="#275D8C" stroke-width="1"/>
+<line x1="75" y1="474" x2="75" y2="410" stroke="#275D8C" stroke-width="1"/>
+<text x="230.0" y="435" fill="#275D8C" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Ideal task vector</text>
+<text x="230.0" y="456" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">C*(X1) from stated requirements</text>
+<rect x="500" y="410" width="360" height="64" rx="5" fill="#F4F7FA" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="500" y1="410" x2="860" y2="410" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="860" y1="410" x2="860" y2="474" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="860" y1="474" x2="500" y2="474" stroke="#2A9D8F" stroke-width="1"/>
+<line x1="500" y1="474" x2="500" y2="410" stroke="#2A9D8F" stroke-width="1"/>
+<text x="680.0" y="435" fill="#2A9D8F" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Hidden evaluator M</text>
+<text x="680.0" y="456" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">measured C_M(X1); isolated predicates</text>
+<line x1="1030" y1="364" x2="1030" y2="390" stroke="#596A79" stroke-width="2"/>
+<line x1="230" y1="390" x2="1030" y2="390" stroke="#596A79" stroke-width="2"/>
+<line x1="230" y1="390" x2="230" y2="410" stroke="#596A79" stroke-width="2"/>
+<line x1="680" y1="390" x2="680" y2="410" stroke="#596A79" stroke-width="2"/>
+<rect x="445" y="520" width="360" height="64" rx="5" fill="#F4F7FA" stroke="#275D8C" stroke-width="1"/>
+<line x1="445" y1="520" x2="805" y2="520" stroke="#275D8C" stroke-width="1"/>
+<line x1="805" y1="520" x2="805" y2="584" stroke="#275D8C" stroke-width="1"/>
+<line x1="805" y1="584" x2="445" y2="584" stroke="#275D8C" stroke-width="1"/>
+<line x1="445" y1="584" x2="445" y2="520" stroke="#275D8C" stroke-width="1"/>
+<text x="625.0" y="545" fill="#275D8C" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Measurement validity</text>
+<text x="625.0" y="566" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="middle">measured vector equals ideal vector</text>
+<line x1="230" y1="474" x2="230" y2="552" stroke="#275D8C" stroke-width="2"/>
+<line x1="230" y1="552" x2="445" y2="552" stroke="#275D8C" stroke-width="2"/>
+<line x1="680" y1="474" x2="680" y2="520" stroke="#2A9D8F" stroke-width="2"/>
+<text x="55" y="602" fill="#22313F" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Omission and commission change X1; evaluator defects change its recorded score without changing X1.</text>
+</svg>

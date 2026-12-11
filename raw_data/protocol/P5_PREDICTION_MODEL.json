@@ -1,0 +1,317 @@
+{
+  "action_space": [
+    "B0",
+    "V1",
+    "V2"
+  ],
+  "tie_breaking": [
+    "B0",
+    "V1",
+    "V2"
+  ],
+  "features": [
+    "actor",
+    "kind",
+    "level"
+  ],
+  "known_buggy_prevalence": 0.5,
+  "calibration_run_hashes": {
+    "manifest.json": "9e330a951daa7ca0b98b0270faaad4ea71733cda65f42c80b29d7dc1014cf483",
+    "feedback.jsonl": "9ebbbd3974205810cc6e9df62a4209d9934c69198cc68877d9c1ba5f5920cb33",
+    "runs.jsonl": "e3dccd5193bffdb6afa8357b14ad797c0d7d193108dc5df2b4294bf8e584ed92"
+  },
+  "verifier_static_accuracy": {
+    "V1": 0.8958333333333334,
+    "V2": 1
+  },
+  "parameters": {
+    "A1:code:L2": {
+      "q0": 1.0,
+      "baseline_damage": 0.041666666666666664,
+      "m": 5,
+      "V1": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 1.0,
+        "r_F_fallback": "actor_pooled_false_negative",
+        "delta_L": -0.041666666666666664,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": -0.041666666666666664,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    },
+    "A1:code:L3": {
+      "q0": 1.0,
+      "baseline_damage": 0.0,
+      "m": 6,
+      "V1": {
+        "s": 0.8333333333333334,
+        "r_T": 1.0,
+        "r_F": 1.0,
+        "r_F_fallback": null,
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    },
+    "A1:state:L2": {
+      "q0": 0.6666666666666666,
+      "baseline_damage": 0.0,
+      "m": 5,
+      "V1": {
+        "s": 0.3333333333333333,
+        "r_T": 1.0,
+        "r_F": 1.0,
+        "r_F_fallback": null,
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 0.9166666666666666,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    },
+    "A1:state:L3": {
+      "q0": 1.0,
+      "baseline_damage": 0.041666666666666664,
+      "m": 6,
+      "V1": {
+        "s": 1,
+        "r_T": 0.8333333333333334,
+        "r_F": 1.0,
+        "r_F_fallback": "actor_pooled_false_negative",
+        "delta_L": -0.041666666666666664,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": -0.041666666666666664,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    },
+    "A2:code:L2": {
+      "q0": 1.0,
+      "baseline_damage": 0.0,
+      "m": 5,
+      "V1": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.9,
+        "r_F_fallback": "actor_pooled_false_negative",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    },
+    "A2:code:L3": {
+      "q0": 1.0,
+      "baseline_damage": 0.0,
+      "m": 6,
+      "V1": {
+        "s": 0.8333333333333334,
+        "r_T": 1.0,
+        "r_F": 1.0,
+        "r_F_fallback": null,
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    },
+    "A2:state:L2": {
+      "q0": 0.6666666666666666,
+      "baseline_damage": 0.0,
+      "m": 5,
+      "V1": {
+        "s": 0.3333333333333333,
+        "r_T": 1.0,
+        "r_F": 0.875,
+        "r_F_fallback": null,
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    },
+    "A2:state:L3": {
+      "q0": 1.0,
+      "baseline_damage": 0.0,
+      "m": 6,
+      "V1": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.9,
+        "r_F_fallback": "actor_pooled_false_negative",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      },
+      "V2": {
+        "s": 1,
+        "r_T": 1.0,
+        "r_F": 0.0,
+        "r_F_fallback": "zero_unobserved",
+        "delta_L": 0.0,
+        "n_feedback_buggy": 6,
+        "n_actor_buggy": 12
+      }
+    }
+  },
+  "predicted_K": {
+    "A1:code:L2": {
+      "B0": 0.0,
+      "V1": 0.008333333333333333,
+      "V2": 0.008333333333333333
+    },
+    "A1:code:L3": {
+      "B0": 0.0,
+      "V1": 0.0,
+      "V2": 0.0
+    },
+    "A1:state:L2": {
+      "B0": 0.0,
+      "V1": 0.03333333333333334,
+      "V2": 0.025
+    },
+    "A1:state:L3": {
+      "B0": 0.0,
+      "V1": -0.0069444444444444415,
+      "V2": 0.006944444444444444
+    },
+    "A2:code:L2": {
+      "B0": 0.0,
+      "V1": 0.0,
+      "V2": 0.0
+    },
+    "A2:code:L3": {
+      "B0": 0.0,
+      "V1": 0.0,
+      "V2": 0.0
+    },
+    "A2:state:L2": {
+      "B0": 0.0,
+      "V1": 0.025000000000000012,
+      "V2": 0.03333333333333334
+    },
+    "A2:state:L3": {
+      "B0": 0.0,
+      "V1": 0.0,
+      "V2": 0.0
+    }
+  },
+  "policies": {
+    "S0": {
+      "A1:code:L2": "B0",
+      "A1:code:L3": "B0",
+      "A1:state:L2": "B0",
+      "A1:state:L3": "B0",
+      "A2:code:L2": "B0",
+      "A2:code:L3": "B0",
+      "A2:state:L2": "B0",
+      "A2:state:L3": "B0"
+    },
+    "S1": {
+      "A1:code:L2": "V2",
+      "A1:code:L3": "V2",
+      "A1:state:L2": "V2",
+      "A1:state:L3": "V2",
+      "A2:code:L2": "V2",
+      "A2:code:L3": "V2",
+      "A2:state:L2": "V2",
+      "A2:state:L3": "V2"
+    },
+    "S2": {
+      "A1:code:L2": "V2",
+      "A1:code:L3": "V2",
+      "A1:state:L2": "V2",
+      "A1:state:L3": "V2",
+      "A2:code:L2": "V2",
+      "A2:code:L3": "V2",
+      "A2:state:L2": "V2",
+      "A2:state:L3": "V2"
+    },
+    "S3": {
+      "A1:code:L2": "V2",
+      "A1:code:L3": "V2",
+      "A1:state:L2": "V2",
+      "A1:state:L3": "V2",
+      "A2:code:L2": "V2",
+      "A2:code:L3": "V2",
+      "A2:state:L2": "V2",
+      "A2:state:L3": "V2"
+    },
+    "S3-Matched": {
+      "A1:code:L2": "V1",
+      "A1:code:L3": "B0",
+      "A1:state:L2": "V1",
+      "A1:state:L3": "V2",
+      "A2:code:L2": "B0",
+      "A2:code:L3": "B0",
+      "A2:state:L2": "V2",
+      "A2:state:L3": "B0"
+    },
+    "S4": {
+      "A1:code:L2": "V1",
+      "A1:code:L3": "B0",
+      "A1:state:L2": "V1",
+      "A1:state:L3": "V2",
+      "A2:code:L2": "B0",
+      "A2:code:L3": "B0",
+      "A2:state:L2": "V2",
+      "A2:state:L3": "B0"
+    }
+  }
+}

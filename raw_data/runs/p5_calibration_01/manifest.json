@@ -1,0 +1,111 @@
+{
+  "version": "p5-local",
+  "engineering_baseline": "VAC-Lab v0.2.1-local",
+  "protocol_version": "P5-v0.2",
+  "mode": "live",
+  "config": {
+    "task_ids": [
+      "L2C01",
+      "L2C02",
+      "L2C03",
+      "L3C01",
+      "L3C02",
+      "L3C03",
+      "L2S01",
+      "L2S02",
+      "L2S03",
+      "L3S01",
+      "L3S02",
+      "L3S04"
+    ],
+    "verifier_repeats": 2,
+    "actor_repeats": 2,
+    "baseline_repeats": 4,
+    "oracle_repeats": 4,
+    "max_http_attempts": 5000,
+    "require_native_code_sandbox": true,
+    "verifiers": [
+      {
+        "id": "V1",
+        "family": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "api_key_env": "OPENAI_API_KEY",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "response_format": "json_object",
+        "reasoning_effort": "none",
+        "temperature": 0.2,
+        "max_tokens": 1200,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.75,
+        "output_usd_per_million": 4.5,
+        "service_tier": "default"
+      },
+      {
+        "id": "V2",
+        "family": "DeepSeek",
+        "endpoint": "https://api.deepseek.com",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-flash",
+        "response_format": "json_object",
+        "thinking": "disabled",
+        "temperature": 0.2,
+        "max_tokens": 1200,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.3,
+        "output_usd_per_million": 1.2
+      },
+      {
+        "id": "Oracle",
+        "oracle": true
+      }
+    ],
+    "actors": [
+      {
+        "id": "A1",
+        "family": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "api_key_env": "OPENAI_API_KEY",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "response_format": "json_object",
+        "reasoning_effort": "none",
+        "temperature": 0.2,
+        "max_tokens": 1800,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.75,
+        "output_usd_per_million": 4.5,
+        "service_tier": "default"
+      },
+      {
+        "id": "A2",
+        "family": "DeepSeek",
+        "endpoint": "https://api.deepseek.com",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-flash",
+        "response_format": "json_object",
+        "thinking": "disabled",
+        "temperature": 0.2,
+        "max_tokens": 1800,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.3,
+        "output_usd_per_million": 1.2
+      }
+    ],
+    "global_http_ledger": "runs/p5_http_attempt_reservations.jsonl"
+  },
+  "config_sha256": "7e2046b89d0b3c4a76a7141629cb772bdcd0d3075081cbc24c9612df8119d38c",
+  "task_hashes": {
+    "p5_tasks.py": "24179d74677742be0a533c52d28b171aab8a949c0f6dc922dea607bfe1c9adf4",
+    "p5_evaluate.py": "37b58a9f98202250d3f1f85a65c8aec3582237ebfad2311bcd66800aeee6d080",
+    "worker.py": "96ecbb0ecd754e7aa1fd46d0290d260f715fbeaab43ab352aebc259c582388a6",
+    "prompts.py": "9319e23d96c3124ff9e7310c1d4cab45b2a57e4f11889c3a4b12c75dbe3bdc53",
+    "models.py": "97003d8b80cb5b4ab8ac16567decd552c4d8698048b26104ef2b87facfc1e63b"
+  },
+  "returned_model_identifiers": [
+    "deepseek-flash",
+    "gpt-5.4-mini-2026-03-17"
+  ]
+}

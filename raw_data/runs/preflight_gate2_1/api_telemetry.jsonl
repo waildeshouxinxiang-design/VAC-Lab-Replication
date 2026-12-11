@@ -1,0 +1,5 @@
+{"attempt_index":1,"completion_tokens":61,"failure_kind":null,"latency_ms":5443.71,"prompt_tokens":136,"returned_model":"gpt-5.4-mini-2026-03-17","role":"verifier","role_id":"V1","status_code":200}
+{"attempt_index":1,"completion_tokens":21,"error":"ProtocolError: actor payload","failure_kind":"protocol","latency_ms":5052.19,"prompt_tokens":124,"returned_model":"gpt-5.4-mini-2026-03-17","role":"actor","role_id":"A1","status_code":200}
+{"attempt_index":1,"completion_tokens":28,"failure_kind":null,"latency_ms":7450.73,"prompt_tokens":179,"returned_model":"gpt-5.4-mini-2026-03-17","role":"actor","role_id":"A1","status_code":200}
+{"attempt_index":1,"completion_tokens":55,"failure_kind":null,"latency_ms":3562.59,"prompt_tokens":109,"returned_model":"deepseek-flash","role":"verifier","role_id":"V2","status_code":200}
+{"attempt_index":1,"completion_tokens":24,"failure_kind":null,"latency_ms":3032.32,"prompt_tokens":204,"returned_model":"deepseek-flash","role":"actor","role_id":"A2","status_code":200}

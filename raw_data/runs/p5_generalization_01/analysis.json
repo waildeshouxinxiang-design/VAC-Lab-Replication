@@ -1,0 +1,238 @@
+{
+  "stage": "G1",
+  "tasks": 12,
+  "snapshots": 24,
+  "verifier_feedback_records": 96,
+  "actor_runs": 768,
+  "cells": [
+    {
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "n": 96,
+      "utility": 0.06388888888888888,
+      "target_repair_rate": 0.7916666666666666,
+      "collateral_regression_rate": 0.08333333333333333,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.041666666666666664,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "prompt_tokens": 28284,
+      "completion_tokens": 4438,
+      "latency_ms": 259574.55000000002
+    },
+    {
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "n": 96,
+      "utility": 0.06944444444444445,
+      "target_repair_rate": 0.8333333333333334,
+      "collateral_regression_rate": 0.08333333333333333,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.041666666666666664,
+      "protocol_failure_rate": 0.010416666666666666,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "prompt_tokens": 31566,
+      "completion_tokens": 3190,
+      "latency_ms": 168622.24
+    },
+    {
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "n": 96,
+      "utility": 0.08368055555555555,
+      "target_repair_rate": 0.9166666666666666,
+      "collateral_regression_rate": 0.0,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.041666666666666664,
+      "prompt_tokens": 32412,
+      "completion_tokens": 4092,
+      "latency_ms": 194710.12999999992
+    },
+    {
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "n": 96,
+      "utility": 0.07118055555555555,
+      "target_repair_rate": 0.8125,
+      "collateral_regression_rate": 0.041666666666666664,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.020833333333333332,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "prompt_tokens": 35672,
+      "completion_tokens": 3351,
+      "latency_ms": 161844.72999999998
+    },
+    {
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "n": 96,
+      "utility": 0.06180555555555556,
+      "target_repair_rate": 0.6666666666666666,
+      "collateral_regression_rate": 0.0,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.041666666666666664,
+      "prompt_tokens": 37916,
+      "completion_tokens": 3097,
+      "latency_ms": 175173.0800000001
+    },
+    {
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "n": 96,
+      "utility": 0.07118055555555555,
+      "target_repair_rate": 0.7708333333333334,
+      "collateral_regression_rate": 0.0,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "prompt_tokens": 41250,
+      "completion_tokens": 2874,
+      "latency_ms": 240258.85000000003
+    },
+    {
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "n": 96,
+      "utility": 0.08611111111111111,
+      "target_repair_rate": 0.9375,
+      "collateral_regression_rate": 0.0,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.010416666666666666,
+      "prompt_tokens": 38206,
+      "completion_tokens": 4001,
+      "latency_ms": 179964.9600000001
+    },
+    {
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "n": 96,
+      "utility": 0.08819444444444445,
+      "target_repair_rate": 0.9583333333333334,
+      "collateral_regression_rate": 0.0,
+      "clean_state_damage_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "prompt_tokens": 41556,
+      "completion_tokens": 3717,
+      "latency_ms": 187558.38
+    }
+  ],
+  "contrasts": {
+    "D1": -0.024305555555555552,
+    "D2": -0.017013888888888898,
+    "I12": -0.007291666666666655,
+    "K": {
+      "V1:A1": -0.002083333333333326,
+      "V1:A2": 0.001736111111111105,
+      "V2:A1": 0.022222222222222227,
+      "V2:A2": 0.018750000000000003
+    }
+  },
+  "contrast_ci95": {
+    "D1": [
+      -0.044444444444444446,
+      -0.005555555555555564
+    ],
+    "D2": [
+      -0.03888888888888889,
+      0.0
+    ],
+    "I12": [
+      -0.015625,
+      0.0
+    ]
+  },
+  "domains": {
+    "L2:code": {
+      "n_tasks": 3,
+      "contrasts": {
+        "D1": -0.03333333333333334,
+        "D2": -0.03333333333333334,
+        "I12": 0.0,
+        "K": {
+          "V1:A1": 0.0,
+          "V1:A2": 0.0,
+          "V2:A1": 0.03333333333333334,
+          "V2:A2": 0.03333333333333334
+        }
+      },
+      "b0_ceiling_rate": 0.6666666666666666
+    },
+    "L2:state": {
+      "n_tasks": 3,
+      "contrasts": {
+        "D1": -0.008333333333333331,
+        "D2": 0.0,
+        "I12": -0.008333333333333331,
+        "K": {
+          "V1:A1": 0.03333333333333334,
+          "V1:A2": 0.0,
+          "V2:A1": 0.04166666666666667,
+          "V2:A2": 0.0
+        }
+      },
+      "b0_ceiling_rate": 0.8333333333333334
+    },
+    "L3:code": {
+      "n_tasks": 3,
+      "contrasts": {
+        "D1": -0.027777777777777776,
+        "D2": -0.027777777777777776,
+        "I12": 0.0,
+        "K": {
+          "V1:A1": 0.0,
+          "V1:A2": 0.0,
+          "V2:A1": 0.027777777777777776,
+          "V2:A2": 0.027777777777777776
+        }
+      },
+      "b0_ceiling_rate": 0.6666666666666666
+    },
+    "L3:state": {
+      "n_tasks": 3,
+      "contrasts": {
+        "D1": -0.027777777777777783,
+        "D2": -0.0069444444444444475,
+        "I12": -0.020833333333333336,
+        "K": {
+          "V1:A1": -0.041666666666666664,
+          "V1:A2": 0.0069444444444444475,
+          "V2:A1": -0.013888888888888881,
+          "V2:A2": 0.013888888888888895
+        }
+      },
+      "b0_ceiling_rate": 0.6666666666666666
+    }
+  },
+  "verifier_accuracy": {
+    "V1": {
+      "overall": 0.8333333333333334,
+      "sensitivity": 0.75,
+      "specificity": 0.9166666666666666
+    },
+    "V2": {
+      "overall": 1,
+      "sensitivity": 1,
+      "specificity": 1
+    }
+  },
+  "bootstrap_iterations": 2000,
+  "http_attempts": 868
+}

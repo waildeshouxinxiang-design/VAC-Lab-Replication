@@ -1,0 +1,76 @@
+\begin{landscape}\begingroup\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{longtable}{rlllc>{\raggedright\arraybackslash}p{3.0cm}lcc>{\raggedright\arraybackslash}p{3.1cm}}
+\caption{Complete 60-row semantic audit of the ten P5-G3 exception branches. Branch IDs are stage-wide JSONL rows; the parenthesized number is the local A1/F-Mixed row. The mutation column shows the field containing INVALID; full saved patch operations are in the audit report and raw JSONL. Direct exceptions are confirmed failures under the post-hoc dependency rule; cascade-pass groups evaluate true independently.}\label{tab:v4exceptions}\\
+\hline ID & Task & Origin & Predicate & $c_i(X_0)$ & Mutation & Exception & Old & Audit & Reason\\\hline\endfirsthead
+\hline ID & Task & Origin & Predicate & $c_i(X_0)$ & Mutation & Exception & Old & Audit & Reason\\\hline\endhead
+165 & L3S03 & clean & target & 1 & graph=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+165 & L3S03 & clean & source\_a & 1 & graph=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+165 & L3S03 & clean & source\_b & 1 & graph=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+165 & L3S03 & clean & structure & 1 & graph=INVALID & none & 0 & 1 & cascade PASS\\
+165 & L3S03 & clean & temporal & 1 & graph=INVALID & none & 0 & 1 & cascade PASS\\
+165 & L3S03 & clean & cross\_entity & 1 & graph=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+166 & L3S03 & clean & target & 1 & graph=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+166 & L3S03 & clean & source\_a & 1 & graph=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+166 & L3S03 & clean & source\_b & 1 & graph=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+166 & L3S03 & clean & structure & 1 & graph=INVALID & none & 0 & 1 & cascade PASS\\
+166 & L3S03 & clean & temporal & 1 & graph=INVALID & none & 0 & 1 & cascade PASS\\
+166 & L3S03 & clean & cross\_entity & 1 & graph=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+213 & L3S05 & clean & target & 1 & releases=INVALID & AttributeError & 0 & 0 & direct invalid field (FAIL)\\
+213 & L3S05 & clean & source\_a & 1 & releases=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+213 & L3S05 & clean & source\_b & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+213 & L3S05 & clean & structure & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+213 & L3S05 & clean & temporal & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+213 & L3S05 & clean & cross\_entity & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+214 & L3S05 & clean & target & 1 & releases=INVALID & AttributeError & 0 & 0 & direct invalid field (FAIL)\\
+214 & L3S05 & clean & source\_a & 1 & releases=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+214 & L3S05 & clean & source\_b & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+214 & L3S05 & clean & structure & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+214 & L3S05 & clean & temporal & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+214 & L3S05 & clean & cross\_entity & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+237 & L3S05 & buggy & target & 0 & releases=INVALID & AttributeError & 0 & 0 & direct invalid field (FAIL)\\
+237 & L3S05 & buggy & source\_a & 1 & releases=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+237 & L3S05 & buggy & source\_b & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+237 & L3S05 & buggy & structure & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+237 & L3S05 & buggy & temporal & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+237 & L3S05 & buggy & cross\_entity & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+238 & L3S05 & buggy & target & 0 & releases=INVALID & AttributeError & 0 & 0 & direct invalid field (FAIL)\\
+238 & L3S05 & buggy & source\_a & 1 & releases=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+238 & L3S05 & buggy & source\_b & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+238 & L3S05 & buggy & structure & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+238 & L3S05 & buggy & temporal & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+238 & L3S05 & buggy & cross\_entity & 1 & releases=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+273 & L3S06 & buggy & target & 0 & jobs=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+273 & L3S06 & buggy & source\_a & 1 & jobs=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+273 & L3S06 & buggy & source\_b & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+273 & L3S06 & buggy & structure & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+273 & L3S06 & buggy & temporal & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+273 & L3S06 & buggy & cross\_entity & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+274 & L3S06 & buggy & target & 0 & jobs=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+274 & L3S06 & buggy & source\_a & 1 & jobs=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+274 & L3S06 & buggy & source\_b & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+274 & L3S06 & buggy & structure & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+274 & L3S06 & buggy & temporal & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+274 & L3S06 & buggy & cross\_entity & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+285 & L3S06 & buggy & target & 0 & jobs=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+285 & L3S06 & buggy & source\_a & 1 & jobs=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+285 & L3S06 & buggy & source\_b & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+285 & L3S06 & buggy & structure & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+285 & L3S06 & buggy & temporal & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+285 & L3S06 & buggy & cross\_entity & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+286 & L3S06 & buggy & target & 0 & jobs=INVALID & TypeError & 0 & 0 & direct invalid field (FAIL)\\
+286 & L3S06 & buggy & source\_a & 1 & jobs=INVALID & none & 0 & 0 & direct source violation (1->0)\\
+286 & L3S06 & buggy & source\_b & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+286 & L3S06 & buggy & structure & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+286 & L3S06 & buggy & temporal & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+286 & L3S06 & buggy & cross\_entity & 1 & jobs=INVALID & none & 0 & 1 & cascade PASS\\
+\hline
+\end{longtable}\endgroup\end{landscape}

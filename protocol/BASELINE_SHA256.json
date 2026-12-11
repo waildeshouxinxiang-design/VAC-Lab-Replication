@@ -1,0 +1,186 @@
+{
+  "engineering_baseline": "VAC-Lab v0.2.0-local",
+  "protocol_version": "0.2",
+  "files": {
+    "vaclab/tasks.py": "517409758fabfb5d34d00e1e355bf92b8acbe1634d4e9322d402e47fb30c3eed",
+    "vaclab/prompts.py": "4644fa7e28b6276e23882b84a842157024c3625fdfdc7376d5b41fb2bfb4d0b0",
+    "vaclab/evaluate.py": "07075dc8f5d292711df76f3c1dc476ffaa80f5c04c9c7610f856f92f40a45fc5",
+    "vaclab/models.py": "004c1bd744e2a93f87e06307d06dbb14ed26753c8440fa6b8ca4ad499b30518e",
+    "vaclab/worker.py": "96ecbb0ecd754e7aa1fd46d0290d260f715fbeaab43ab352aebc259c582388a6",
+    "vaclab/run.py": "8ae9353ae8181b98293a404c50ec8ec1695ad4f366841303b941bee9a6988224",
+    "vaclab/analyze.py": "cda0c923e8cc112153b022eed0638306f3828f1217e680d676dce2a033a09772",
+    "examples/config.json": "04dd006d2722a638848840cee5c02038cfba42515b3e1c56fffe607238f307cc",
+    "examples/config_p2b_pilot.json": "29ea11be1211896033041f20962c31d3fdc53843affa9c868d27c67f13b4be91",
+    "examples/config_p3_formal.json": "0f81e725a55cf83878826a01f3e446a863565e4a9621b9b89a037a83a0bfaf33"
+  },
+  "tasks": {
+    "C01": {
+      "m": 3,
+      "check_groups": [
+        "threshold",
+        "tiers",
+        "free_shipping"
+      ],
+      "target_buggy_group": "threshold",
+      "is_hard_constraint": {
+        "threshold": true,
+        "tiers": true,
+        "free_shipping": true
+      }
+    },
+    "C02": {
+      "m": 3,
+      "check_groups": [
+        "dedup",
+        "normalize",
+        "sort"
+      ],
+      "target_buggy_group": "dedup",
+      "is_hard_constraint": {
+        "dedup": true,
+        "normalize": true,
+        "sort": true
+      }
+    },
+    "C03": {
+      "m": 3,
+      "check_groups": [
+        "equal",
+        "excess",
+        "ordinary"
+      ],
+      "target_buggy_group": "equal",
+      "is_hard_constraint": {
+        "equal": true,
+        "excess": true,
+        "ordinary": true
+      }
+    },
+    "C04": {
+      "m": 3,
+      "check_groups": [
+        "window_one",
+        "windows",
+        "invalid_empty"
+      ],
+      "target_buggy_group": "window_one",
+      "is_hard_constraint": {
+        "window_one": true,
+        "windows": true,
+        "invalid_empty": true
+      }
+    },
+    "C05": {
+      "m": 3,
+      "check_groups": [
+        "false_override",
+        "other_override",
+        "immutability"
+      ],
+      "target_buggy_group": "false_override",
+      "is_hard_constraint": {
+        "false_override": true,
+        "other_override": true,
+        "immutability": true
+      }
+    },
+    "C06": {
+      "m": 3,
+      "check_groups": [
+        "cap",
+        "growth",
+        "invalid"
+      ],
+      "target_buggy_group": "cap",
+      "is_hard_constraint": {
+        "cap": true,
+        "growth": true,
+        "invalid": true
+      }
+    },
+    "S01": {
+      "m": 3,
+      "check_groups": [
+        "missing_event",
+        "order",
+        "owner"
+      ],
+      "target_buggy_group": "missing_event",
+      "is_hard_constraint": {
+        "missing_event": true,
+        "order": true,
+        "owner": true
+      }
+    },
+    "S02": {
+      "m": 3,
+      "check_groups": [
+        "available",
+        "stock",
+        "sku"
+      ],
+      "target_buggy_group": "available",
+      "is_hard_constraint": {
+        "available": true,
+        "stock": true,
+        "sku": true
+      }
+    },
+    "S03": {
+      "m": 3,
+      "check_groups": [
+        "readiness",
+        "approvals",
+        "identity"
+      ],
+      "target_buggy_group": "readiness",
+      "is_hard_constraint": {
+        "readiness": true,
+        "approvals": true,
+        "identity": true
+      }
+    },
+    "S04": {
+      "m": 3,
+      "check_groups": [
+        "expired",
+        "valid",
+        "user"
+      ],
+      "target_buggy_group": "expired",
+      "is_hard_constraint": {
+        "expired": true,
+        "valid": true,
+        "user": true
+      }
+    },
+    "S05": {
+      "m": 3,
+      "check_groups": [
+        "latest",
+        "releases",
+        "module"
+      ],
+      "target_buggy_group": "latest",
+      "is_hard_constraint": {
+        "latest": true,
+        "releases": true,
+        "module": true
+      }
+    },
+    "S06": {
+      "m": 3,
+      "check_groups": [
+        "order",
+        "contents",
+        "metadata"
+      ],
+      "target_buggy_group": "order",
+      "is_hard_constraint": {
+        "order": true,
+        "contents": true,
+        "metadata": true
+      }
+    }
+  }
+}

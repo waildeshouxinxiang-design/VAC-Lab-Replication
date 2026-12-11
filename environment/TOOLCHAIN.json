@@ -1,0 +1,6 @@
+{
+  "python_minimum": "3.11",
+  "tested_python": "3.14.4",
+  "tectonic": "Tectonic 0.17.0+20260731",
+  "model_api_calls": 0
+}

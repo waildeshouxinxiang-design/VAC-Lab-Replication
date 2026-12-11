@@ -1,0 +1,205 @@
+{
+  "policies": {
+    "S0": {
+      "utility": 0.06666666666666667,
+      "delta_u": 0.0,
+      "regret": 0.02309027777777778,
+      "hard_violation": 0.041666666666666664,
+      "collateral_regression": 0.041666666666666664,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 59850,
+      "completion_tokens": 7628,
+      "latency_ms": 428196.79,
+      "delta_u_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "S1": {
+      "utility": 0.08715277777777777,
+      "delta_u": 0.02048611111111111,
+      "regret": 0.0026041666666666665,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 79762,
+      "completion_tokens": 7718,
+      "latency_ms": 367523.34,
+      "delta_u_ci95": [
+        0.0,
+        0.04357638888888889
+      ]
+    },
+    "S2": {
+      "utility": 0.08715277777777777,
+      "delta_u": 0.02048611111111111,
+      "regret": 0.0026041666666666665,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 79762,
+      "completion_tokens": 7718,
+      "latency_ms": 367523.34,
+      "delta_u_ci95": [
+        0.0,
+        0.04357638888888889
+      ]
+    },
+    "S3": {
+      "utility": 0.08715277777777777,
+      "delta_u": 0.02048611111111111,
+      "regret": 0.0026041666666666665,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 79762,
+      "completion_tokens": 7718,
+      "latency_ms": 367523.34,
+      "delta_u_ci95": [
+        0.0,
+        0.04357638888888889
+      ]
+    },
+    "S3-Matched": {
+      "utility": 0.06909722222222223,
+      "delta_u": 0.002430555555555556,
+      "regret": 0.02065972222222222,
+      "hard_violation": 0.020833333333333332,
+      "collateral_regression": 0.020833333333333332,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 69606,
+      "completion_tokens": 6562,
+      "latency_ms": 352205.07,
+      "delta_u_ci95": [
+        -0.005208333333333333,
+        0.0125
+      ]
+    },
+    "S4": {
+      "utility": 0.06909722222222223,
+      "delta_u": 0.002430555555555556,
+      "regret": 0.02065972222222222,
+      "hard_violation": 0.020833333333333332,
+      "collateral_regression": 0.020833333333333332,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 69606,
+      "completion_tokens": 6562,
+      "latency_ms": 352205.07,
+      "delta_u_ci95": [
+        -0.005208333333333333,
+        0.0125
+      ]
+    },
+    "Hindsight": {
+      "utility": 0.08975694444444444,
+      "delta_u": 0.02309027777777778,
+      "regret": 0.0,
+      "hard_violation": 0.005208333333333333,
+      "collateral_regression": 0.005208333333333333,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 64676,
+      "completion_tokens": 8451,
+      "latency_ms": 498442.57999999996,
+      "delta_u_ci95": [
+        0.005208333333333333,
+        0.0453125
+      ]
+    },
+    "S0-VerifierOnly": {
+      "utility": 0.06996527777777778,
+      "delta_u": 0.003298611111111111,
+      "regret": 0.019791666666666666,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 78818,
+      "completion_tokens": 6200,
+      "latency_ms": 423492.0500000001,
+      "delta_u_ci95": [
+        -0.0078125,
+        0.015104166666666667
+      ]
+    },
+    "S1-VerifierOnly": {
+      "utility": 0.08715277777777777,
+      "delta_u": 0.02048611111111111,
+      "regret": 0.0026041666666666665,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 79762,
+      "completion_tokens": 7718,
+      "latency_ms": 367523.34,
+      "delta_u_ci95": [
+        0.0,
+        0.04357638888888889
+      ]
+    },
+    "S2-VerifierOnly": {
+      "utility": 0.08715277777777777,
+      "delta_u": 0.02048611111111111,
+      "regret": 0.0026041666666666665,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 79762,
+      "completion_tokens": 7718,
+      "latency_ms": 367523.34,
+      "delta_u_ci95": [
+        0.0,
+        0.04357638888888889
+      ]
+    },
+    "S3-VerifierOnly": {
+      "utility": 0.08715277777777777,
+      "delta_u": 0.02048611111111111,
+      "regret": 0.0026041666666666665,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 79762,
+      "completion_tokens": 7718,
+      "latency_ms": 367523.34,
+      "delta_u_ci95": [
+        0.0,
+        0.04357638888888889
+      ]
+    },
+    "S3-Matched-VerifierOnly": {
+      "utility": 0.06996527777777778,
+      "delta_u": 0.003298611111111111,
+      "regret": 0.019791666666666666,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 78818,
+      "completion_tokens": 6200,
+      "latency_ms": 423492.0500000001,
+      "delta_u_ci95": [
+        -0.0078125,
+        0.015104166666666667
+      ]
+    },
+    "S4-VerifierOnly": {
+      "utility": 0.06996527777777778,
+      "delta_u": 0.003298611111111111,
+      "regret": 0.019791666666666666,
+      "hard_violation": 0.0,
+      "collateral_regression": 0.0,
+      "clean_state_damage": 0.0,
+      "prompt_tokens": 78818,
+      "completion_tokens": 6200,
+      "latency_ms": 423492.0500000001,
+      "delta_u_ci95": [
+        -0.0078125,
+        0.015104166666666667
+      ]
+    }
+  },
+  "prediction_error": {
+    "MAE": 0.017100694444444446,
+    "RMSE": 0.02127710236090768
+  },
+  "bootstrap_iterations": 2000,
+  "base_task_clusters": 12
+}

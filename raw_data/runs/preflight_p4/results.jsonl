@@ -1,0 +1,4 @@
+{"completion_tokens":62,"error":null,"passed":true,"prompt_tokens":89,"returned_model":"gpt-5.4-mini-2026-03-17","role_id":"V1","status_code":200}
+{"completion_tokens":28,"error":null,"passed":true,"prompt_tokens":316,"returned_model":"gpt-5.4-mini-2026-03-17","role_id":"A1","status_code":200}
+{"completion_tokens":58,"error":null,"passed":true,"prompt_tokens":109,"returned_model":"deepseek-flash","role_id":"V2","status_code":200}
+{"completion_tokens":30,"error":null,"passed":true,"prompt_tokens":347,"returned_model":"deepseek-flash","role_id":"A2","status_code":200}

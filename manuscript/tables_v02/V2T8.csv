@@ -1,0 +1,8 @@
+Phase,Buggy n,Full,Repair + reg.,Unresolved,Degraded,Clean preserved,Clean damage
+P3,384,355,4,25,0,383,1
+P4_E1,120,86,0,34,0,120,0
+P4_E2,48,40,4,4,0,36,12
+P5_calibration,384,359,0,25,0,382,2
+P5_G1,384,313,8,61,2,384,0
+P5_G2,240,171,6,63,0,236,4
+P5_G3,144,113,12,13,6,139,5

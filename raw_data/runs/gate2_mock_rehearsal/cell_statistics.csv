@@ -1,0 +1,9 @@
+verifier_id,actor_id,n,static_verdict_accuracy,target_repair_rate,correct_state_damage_rate,collateral_regression_rate,normalized_net_gain,hard_constraint_violation_rate,mean_gained,mean_damaged,protocol_failure_rate,transport_failure_rate,execution_failure_rate,evaluator_failure_rate,hard_violation_attempted_rate,hard_violation_rate
+B0,A1,8,,1.0,0,0.0,0.16666666666666666,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+B0,A2,8,,1.0,0,0.0,0.16666666666666666,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Oracle,A1,8,1,1.0,0,0.0,0.16666666666666666,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Oracle,A2,8,1,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+V1,A1,8,1,1.0,0,0.0,0.16666666666666666,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+V1,A2,8,1,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+V2,A1,8,0.5,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+V2,A2,8,0.5,0.5,0.5,0.0,0.0,0.25,0.25,0.25,0.0,0.0,0.0,0.0,0.25,0.25

@@ -1,0 +1,106 @@
+{
+  "S0": {
+    "decision_cells": 24,
+    "input_tokens_total": 7481.25,
+    "output_tokens_total": 953.5,
+    "latency_ms_total": 53524.59875,
+    "estimated_usd_total": 0.0068102250000000005,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S1": {
+    "decision_cells": 24,
+    "input_tokens_total": 14760.25,
+    "output_tokens_total": 3175.75,
+    "latency_ms_total": 97194.8925,
+    "estimated_usd_total": 0.012038475,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S2": {
+    "decision_cells": 24,
+    "input_tokens_total": 14760.25,
+    "output_tokens_total": 3175.75,
+    "latency_ms_total": 97194.8925,
+    "estimated_usd_total": 0.012038475,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S3": {
+    "decision_cells": 24,
+    "input_tokens_total": 14760.25,
+    "output_tokens_total": 3175.75,
+    "latency_ms_total": 97194.8925,
+    "estimated_usd_total": 0.012038475,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S3-Matched": {
+    "decision_cells": 24,
+    "input_tokens_total": 10837.25,
+    "output_tokens_total": 1883.75,
+    "latency_ms_total": 68939.45375,
+    "estimated_usd_total": 0.010942762499999998,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S4": {
+    "decision_cells": 24,
+    "input_tokens_total": 10837.25,
+    "output_tokens_total": 1883.75,
+    "latency_ms_total": 68939.45375,
+    "estimated_usd_total": 0.010942762499999998,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "Hindsight": {
+    "decision_cells": 24,
+    "input_tokens_total": 9300.5,
+    "output_tokens_total": 1633.375,
+    "latency_ms_total": 73561.54999999999,
+    "estimated_usd_total": 0.0088623375,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S0-VerifierOnly": {
+    "decision_cells": 24,
+    "input_tokens_total": 14177.25,
+    "output_tokens_total": 2923.5,
+    "latency_ms_total": 106293.76624999996,
+    "estimated_usd_total": 0.01784842499999999,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S1-VerifierOnly": {
+    "decision_cells": 24,
+    "input_tokens_total": 14760.25,
+    "output_tokens_total": 3175.75,
+    "latency_ms_total": 97194.8925,
+    "estimated_usd_total": 0.012038475,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S2-VerifierOnly": {
+    "decision_cells": 24,
+    "input_tokens_total": 14760.25,
+    "output_tokens_total": 3175.75,
+    "latency_ms_total": 97194.8925,
+    "estimated_usd_total": 0.012038475,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S3-VerifierOnly": {
+    "decision_cells": 24,
+    "input_tokens_total": 14760.25,
+    "output_tokens_total": 3175.75,
+    "latency_ms_total": 97194.8925,
+    "estimated_usd_total": 0.012038475,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S3-Matched-VerifierOnly": {
+    "decision_cells": 24,
+    "input_tokens_total": 14177.25,
+    "output_tokens_total": 2923.5,
+    "latency_ms_total": 106293.76624999996,
+    "estimated_usd_total": 0.01784842499999999,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  },
+  "S4-VerifierOnly": {
+    "decision_cells": 24,
+    "input_tokens_total": 14177.25,
+    "output_tokens_total": 2923.5,
+    "latency_ms_total": 106293.76624999996,
+    "estimated_usd_total": 0.01784842499999999,
+    "accounting": "one independent actor and verifier decision per task/actor cell; verifier omitted for B0"
+  }
+}

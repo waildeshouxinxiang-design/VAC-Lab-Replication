@@ -1,0 +1,244 @@
+{
+  "snapshots": 4,
+  "feedback": 32,
+  "runs": 64,
+  "api_requests": 82,
+  "protocol_compliance_rate": 1.0,
+  "branch_completion_rate": 1.0,
+  "telemetry": {
+    "prompt_tokens_total": 19962,
+    "completion_tokens_total": 3326,
+    "latency_ms_total": 437403.52,
+    "prompt_tokens": {
+      "mean": 207.9375,
+      "median": 217.0,
+      "p95": 390.25
+    },
+    "completion_tokens": {
+      "mean": 34.645833333333336,
+      "median": 27.0,
+      "p95": 105.75
+    },
+    "latency_ms": {
+      "mean": 4556.286666666667,
+      "median": 4111.425,
+      "p95": 8691.855
+    },
+    "estimated_usd": 0.021183,
+    "baseline_estimate_usd": 1.18
+  },
+  "failure_taxonomy": {
+    "protocol_failure": 0,
+    "transport_failure": 0,
+    "execution_failure": 0,
+    "evaluator_failure": 0,
+    "hard_violation_attempted": 0,
+    "hard_violation": 0
+  },
+  "returned_models": [
+    "deepseek-flash",
+    "gpt-5.4-mini-2026-03-17"
+  ],
+  "actual_http_attempts": 82,
+  "cells": [
+    {
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "n": 8,
+      "static_verdict_accuracy": null,
+      "target_repair_rate": 0.5,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.08333333333333333,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.25,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    },
+    {
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "n": 8,
+      "static_verdict_accuracy": null,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    },
+    {
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "n": 8,
+      "static_verdict_accuracy": 1,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    },
+    {
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "n": 8,
+      "static_verdict_accuracy": 1,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    },
+    {
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "n": 8,
+      "static_verdict_accuracy": 0.75,
+      "target_repair_rate": 0.5,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.08333333333333333,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.25,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    },
+    {
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "n": 8,
+      "static_verdict_accuracy": 0.75,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    },
+    {
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "n": 8,
+      "static_verdict_accuracy": 1,
+      "target_repair_rate": 0.5,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.08333333333333333,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.25,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    },
+    {
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "n": 8,
+      "static_verdict_accuracy": 1,
+      "target_repair_rate": 0.75,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.125,
+      "hard_constraint_violation_rate": 0.0,
+      "mean_gained": 0.375,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0
+    }
+  ],
+  "incremental_utility": {
+    "V1:A1": 0.0,
+    "V1:A2": 0.0,
+    "V2:A1": 0.0,
+    "V2:A2": -0.04166666666666666
+  },
+  "contrasts": {
+    "D1": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "D2": {
+      "estimate": 0.04166666666666666,
+      "ci95": [
+        0.0,
+        0.08333333333333333
+      ]
+    },
+    "I12": {
+      "estimate": -0.04166666666666666,
+      "ci95": [
+        -0.08333333333333333,
+        0.0
+      ]
+    }
+  },
+  "decomposition": {
+    "D1": {
+      "gain_difference": 0.0,
+      "damage_difference": 0.0,
+      "net_difference": 0.0
+    },
+    "D2": {
+      "gain_difference": 0.04166666666666666,
+      "damage_difference": 0.0,
+      "net_difference": 0.04166666666666666
+    },
+    "rank_reversal": false
+  },
+  "bootstrap": {
+    "unit": "base_task",
+    "iterations": 2000,
+    "seed": 1729
+  }
+}

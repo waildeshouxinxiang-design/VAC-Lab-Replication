@@ -1,0 +1,10 @@
+\begin{table}[htbp]\centering\caption{Frozen P5 selection strategies. Candidate tie order is $B_0$, V1, V2. S1 excludes $B_0$ by design. S4 uses the pre-frozen empty-false-negative-cell fallback.}\label{tab:v4strategy}
+\resizebox{\linewidth}{!}{\begin{tabular}{lllllll}\hline
+Rule & Selection score & Uses $B_0$ & Strata & Frozen mapping & Tie order & Fallback\\\hline
+S0 & Always $B_0$ & Yes & None & All $B_0$ & N/A & N/A\\
+S1 & Highest verifier static accuracy & No & Global & Same V on all strata & V1 before V2 & Accuracy tie: V1\\
+S2 & Highest pooled calibration $U$ & Yes & Global & Same choice on all strata & $B_0$, V1, V2 & None; balanced data\\
+S3 & Highest actor-pooled calibration $U$ & Yes & Actor & Per actor & $B_0$, V1, V2 & None; balanced data\\
+S3-Matched & Highest matched calibration $U$ & Yes & Actor,kind,level & Per frozen eight strata & $B_0$, V1, V2 & None; balanced data\\
+S4 & Highest plug-in predicted $K$ & Yes & Actor,kind,level & Per frozen eight strata & $B_0$, V1, V2 & Actor-pooled $r_F$; else zero\\
+\hline\end{tabular}}\end{table}

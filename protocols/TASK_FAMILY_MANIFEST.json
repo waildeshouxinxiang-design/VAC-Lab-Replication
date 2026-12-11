@@ -1,0 +1,170 @@
+[
+  {
+    "family": "pricing",
+    "kind": "code",
+    "level": "L2",
+    "split": "calibration",
+    "task_id": "L2C01"
+  },
+  {
+    "family": "normalization",
+    "kind": "code",
+    "level": "L2",
+    "split": "calibration",
+    "task_id": "L2C02"
+  },
+  {
+    "family": "allocation",
+    "kind": "code",
+    "level": "L2",
+    "split": "calibration",
+    "task_id": "L2C03"
+  },
+  {
+    "family": "time_window",
+    "kind": "code",
+    "level": "L2",
+    "split": "heldout",
+    "task_id": "L2C04"
+  },
+  {
+    "family": "policy_precedence",
+    "kind": "code",
+    "level": "L2",
+    "split": "heldout",
+    "task_id": "L2C05"
+  },
+  {
+    "family": "retry_schedule",
+    "kind": "code",
+    "level": "L2",
+    "split": "heldout",
+    "task_id": "L2C06"
+  },
+  {
+    "family": "pricing",
+    "kind": "code",
+    "level": "L3",
+    "split": "calibration",
+    "task_id": "L3C01"
+  },
+  {
+    "family": "normalization",
+    "kind": "code",
+    "level": "L3",
+    "split": "calibration",
+    "task_id": "L3C02"
+  },
+  {
+    "family": "allocation",
+    "kind": "code",
+    "level": "L3",
+    "split": "calibration",
+    "task_id": "L3C03"
+  },
+  {
+    "family": "time_window",
+    "kind": "code",
+    "level": "L3",
+    "split": "heldout",
+    "task_id": "L3C04"
+  },
+  {
+    "family": "policy_precedence",
+    "kind": "code",
+    "level": "L3",
+    "split": "heldout",
+    "task_id": "L3C05"
+  },
+  {
+    "family": "retry_schedule",
+    "kind": "code",
+    "level": "L3",
+    "split": "heldout",
+    "task_id": "L3C06"
+  },
+  {
+    "family": "ledger",
+    "kind": "state",
+    "level": "L2",
+    "split": "calibration",
+    "task_id": "L2S01"
+  },
+  {
+    "family": "capacity",
+    "kind": "state",
+    "level": "L2",
+    "split": "calibration",
+    "task_id": "L2S02"
+  },
+  {
+    "family": "entitlement",
+    "kind": "state",
+    "level": "L2",
+    "split": "calibration",
+    "task_id": "L2S03"
+  },
+  {
+    "family": "version",
+    "kind": "state",
+    "level": "L2",
+    "split": "heldout",
+    "task_id": "L2S04"
+  },
+  {
+    "family": "scheduling",
+    "kind": "state",
+    "level": "L2",
+    "split": "heldout",
+    "task_id": "L2S05"
+  },
+  {
+    "family": "workflow",
+    "kind": "state",
+    "level": "L2",
+    "split": "heldout",
+    "task_id": "L2S06"
+  },
+  {
+    "family": "ledger",
+    "kind": "state",
+    "level": "L3",
+    "split": "calibration",
+    "task_id": "L3S01"
+  },
+  {
+    "family": "capacity",
+    "kind": "state",
+    "level": "L3",
+    "split": "calibration",
+    "task_id": "L3S02"
+  },
+  {
+    "family": "workflow",
+    "kind": "state",
+    "level": "L3",
+    "split": "heldout",
+    "task_id": "L3S03"
+  },
+  {
+    "family": "entitlement",
+    "kind": "state",
+    "level": "L3",
+    "split": "calibration",
+    "task_id": "L3S04"
+  },
+  {
+    "family": "version",
+    "kind": "state",
+    "level": "L3",
+    "split": "heldout",
+    "task_id": "L3S05"
+  },
+  {
+    "family": "scheduling",
+    "kind": "state",
+    "level": "L3",
+    "split": "heldout",
+    "task_id": "L3S06"
+  }
+]

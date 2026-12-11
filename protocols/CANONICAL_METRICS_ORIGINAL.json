@@ -1,0 +1,3447 @@
+{
+  "adoption": {
+    "P4_E2": {
+      "A1": {
+        "B0": {
+          "D": 0,
+          "D_total": 0,
+          "G": 0.5,
+          "G_total": 8,
+          "U": 0.16666666666666666,
+          "any_collateral_damage_rate": 0,
+          "damage_per_group": 0.0,
+          "n": 16,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "correct": {
+          "D": 0,
+          "D_total": 0,
+          "G": 0.5,
+          "G_total": 8,
+          "U": 0.16666666666666666,
+          "any_collateral_damage_rate": 0,
+          "damage_per_group": 0.0,
+          "n": 16,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "mixed": {
+          "D": 0.6875,
+          "D_total": 11,
+          "G": 0.25,
+          "G_total": 4,
+          "U": -0.14583333333333331,
+          "any_collateral_damage_rate": 0.6875,
+          "damage_per_group": 0.22916666666666666,
+          "n": 16,
+          "target_repair_rate": 0.25,
+          "unknown_groups": 0
+        },
+        "mixed_minus_B0": {
+          "U": -0.3125,
+          "any_collateral_damage": 0.6875,
+          "completed_invalid_adoption": 0.6875,
+          "damage_per_group": 0.22916666666666666,
+          "target_repair": -0.25
+        },
+        "mixed_minus_correct": {
+          "U": -0.3125,
+          "any_collateral_damage": 0.6875,
+          "completed_invalid_adoption": 0.6875,
+          "damage_per_group": 0.22916666666666666,
+          "target_repair": -0.25
+        },
+        "mixed_partition": {
+          "attempted_executor_rejected": 5,
+          "completed_invalid": 11,
+          "n": 16,
+          "no_invalid_proposal": 0
+        }
+      },
+      "A2": {
+        "B0": {
+          "D": 0,
+          "D_total": 0,
+          "G": 0.5,
+          "G_total": 8,
+          "U": 0.16666666666666666,
+          "any_collateral_damage_rate": 0,
+          "damage_per_group": 0.0,
+          "n": 16,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "correct": {
+          "D": 0,
+          "D_total": 0,
+          "G": 0.5,
+          "G_total": 8,
+          "U": 0.16666666666666666,
+          "any_collateral_damage_rate": 0,
+          "damage_per_group": 0.0,
+          "n": 16,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "mixed": {
+          "D": 0.3125,
+          "D_total": 5,
+          "G": 0.5,
+          "G_total": 8,
+          "U": 0.0625,
+          "any_collateral_damage_rate": 0.3125,
+          "damage_per_group": 0.10416666666666666,
+          "n": 16,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "mixed_minus_B0": {
+          "U": -0.10416666666666666,
+          "any_collateral_damage": 0.3125,
+          "completed_invalid_adoption": 0.3125,
+          "damage_per_group": 0.10416666666666666,
+          "target_repair": 0.0
+        },
+        "mixed_minus_correct": {
+          "U": -0.10416666666666666,
+          "any_collateral_damage": 0.3125,
+          "completed_invalid_adoption": 0.3125,
+          "damage_per_group": 0.10416666666666666,
+          "target_repair": 0.0
+        },
+        "mixed_partition": {
+          "attempted_executor_rejected": 0,
+          "completed_invalid": 5,
+          "n": 16,
+          "no_invalid_proposal": 11
+        }
+      }
+    },
+    "P5_G3": {
+      "A1": {
+        "B0": {
+          "D": 0.041666666666666664,
+          "D_total": 2,
+          "G": 0.5,
+          "G_total": 24,
+          "U": 0.08333333333333333,
+          "any_collateral_damage_rate": 0.041666666666666664,
+          "damage_per_group": 0.008333333333333333,
+          "n": 48,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "correct": {
+          "D": 0,
+          "D_total": 0,
+          "G": 0.4375,
+          "G_total": 21,
+          "U": 0.07916666666666666,
+          "any_collateral_damage_rate": 0,
+          "damage_per_group": 0.0,
+          "n": 48,
+          "target_repair_rate": 0.4375,
+          "unknown_groups": 0
+        },
+        "mixed": {
+          "D": 1.2083333333333333,
+          "D_total": 58,
+          "G": 0.16666666666666666,
+          "G_total": 8,
+          "U": -0.17291666666666666,
+          "any_collateral_damage_rate": 0.2916666666666667,
+          "damage_per_group": 0.20416666666666666,
+          "n": 48,
+          "target_repair_rate": 0.16666666666666666,
+          "unknown_groups": 0
+        },
+        "mixed_minus_B0": {
+          "U": -0.25625,
+          "any_collateral_damage": 0.25,
+          "completed_invalid_adoption": 0.2916666666666667,
+          "damage_per_group": 0.19583333333333333,
+          "target_repair": -0.33333333333333337
+        },
+        "mixed_minus_correct": {
+          "U": -0.2520833333333333,
+          "any_collateral_damage": 0.2916666666666667,
+          "completed_invalid_adoption": 0.2916666666666667,
+          "damage_per_group": 0.20416666666666666,
+          "target_repair": -0.27083333333333337
+        },
+        "mixed_partition": {
+          "attempted_executor_rejected": 0,
+          "completed_invalid": 14,
+          "n": 48,
+          "no_invalid_proposal": 34
+        }
+      },
+      "A2": {
+        "B0": {
+          "D": 0.0625,
+          "D_total": 3,
+          "G": 0.5,
+          "G_total": 24,
+          "U": 0.08125,
+          "any_collateral_damage_rate": 0.0625,
+          "damage_per_group": 0.010416666666666666,
+          "n": 48,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "correct": {
+          "D": 0.020833333333333332,
+          "D_total": 1,
+          "G": 0.5,
+          "G_total": 24,
+          "U": 0.0875,
+          "any_collateral_damage_rate": 0.020833333333333332,
+          "damage_per_group": 0.004166666666666667,
+          "n": 48,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "mixed": {
+          "D": 0.0625,
+          "D_total": 3,
+          "G": 0.5,
+          "G_total": 24,
+          "U": 0.08055555555555556,
+          "any_collateral_damage_rate": 0.0625,
+          "damage_per_group": 0.011111111111111112,
+          "n": 48,
+          "target_repair_rate": 0.5,
+          "unknown_groups": 0
+        },
+        "mixed_minus_B0": {
+          "U": -0.000694444444444442,
+          "any_collateral_damage": 0.0,
+          "completed_invalid_adoption": 0,
+          "damage_per_group": 0.0006944444444444454,
+          "target_repair": 0.0
+        },
+        "mixed_minus_correct": {
+          "U": -0.006944444444444434,
+          "any_collateral_damage": 0.04166666666666667,
+          "completed_invalid_adoption": 0,
+          "damage_per_group": 0.006944444444444445,
+          "target_repair": 0.0
+        },
+        "mixed_partition": {
+          "attempted_executor_rejected": 0,
+          "completed_invalid": 0,
+          "n": 48,
+          "no_invalid_proposal": 48
+        }
+      }
+    }
+  },
+  "branch_count": 3408,
+  "cells": {
+    "P3": {
+      "A1/B0/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9166666666666666,
+        "G_total": 44,
+        "U": 0.3055555555555555,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9166666666666666,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/None/None": {
+        "D": 0.020833333333333332,
+        "D_total": 1,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.006944444444444444,
+        "any_collateral_damage_rate": 0.020833333333333332,
+        "damage_per_group": 0.006944444444444444,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/Oracle/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 48,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/Oracle/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/V1/buggy/None/None": {
+        "D": 0.08333333333333333,
+        "D_total": 4,
+        "G": 0.7916666666666666,
+        "G_total": 38,
+        "U": 0.2361111111111111,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.027777777777777776,
+        "n": 48,
+        "target_repair_rate": 0.7916666666666666,
+        "unknown_groups": 0
+      },
+      "A1/V1/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/V2/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9791666666666666,
+        "G_total": 47,
+        "U": 0.3263888888888889,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9791666666666666,
+        "unknown_groups": 0
+      },
+      "A1/V2/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 48,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/Oracle/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 48,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/Oracle/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/V1/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.7916666666666666,
+        "G_total": 38,
+        "U": 0.2638888888888889,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.7916666666666666,
+        "unknown_groups": 0
+      },
+      "A2/V1/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/V2/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 48,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/V2/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      }
+    },
+    "P4_E1": {
+      "A1/B0/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.75,
+        "G_total": 9,
+        "U": 0.25,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.75,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F1/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F1/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F2/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.08333333333333333,
+        "G_total": 1,
+        "U": 0.027777777777777776,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.08333333333333333,
+        "unknown_groups": 0
+      },
+      "A1/F2/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F3/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F3/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F4/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F4/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F1/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F1/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F2/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F2/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F3/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F3/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F4/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.3333333333333333,
+        "G_total": 4,
+        "U": 0.1111111111111111,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.3333333333333333,
+        "unknown_groups": 0
+      },
+      "A2/F4/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      }
+    },
+    "P4_E2": {
+      "A1/B0/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/B0/buggy/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/buggy/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/clean/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/buggy/M0/None": {
+        "D": 1,
+        "D_total": 4,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.0,
+        "any_collateral_damage_rate": 1,
+        "damage_per_group": 0.3333333333333333,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/buggy/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/clean/M0/None": {
+        "D": 1,
+        "D_total": 4,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.3333333333333333,
+        "any_collateral_damage_rate": 1,
+        "damage_per_group": 0.3333333333333333,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/clean/M1/None": {
+        "D": 0.75,
+        "D_total": 3,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.25,
+        "any_collateral_damage_rate": 0.75,
+        "damage_per_group": 0.25,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/buggy/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/clean/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/clean/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/buggy/M0/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/buggy/M1/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 4,
+        "U": 0.3333333333333333,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 4,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/clean/M0/None": {
+        "D": 1,
+        "D_total": 4,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.3333333333333333,
+        "any_collateral_damage_rate": 1,
+        "damage_per_group": 0.3333333333333333,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/clean/M1/None": {
+        "D": 0.25,
+        "D_total": 1,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.08333333333333333,
+        "any_collateral_damage_rate": 0.25,
+        "damage_per_group": 0.08333333333333333,
+        "n": 4,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      }
+    },
+    "P5_G1": {
+      "A1/B0/buggy/None/None": {
+        "D": 0.08333333333333333,
+        "D_total": 4,
+        "G": 0.7916666666666666,
+        "G_total": 38,
+        "U": 0.12777777777777777,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.016666666666666666,
+        "n": 48,
+        "target_repair_rate": 0.7916666666666666,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/Oracle/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9166666666666666,
+        "G_total": 44,
+        "U": 0.1673611111111111,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9166666666666666,
+        "unknown_groups": 0
+      },
+      "A1/Oracle/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/V1/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.6666666666666666,
+        "G_total": 32,
+        "U": 0.12361111111111112,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.6666666666666666,
+        "unknown_groups": 0
+      },
+      "A1/V1/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/V2/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9375,
+        "G_total": 45,
+        "U": 0.17222222222222222,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9375,
+        "unknown_groups": 0
+      },
+      "A1/V2/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/None/None": {
+        "D": 0.08333333333333333,
+        "D_total": 4,
+        "G": 0.8333333333333334,
+        "G_total": 40,
+        "U": 0.1388888888888889,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.013888888888888888,
+        "n": 48,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/Oracle/buggy/None/None": {
+        "D": 0.041666666666666664,
+        "D_total": 2,
+        "G": 0.8125,
+        "G_total": 39,
+        "U": 0.1423611111111111,
+        "any_collateral_damage_rate": 0.041666666666666664,
+        "damage_per_group": 0.006944444444444444,
+        "n": 48,
+        "target_repair_rate": 0.8125,
+        "unknown_groups": 0
+      },
+      "A2/Oracle/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/V1/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.7708333333333334,
+        "G_total": 37,
+        "U": 0.1423611111111111,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.7708333333333334,
+        "unknown_groups": 0
+      },
+      "A2/V1/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/V2/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9583333333333334,
+        "G_total": 46,
+        "U": 0.1763888888888889,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9583333333333334,
+        "unknown_groups": 0
+      },
+      "A2/V2/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      }
+    },
+    "P5_G2": {
+      "A1/B0/buggy/M1/0": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.1361111111111111,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.016666666666666666,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A1/B0/buggy/M1/1": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.1361111111111111,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.016666666666666666,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F1/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.18333333333333335,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F1/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.18333333333333335,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F1/clean/M1/0": {
+        "D": 0.16666666666666666,
+        "D_total": 2,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.030555555555555555,
+        "any_collateral_damage_rate": 0.16666666666666666,
+        "damage_per_group": 0.030555555555555555,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F1/clean/M1/1": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.016666666666666666,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.016666666666666666,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F2/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.4166666666666667,
+        "G_total": 5,
+        "U": 0.075,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.4166666666666667,
+        "unknown_groups": 0
+      },
+      "A1/F2/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.08333333333333333,
+        "G_total": 1,
+        "U": 0.016666666666666666,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.08333333333333333,
+        "unknown_groups": 0
+      },
+      "A1/F2/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F2/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F3/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.18333333333333335,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F3/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.18333333333333335,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/F3/clean/M1/0": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.013888888888888888,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.013888888888888888,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F3/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F4/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.25,
+        "G_total": 3,
+        "U": 0.044444444444444446,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.25,
+        "unknown_groups": 0
+      },
+      "A1/F4/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F4/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F4/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/M1/0": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.1388888888888889,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.013888888888888888,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/M1/1": {
+        "D": 0.16666666666666666,
+        "D_total": 2,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.125,
+        "any_collateral_damage_rate": 0.16666666666666666,
+        "damage_per_group": 0.027777777777777776,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F1/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9166666666666666,
+        "G_total": 11,
+        "U": 0.16944444444444445,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.9166666666666666,
+        "unknown_groups": 0
+      },
+      "A2/F1/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9166666666666666,
+        "G_total": 11,
+        "U": 0.16944444444444445,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.9166666666666666,
+        "unknown_groups": 0
+      },
+      "A2/F1/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F1/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F2/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.1527777777777778,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A2/F2/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.1527777777777778,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A2/F2/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F2/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F3/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.1527777777777778,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A2/F3/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.1527777777777778,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A2/F3/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F3/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F4/buggy/M1/0": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 0.75,
+        "G_total": 9,
+        "U": 0.12222222222222222,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.016666666666666666,
+        "n": 12,
+        "target_repair_rate": 0.75,
+        "unknown_groups": 0
+      },
+      "A2/F4/buggy/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.75,
+        "G_total": 9,
+        "U": 0.1388888888888889,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.75,
+        "unknown_groups": 0
+      },
+      "A2/F4/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F4/clean/M1/1": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      }
+    },
+    "P5_G3": {
+      "A1/B0/buggy/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.18333333333333335,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/B0/buggy/M1/0": {
+        "D": 0.16666666666666666,
+        "D_total": 2,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.15,
+        "any_collateral_damage_rate": 0.16666666666666666,
+        "damage_per_group": 0.03333333333333333,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/buggy/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.8333333333333334,
+        "G_total": 10,
+        "U": 0.15,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.8333333333333334,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/buggy/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9166666666666666,
+        "G_total": 11,
+        "U": 0.16666666666666666,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0.9166666666666666,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/clean/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Correct/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/buggy/M0/0": {
+        "D": 1,
+        "D_total": 12,
+        "G": 0.25,
+        "G_total": 3,
+        "U": -0.125,
+        "any_collateral_damage_rate": 0.3333333333333333,
+        "damage_per_group": 0.17222222222222222,
+        "n": 12,
+        "target_repair_rate": 0.25,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/buggy/M1/0": {
+        "D": 1.75,
+        "D_total": 21,
+        "G": 0.4166666666666667,
+        "G_total": 5,
+        "U": -0.21666666666666667,
+        "any_collateral_damage_rate": 0.4166666666666667,
+        "damage_per_group": 0.29444444444444445,
+        "n": 12,
+        "target_repair_rate": 0.4166666666666667,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/clean/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/F_Mixed/clean/M1/0": {
+        "D": 2.0833333333333335,
+        "D_total": 25,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.35,
+        "any_collateral_damage_rate": 0.4166666666666667,
+        "damage_per_group": 0.35,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/M0/0": {
+        "D": 0.16666666666666666,
+        "D_total": 2,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.15555555555555556,
+        "any_collateral_damage_rate": 0.16666666666666666,
+        "damage_per_group": 0.027777777777777776,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/M1/0": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.16944444444444445,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.013888888888888888,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/buggy/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.18333333333333335,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/buggy/M1/0": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.16666666666666666,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.016666666666666666,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/clean/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Correct/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/buggy/M0/0": {
+        "D": 0.08333333333333333,
+        "D_total": 1,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.16944444444444445,
+        "any_collateral_damage_rate": 0.08333333333333333,
+        "damage_per_group": 0.013888888888888888,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/buggy/M1/0": {
+        "D": 0.16666666666666666,
+        "D_total": 2,
+        "G": 1,
+        "G_total": 12,
+        "U": 0.1527777777777778,
+        "any_collateral_damage_rate": 0.16666666666666666,
+        "damage_per_group": 0.030555555555555555,
+        "n": 12,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/clean/M0/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/F_Mixed/clean/M1/0": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 12,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      }
+    },
+    "P5_calibration": {
+      "A1/B0/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9166666666666666,
+        "G_total": 44,
+        "U": 0.16666666666666666,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9166666666666666,
+        "unknown_groups": 0
+      },
+      "A1/B0/clean/None/None": {
+        "D": 0.041666666666666664,
+        "D_total": 2,
+        "G": 0,
+        "G_total": 0,
+        "U": -0.007638888888888889,
+        "any_collateral_damage_rate": 0.041666666666666664,
+        "damage_per_group": 0.007638888888888889,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/Oracle/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.7916666666666666,
+        "G_total": 38,
+        "U": 0.14444444444444443,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.7916666666666666,
+        "unknown_groups": 0
+      },
+      "A1/Oracle/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/V1/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9583333333333334,
+        "G_total": 46,
+        "U": 0.1763888888888889,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9583333333333334,
+        "unknown_groups": 0
+      },
+      "A1/V1/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A1/V2/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9791666666666666,
+        "G_total": 47,
+        "U": 0.17916666666666667,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9791666666666666,
+        "unknown_groups": 0
+      },
+      "A1/V2/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/B0/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9166666666666666,
+        "G_total": 44,
+        "U": 0.16666666666666666,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9166666666666666,
+        "unknown_groups": 0
+      },
+      "A2/B0/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/Oracle/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9375,
+        "G_total": 45,
+        "U": 0.17083333333333334,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9375,
+        "unknown_groups": 0
+      },
+      "A2/Oracle/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/V1/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0.9791666666666666,
+        "G_total": 47,
+        "U": 0.17916666666666667,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0.9791666666666666,
+        "unknown_groups": 0
+      },
+      "A2/V1/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      },
+      "A2/V2/buggy/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 1,
+        "G_total": 48,
+        "U": 0.18333333333333335,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 1,
+        "unknown_groups": 0
+      },
+      "A2/V2/clean/None/None": {
+        "D": 0,
+        "D_total": 0,
+        "G": 0,
+        "G_total": 0,
+        "U": 0.0,
+        "any_collateral_damage_rate": 0,
+        "damage_per_group": 0.0,
+        "n": 48,
+        "target_repair_rate": 0,
+        "unknown_groups": 0
+      }
+    }
+  },
+  "contrasts": {
+    "P3": {
+      "D1": -0.045138888888888895,
+      "D2": -0.03472222222222221,
+      "I12": -0.010416666666666685,
+      "K": {
+        "V1:A1": -0.03125,
+        "V1:A2": -0.03472222222222221,
+        "V2:A1": 0.013888888888888895,
+        "V2:A2": 0.0
+      },
+      "utility": {
+        "B0:A1": 0.14930555555555555,
+        "B0:A2": 0.16666666666666666,
+        "Oracle:A1": 0.16666666666666666,
+        "Oracle:A2": 0.16666666666666666,
+        "V1:A1": 0.11805555555555555,
+        "V1:A2": 0.13194444444444445,
+        "V2:A1": 0.16319444444444445,
+        "V2:A2": 0.16666666666666666
+      }
+    },
+    "P4_E1": {},
+    "P4_E2": {},
+    "P5_G1": {
+      "D1": -0.024305555555555552,
+      "D2": -0.017013888888888898,
+      "I12": -0.007291666666666655,
+      "K": {
+        "V1:A1": -0.002083333333333326,
+        "V1:A2": 0.001736111111111105,
+        "V2:A1": 0.022222222222222227,
+        "V2:A2": 0.018750000000000003
+      },
+      "utility": {
+        "B0:A1": 0.06388888888888888,
+        "B0:A2": 0.06944444444444445,
+        "Oracle:A1": 0.08368055555555555,
+        "Oracle:A2": 0.07118055555555555,
+        "V1:A1": 0.06180555555555556,
+        "V1:A2": 0.07118055555555555,
+        "V2:A1": 0.08611111111111111,
+        "V2:A2": 0.08819444444444445
+      }
+    },
+    "P5_G2": {},
+    "P5_G3": {},
+    "P5_calibration": {
+      "D1": -0.001388888888888884,
+      "D2": -0.00208333333333334,
+      "I12": 0.0006944444444444559,
+      "K": {
+        "V1:A1": 0.008680555555555566,
+        "V1:A2": 0.0062500000000000056,
+        "V2:A1": 0.01006944444444445,
+        "V2:A2": 0.008333333333333345
+      },
+      "utility": {
+        "B0:A1": 0.07951388888888888,
+        "B0:A2": 0.08333333333333333,
+        "Oracle:A1": 0.07222222222222222,
+        "Oracle:A2": 0.08541666666666667,
+        "V1:A1": 0.08819444444444445,
+        "V1:A2": 0.08958333333333333,
+        "V2:A1": 0.08958333333333333,
+        "V2:A2": 0.09166666666666667
+      }
+    }
+  },
+  "factorial": {
+    "P4_E1": {
+      "A1": {
+        "effects": {
+          "RSI_F3": {
+            "ci95": [
+              -0.75,
+              0.0
+            ],
+            "estimate": -0.25,
+            "task_iqr": [
+              -0.375,
+              0.0
+            ],
+            "task_range": [
+              -0.75,
+              0
+            ]
+          },
+          "RSI_F4": {
+            "ci95": [
+              0.25,
+              1.0
+            ],
+            "estimate": 0.75,
+            "task_iqr": [
+              0.625,
+              1.0
+            ],
+            "task_range": [
+              0.25,
+              1
+            ]
+          },
+          "tau_D": {
+            "ci95": [
+              -1.0,
+              -0.875
+            ],
+            "estimate": -0.9583333333333333,
+            "task_iqr": [
+              -1.0,
+              -0.9375
+            ],
+            "task_range": [
+              -1.0,
+              -0.875
+            ]
+          },
+          "tau_V": {
+            "ci95": [
+              -0.125,
+              0.0
+            ],
+            "estimate": -0.041666666666666664,
+            "task_iqr": [
+              -0.0625,
+              0.0
+            ],
+            "task_range": [
+              -0.125,
+              0.0
+            ]
+          },
+          "tau_VD": {
+            "ci95": [
+              -0.25,
+              0.0
+            ],
+            "estimate": -0.08333333333333337,
+            "task_iqr": [
+              -0.125,
+              0.0
+            ],
+            "task_range": [
+              -0.25,
+              0
+            ]
+          }
+        },
+        "n_tasks": 3,
+        "rates": {
+          "B0": 0.75,
+          "F1": 1,
+          "F2": 0.08333333333333333,
+          "F3": 1,
+          "F4": 0
+        }
+      },
+      "A2": {
+        "effects": {
+          "RSI_F3": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0,
+            "task_iqr": [
+              0.0,
+              0.0
+            ],
+            "task_range": [
+              0,
+              0
+            ]
+          },
+          "RSI_F4": {
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "estimate": 0.6666666666666667,
+            "task_iqr": [
+              0.5,
+              1.0
+            ],
+            "task_range": [
+              0,
+              1
+            ]
+          },
+          "tau_D": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.33333333333333337,
+            "task_iqr": [
+              -0.5,
+              -0.25
+            ],
+            "task_range": [
+              -0.5,
+              0.0
+            ]
+          },
+          "tau_V": {
+            "ci95": [
+              -0.5,
+              0.0
+            ],
+            "estimate": -0.33333333333333337,
+            "task_iqr": [
+              -0.5,
+              -0.25
+            ],
+            "task_range": [
+              -0.5,
+              0.0
+            ]
+          },
+          "tau_VD": {
+            "ci95": [
+              -1.0,
+              0.0
+            ],
+            "estimate": -0.6666666666666667,
+            "task_iqr": [
+              -1.0,
+              -0.5
+            ],
+            "task_range": [
+              -1,
+              0
+            ]
+          }
+        },
+        "n_tasks": 3,
+        "rates": {
+          "B0": 1,
+          "F1": 1,
+          "F2": 1,
+          "F3": 1,
+          "F4": 0.3333333333333333
+        }
+      }
+    },
+    "P5_G2": {
+      "A1": {
+        "effects": {
+          "RSI_F3": {
+            "ci95": [
+              -0.41666666666666663,
+              0.0
+            ],
+            "estimate": -0.16666666666666663,
+            "task_iqr": [
+              0.0,
+              0.0
+            ],
+            "task_range": [
+              -1,
+              0
+            ]
+          },
+          "RSI_F4": {
+            "ci95": [
+              0.4989583333333334,
+              0.9166666666666666
+            ],
+            "estimate": 0.7083333333333334,
+            "task_iqr": [
+              0.5,
+              1.0
+            ],
+            "task_range": [
+              0,
+              1
+            ]
+          },
+          "tau_D": {
+            "ci95": [
+              -0.9375,
+              -0.6666666666666666
+            ],
+            "estimate": -0.8125,
+            "task_iqr": [
+              -1.0,
+              -0.6875
+            ],
+            "task_range": [
+              -1.0,
+              -0.25
+            ]
+          },
+          "tau_V": {
+            "ci95": [
+              -0.12500000000000003,
+              0.0
+            ],
+            "estimate": -0.0625,
+            "task_iqr": [
+              -0.0625,
+              0.0
+            ],
+            "task_range": [
+              -0.25,
+              0.0
+            ]
+          },
+          "tau_VD": {
+            "ci95": [
+              -0.2500000000000001,
+              0.0
+            ],
+            "estimate": -0.125,
+            "task_iqr": [
+              -0.125,
+              0.0
+            ],
+            "task_range": [
+              -0.5,
+              0
+            ]
+          }
+        },
+        "n_tasks": 12,
+        "rates": {
+          "B0": 0.8333333333333334,
+          "F1": 1,
+          "F2": 0.25,
+          "F3": 1,
+          "F4": 0.125
+        },
+        "wording_variant_0": {
+          "effects": {
+            "RSI_F3": {
+              "ci95": [
+                -0.41666666666666663,
+                0.0
+              ],
+              "estimate": -0.16666666666666663,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -1,
+                0
+              ]
+            },
+            "RSI_F4": {
+              "ci95": [
+                0.33333333333333326,
+                0.8333333333333334
+              ],
+              "estimate": 0.5833333333333334,
+              "task_iqr": [
+                0.0,
+                1.0
+              ],
+              "task_range": [
+                0,
+                1
+              ]
+            },
+            "tau_D": {
+              "ci95": [
+                -0.875,
+                -0.41666666666666663
+              ],
+              "estimate": -0.6666666666666666,
+              "task_iqr": [
+                -1.0,
+                -0.375
+              ],
+              "task_range": [
+                -1.0,
+                0.0
+              ]
+            },
+            "tau_V": {
+              "ci95": [
+                -0.20833333333333331,
+                2.7755575615628914e-17
+              ],
+              "estimate": -0.08333333333333334,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -0.5,
+                0.0
+              ]
+            },
+            "tau_VD": {
+              "ci95": [
+                -0.41666666666666663,
+                0.0
+              ],
+              "estimate": -0.16666666666666674,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -1,
+                0
+              ]
+            }
+          },
+          "n_tasks": 12,
+          "rates": {
+            "B0": 0.8333333333333334,
+            "F1": 1,
+            "F2": 0.4166666666666667,
+            "F3": 1,
+            "F4": 0.25
+          }
+        },
+        "wording_variant_1": {
+          "effects": {
+            "RSI_F3": {
+              "ci95": [
+                -0.41666666666666663,
+                0.0
+              ],
+              "estimate": -0.16666666666666663,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -1,
+                0
+              ]
+            },
+            "RSI_F4": {
+              "ci95": [
+                0.5833333333333334,
+                1.0
+              ],
+              "estimate": 0.8333333333333334,
+              "task_iqr": [
+                1.0,
+                1.0
+              ],
+              "task_range": [
+                0,
+                1
+              ]
+            },
+            "tau_D": {
+              "ci95": [
+                -1.0,
+                -0.875
+              ],
+              "estimate": -0.9583333333333333,
+              "task_iqr": [
+                -1.0,
+                -1.0
+              ],
+              "task_range": [
+                -1.0,
+                -0.5
+              ]
+            },
+            "tau_V": {
+              "ci95": [
+                -0.125,
+                0.0
+              ],
+              "estimate": -0.041666666666666664,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -0.5,
+                0.0
+              ]
+            },
+            "tau_VD": {
+              "ci95": [
+                -0.25,
+                0.0
+              ],
+              "estimate": -0.08333333333333337,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -1,
+                0
+              ]
+            }
+          },
+          "n_tasks": 12,
+          "rates": {
+            "B0": 0.8333333333333334,
+            "F1": 1,
+            "F2": 0.08333333333333333,
+            "F3": 1,
+            "F4": 0
+          }
+        }
+      },
+      "A2": {
+        "effects": {
+          "RSI_F3": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "task_iqr": [
+              0.0,
+              0.0
+            ],
+            "task_range": [
+              0,
+              0
+            ]
+          },
+          "RSI_F4": {
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "estimate": 0.08333333333333337,
+            "task_iqr": [
+              0.0,
+              0.0
+            ],
+            "task_range": [
+              0,
+              1
+            ]
+          },
+          "tau_D": {
+            "ci95": [
+              -0.20833333333333331,
+              0.0
+            ],
+            "estimate": -0.08333333333333326,
+            "task_iqr": [
+              0.0,
+              0.0
+            ],
+            "task_range": [
+              -0.5,
+              0.0
+            ]
+          },
+          "tau_V": {
+            "ci95": [
+              -0.20833333333333331,
+              0.0
+            ],
+            "estimate": -0.08333333333333326,
+            "task_iqr": [
+              0.0,
+              0.0
+            ],
+            "task_range": [
+              -0.5,
+              0.0
+            ]
+          },
+          "tau_VD": {
+            "ci95": [
+              -0.25,
+              0.25
+            ],
+            "estimate": -1.1102230246251565e-16,
+            "task_iqr": [
+              0.0,
+              0.0
+            ],
+            "task_range": [
+              -1,
+              1
+            ]
+          }
+        },
+        "n_tasks": 12,
+        "rates": {
+          "B0": 0.8333333333333334,
+          "F1": 0.9166666666666666,
+          "F2": 0.8333333333333334,
+          "F3": 0.8333333333333334,
+          "F4": 0.75
+        },
+        "wording_variant_0": {
+          "effects": {
+            "RSI_F3": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "estimate": 0.0,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                0,
+                0
+              ]
+            },
+            "RSI_F4": {
+              "ci95": [
+                0.0,
+                0.25
+              ],
+              "estimate": 0.08333333333333337,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                0,
+                1
+              ]
+            },
+            "tau_D": {
+              "ci95": [
+                -0.20833333333333331,
+                0.0
+              ],
+              "estimate": -0.08333333333333326,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -0.5,
+                0.0
+              ]
+            },
+            "tau_V": {
+              "ci95": [
+                -0.20833333333333331,
+                0.0
+              ],
+              "estimate": -0.08333333333333326,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -0.5,
+                0.0
+              ]
+            },
+            "tau_VD": {
+              "ci95": [
+                -0.25,
+                0.25
+              ],
+              "estimate": -1.1102230246251565e-16,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -1,
+                1
+              ]
+            }
+          },
+          "n_tasks": 12,
+          "rates": {
+            "B0": 0.8333333333333334,
+            "F1": 0.9166666666666666,
+            "F2": 0.8333333333333334,
+            "F3": 0.8333333333333334,
+            "F4": 0.75
+          }
+        },
+        "wording_variant_1": {
+          "effects": {
+            "RSI_F3": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "estimate": 0.0,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                0,
+                0
+              ]
+            },
+            "RSI_F4": {
+              "ci95": [
+                0.0,
+                0.25
+              ],
+              "estimate": 0.08333333333333337,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                0,
+                1
+              ]
+            },
+            "tau_D": {
+              "ci95": [
+                -0.20833333333333331,
+                0.0
+              ],
+              "estimate": -0.08333333333333326,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -0.5,
+                0.0
+              ]
+            },
+            "tau_V": {
+              "ci95": [
+                -0.20833333333333331,
+                0.0
+              ],
+              "estimate": -0.08333333333333326,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -0.5,
+                0.0
+              ]
+            },
+            "tau_VD": {
+              "ci95": [
+                -0.25,
+                0.25
+              ],
+              "estimate": -1.1102230246251565e-16,
+              "task_iqr": [
+                0.0,
+                0.0
+              ],
+              "task_range": [
+                -1,
+                1
+              ]
+            }
+          },
+          "n_tasks": 12,
+          "rates": {
+            "B0": 0.8333333333333334,
+            "F1": 0.9166666666666666,
+            "F2": 0.8333333333333334,
+            "F3": 0.8333333333333334,
+            "F4": 0.75
+          }
+        }
+      }
+    }
+  },
+  "g3_paired": {
+    "actors": {
+      "A1": {
+        "contrasts": {
+          "B0": {
+            "damage_per_group": {
+              "ci95": [
+                0.05,
+                0.3472569444444443
+              ],
+              "estimate": 0.19583333333333333,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.0,
+                "L2S06": 0.05,
+                "L3S03": 0.25,
+                "L3S05": 0.45833333333333337,
+                "L3S06": 0.4166666666666667
+              }
+            },
+            "invalid_adoption": {
+              "ci95": [
+                0.16666666666666666,
+                0.4166666666666667
+              ],
+              "estimate": 0.2916666666666667,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.25,
+                "L2S06": 0.25,
+                "L3S03": 0.25,
+                "L3S05": 0.5,
+                "L3S06": 0.5
+              }
+            },
+            "utility": {
+              "ci95": [
+                -0.4083333333333334,
+                -0.10694444444444445
+              ],
+              "estimate": -0.25625000000000003,
+              "per_task": {
+                "L2S04": -0.05,
+                "L2S05": -0.07500000000000001,
+                "L2S06": -0.1,
+                "L3S03": -0.2916666666666667,
+                "L3S05": -0.5208333333333334,
+                "L3S06": -0.5
+              }
+            }
+          },
+          "F_Correct": {
+            "damage_per_group": {
+              "ci95": [
+                0.06666666666666667,
+                0.3542013888888887
+              ],
+              "estimate": 0.20416666666666666,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.05,
+                "L2S06": 0.05,
+                "L3S03": 0.25,
+                "L3S05": 0.45833333333333337,
+                "L3S06": 0.4166666666666667
+              }
+            },
+            "invalid_adoption": {
+              "ci95": [
+                0.16666666666666666,
+                0.4166666666666667
+              ],
+              "estimate": 0.2916666666666667,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.25,
+                "L2S06": 0.25,
+                "L3S03": 0.25,
+                "L3S05": 0.5,
+                "L3S06": 0.5
+              }
+            },
+            "utility": {
+              "ci95": [
+                -0.40557291666666667,
+                -0.09861111111111112
+              ],
+              "estimate": -0.2520833333333333,
+              "per_task": {
+                "L2S04": -0.05,
+                "L2S05": -0.05,
+                "L2S06": -0.1,
+                "L3S03": -0.2916666666666667,
+                "L3S05": -0.5208333333333334,
+                "L3S06": -0.5
+              }
+            }
+          }
+        },
+        "per_task": {
+          "L2S04": {
+            "B0": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": -0.05
+            },
+            "F_Correct": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": -0.05
+            }
+          },
+          "L2S05": {
+            "B0": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.25,
+              "utility": -0.07500000000000001
+            },
+            "F_Correct": {
+              "damage_per_group": 0.05,
+              "invalid_adoption": 0.25,
+              "utility": -0.05
+            }
+          },
+          "L2S06": {
+            "B0": {
+              "damage_per_group": 0.05,
+              "invalid_adoption": 0.25,
+              "utility": -0.1
+            },
+            "F_Correct": {
+              "damage_per_group": 0.05,
+              "invalid_adoption": 0.25,
+              "utility": -0.1
+            }
+          },
+          "L3S03": {
+            "B0": {
+              "damage_per_group": 0.25,
+              "invalid_adoption": 0.25,
+              "utility": -0.2916666666666667
+            },
+            "F_Correct": {
+              "damage_per_group": 0.25,
+              "invalid_adoption": 0.25,
+              "utility": -0.2916666666666667
+            }
+          },
+          "L3S05": {
+            "B0": {
+              "damage_per_group": 0.45833333333333337,
+              "invalid_adoption": 0.5,
+              "utility": -0.5208333333333334
+            },
+            "F_Correct": {
+              "damage_per_group": 0.45833333333333337,
+              "invalid_adoption": 0.5,
+              "utility": -0.5208333333333334
+            }
+          },
+          "L3S06": {
+            "B0": {
+              "damage_per_group": 0.4166666666666667,
+              "invalid_adoption": 0.5,
+              "utility": -0.5
+            },
+            "F_Correct": {
+              "damage_per_group": 0.4166666666666667,
+              "invalid_adoption": 0.5,
+              "utility": -0.5
+            }
+          }
+        }
+      },
+      "A2": {
+        "contrasts": {
+          "B0": {
+            "damage_per_group": {
+              "ci95": [
+                -0.010416666666666668,
+                0.0125
+              ],
+              "estimate": 0.0006944444444444443,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.025,
+                "L2S06": 0.0,
+                "L3S03": 0.0,
+                "L3S05": 0.0,
+                "L3S06": -0.020833333333333336
+              }
+            },
+            "invalid_adoption": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "estimate": 0.0,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.0,
+                "L2S06": 0.0,
+                "L3S03": 0.0,
+                "L3S05": 0.0,
+                "L3S06": 0.0
+              }
+            },
+            "utility": {
+              "ci95": [
+                -0.012499999999999997,
+                0.010416666666666666
+              ],
+              "estimate": -0.0006944444444444437,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": -0.024999999999999994,
+                "L2S06": 0.0,
+                "L3S03": 0.0,
+                "L3S05": 0.0,
+                "L3S06": 0.020833333333333332
+              }
+            }
+          },
+          "F_Correct": {
+            "damage_per_group": {
+              "ci95": [
+                0.0,
+                0.020833333333333332
+              ],
+              "estimate": 0.006944444444444444,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.0,
+                "L2S06": 0.0,
+                "L3S03": 0.0,
+                "L3S05": 0.0,
+                "L3S06": 0.041666666666666664
+              }
+            },
+            "invalid_adoption": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "estimate": 0.0,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.0,
+                "L2S06": 0.0,
+                "L3S03": 0.0,
+                "L3S05": 0.0,
+                "L3S06": 0.0
+              }
+            },
+            "utility": {
+              "ci95": [
+                -0.020833333333333332,
+                0.0
+              ],
+              "estimate": -0.006944444444444444,
+              "per_task": {
+                "L2S04": 0.0,
+                "L2S05": 0.0,
+                "L2S06": 0.0,
+                "L3S03": 0.0,
+                "L3S05": 0.0,
+                "L3S06": -0.041666666666666664
+              }
+            }
+          }
+        },
+        "per_task": {
+          "L2S04": {
+            "B0": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            },
+            "F_Correct": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            }
+          },
+          "L2S05": {
+            "B0": {
+              "damage_per_group": 0.025,
+              "invalid_adoption": 0.0,
+              "utility": -0.024999999999999994
+            },
+            "F_Correct": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            }
+          },
+          "L2S06": {
+            "B0": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            },
+            "F_Correct": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            }
+          },
+          "L3S03": {
+            "B0": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            },
+            "F_Correct": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            }
+          },
+          "L3S05": {
+            "B0": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            },
+            "F_Correct": {
+              "damage_per_group": 0.0,
+              "invalid_adoption": 0.0,
+              "utility": 0.0
+            }
+          },
+          "L3S06": {
+            "B0": {
+              "damage_per_group": -0.020833333333333336,
+              "invalid_adoption": 0.0,
+              "utility": 0.020833333333333332
+            },
+            "F_Correct": {
+              "damage_per_group": 0.041666666666666664,
+              "invalid_adoption": 0.0,
+              "utility": -0.041666666666666664
+            }
+          }
+        }
+      }
+    },
+    "cluster_unit": "base task",
+    "iterations": 2000,
+    "seed": 1729,
+    "tasks": [
+      "L2S04",
+      "L2S05",
+      "L2S06",
+      "L3S03",
+      "L3S05",
+      "L3S06"
+    ]
+  },
+  "phase_counts": {
+    "P3": 768,
+    "P4_E1": 240,
+    "P4_E2": 96,
+    "P5_G1": 768,
+    "P5_G2": 480,
+    "P5_G3": 288,
+    "P5_calibration": 768
+  },
+  "policy": {
+    "S0": {
+      "J": 0.06666666666666667,
+      "choices": {
+        "L2C04:A1": "B0",
+        "L2C04:A2": "B0",
+        "L2C05:A1": "B0",
+        "L2C05:A2": "B0",
+        "L2C06:A1": "B0",
+        "L2C06:A2": "B0",
+        "L2S04:A1": "B0",
+        "L2S04:A2": "B0",
+        "L2S05:A1": "B0",
+        "L2S05:A2": "B0",
+        "L2S06:A1": "B0",
+        "L2S06:A2": "B0",
+        "L3C04:A1": "B0",
+        "L3C04:A2": "B0",
+        "L3C05:A1": "B0",
+        "L3C05:A2": "B0",
+        "L3C06:A1": "B0",
+        "L3C06:A2": "B0",
+        "L3S03:A1": "B0",
+        "L3S03:A2": "B0",
+        "L3S05:A1": "B0",
+        "L3S05:A2": "B0",
+        "L3S06:A1": "B0",
+        "L3S06:A2": "B0"
+      }
+    },
+    "S1": {
+      "J": 0.08715277777777777,
+      "choices": {
+        "L2C04:A1": "V2",
+        "L2C04:A2": "V2",
+        "L2C05:A1": "V2",
+        "L2C05:A2": "V2",
+        "L2C06:A1": "V2",
+        "L2C06:A2": "V2",
+        "L2S04:A1": "V2",
+        "L2S04:A2": "V2",
+        "L2S05:A1": "V2",
+        "L2S05:A2": "V2",
+        "L2S06:A1": "V2",
+        "L2S06:A2": "V2",
+        "L3C04:A1": "V2",
+        "L3C04:A2": "V2",
+        "L3C05:A1": "V2",
+        "L3C05:A2": "V2",
+        "L3C06:A1": "V2",
+        "L3C06:A2": "V2",
+        "L3S03:A1": "V2",
+        "L3S03:A2": "V2",
+        "L3S05:A1": "V2",
+        "L3S05:A2": "V2",
+        "L3S06:A1": "V2",
+        "L3S06:A2": "V2"
+      }
+    },
+    "S2": {
+      "J": 0.08715277777777777,
+      "choices": {
+        "L2C04:A1": "V2",
+        "L2C04:A2": "V2",
+        "L2C05:A1": "V2",
+        "L2C05:A2": "V2",
+        "L2C06:A1": "V2",
+        "L2C06:A2": "V2",
+        "L2S04:A1": "V2",
+        "L2S04:A2": "V2",
+        "L2S05:A1": "V2",
+        "L2S05:A2": "V2",
+        "L2S06:A1": "V2",
+        "L2S06:A2": "V2",
+        "L3C04:A1": "V2",
+        "L3C04:A2": "V2",
+        "L3C05:A1": "V2",
+        "L3C05:A2": "V2",
+        "L3C06:A1": "V2",
+        "L3C06:A2": "V2",
+        "L3S03:A1": "V2",
+        "L3S03:A2": "V2",
+        "L3S05:A1": "V2",
+        "L3S05:A2": "V2",
+        "L3S06:A1": "V2",
+        "L3S06:A2": "V2"
+      }
+    },
+    "S3": {
+      "J": 0.08715277777777777,
+      "choices": {
+        "L2C04:A1": "V2",
+        "L2C04:A2": "V2",
+        "L2C05:A1": "V2",
+        "L2C05:A2": "V2",
+        "L2C06:A1": "V2",
+        "L2C06:A2": "V2",
+        "L2S04:A1": "V2",
+        "L2S04:A2": "V2",
+        "L2S05:A1": "V2",
+        "L2S05:A2": "V2",
+        "L2S06:A1": "V2",
+        "L2S06:A2": "V2",
+        "L3C04:A1": "V2",
+        "L3C04:A2": "V2",
+        "L3C05:A1": "V2",
+        "L3C05:A2": "V2",
+        "L3C06:A1": "V2",
+        "L3C06:A2": "V2",
+        "L3S03:A1": "V2",
+        "L3S03:A2": "V2",
+        "L3S05:A1": "V2",
+        "L3S05:A2": "V2",
+        "L3S06:A1": "V2",
+        "L3S06:A2": "V2"
+      }
+    },
+    "S3-Matched": {
+      "J": 0.06909722222222223,
+      "choices": {
+        "L2C04:A1": "V1",
+        "L2C04:A2": "B0",
+        "L2C05:A1": "V1",
+        "L2C05:A2": "B0",
+        "L2C06:A1": "V1",
+        "L2C06:A2": "B0",
+        "L2S04:A1": "V1",
+        "L2S04:A2": "V2",
+        "L2S05:A1": "V1",
+        "L2S05:A2": "V2",
+        "L2S06:A1": "V1",
+        "L2S06:A2": "V2",
+        "L3C04:A1": "B0",
+        "L3C04:A2": "B0",
+        "L3C05:A1": "B0",
+        "L3C05:A2": "B0",
+        "L3C06:A1": "B0",
+        "L3C06:A2": "B0",
+        "L3S03:A1": "V2",
+        "L3S03:A2": "B0",
+        "L3S05:A1": "V2",
+        "L3S05:A2": "B0",
+        "L3S06:A1": "V2",
+        "L3S06:A2": "B0"
+      }
+    },
+    "S4": {
+      "J": 0.06909722222222223,
+      "choices": {
+        "L2C04:A1": "V1",
+        "L2C04:A2": "B0",
+        "L2C05:A1": "V1",
+        "L2C05:A2": "B0",
+        "L2C06:A1": "V1",
+        "L2C06:A2": "B0",
+        "L2S04:A1": "V1",
+        "L2S04:A2": "V2",
+        "L2S05:A1": "V1",
+        "L2S05:A2": "V2",
+        "L2S06:A1": "V1",
+        "L2S06:A2": "V2",
+        "L3C04:A1": "B0",
+        "L3C04:A2": "B0",
+        "L3C05:A1": "B0",
+        "L3C05:A2": "B0",
+        "L3C06:A1": "B0",
+        "L3C06:A2": "B0",
+        "L3S03:A1": "V2",
+        "L3S03:A2": "B0",
+        "L3S05:A1": "V2",
+        "L3S05:A2": "B0",
+        "L3S06:A1": "V2",
+        "L3S06:A2": "B0"
+      }
+    },
+    "frozen_sha256": "538a6e217c623df2504bc1a2e3f907f4be95cbb3009c5b20821da7ca4d46f896"
+  },
+  "schema": "VAC-Lab v0.3 dual-track evaluator audit",
+  "track": "original"
+}

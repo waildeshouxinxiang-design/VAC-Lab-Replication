@@ -1,0 +1,104 @@
+{
+  "analysis_script": "vaclab/p6_audit.py",
+  "canonical_metrics": "protocol/P6_CANONICAL_METRICS.json",
+  "figures": {
+    "Fig1": [
+      "schema",
+      "A03_A06_G3.hard_group_ids",
+      "A03_A06_G3.coupled_group_ids"
+    ],
+    "Fig2": [
+      "A01_accounting",
+      "raw_sha256"
+    ],
+    "Fig3": [
+      "natural.P3",
+      "natural.P5_calibration",
+      "natural.P5_G1"
+    ],
+    "Fig4": [
+      "P4.E1",
+      "A02_G2.effects"
+    ],
+    "Fig5": [
+      "P4.E2_cells_24",
+      "A03_A06_G3.cells_24",
+      "A03_A06_G3.metadata_cells_48"
+    ],
+    "Fig6": [
+      "A04_A05_policy.frozen_policy_evaluation"
+    ]
+  },
+  "source_raw_sha256": {
+    "runs/gate2_mock_rehearsal/feedback.jsonl": "18e207caf6990e6e15e2762497ae39402bb5118d764d1a3e57684f80a6ab65fd",
+    "runs/gate2_mock_rehearsal/runs.jsonl": "8f2b05509a5d1196331a33d8f94ee1887d1b28a81aea7a63cba5ac42f5eb9617",
+    "runs/gate2_mock_rehearsal/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "runs/p2b_baseline_check/feedback.jsonl": "a585131789b77da40e354adf54c39068a86f300e0e5b4a8bc65b93f1d7764a26",
+    "runs/p2b_baseline_check/runs.jsonl": "624699246bcc31314d9102f1737198ee0190f22e754614004ca7250f7673b5ef",
+    "runs/p2b_baseline_check/snapshots.jsonl": "532bc446b3d2194d59433812e9fef27cbd305713b15af44b41f5a73670ba43f1",
+    "runs/p3_exp_01/api_telemetry.jsonl": "aa0fc4607644c0b2025ad7be7472af16271141590d750f9b9421dd540e891674",
+    "runs/p3_exp_01/feedback.jsonl": "3d5ee16ea25f28bef2ae645f6d2d48150888448160ce6c968ea383aed2253dec",
+    "runs/p3_exp_01/runs.jsonl": "4f405780d6ec3012c598b7adb362d8689cdf6777577776098af21ff5d3183e15",
+    "runs/p3_exp_01/snapshots.jsonl": "532bc446b3d2194d59433812e9fef27cbd305713b15af44b41f5a73670ba43f1",
+    "runs/p4_e1_suppression_01/api_telemetry.jsonl": "d61690fc39fe8747cd8c187755052ea3dda9f273c7d60329eed229d53e245e95",
+    "runs/p4_e1_suppression_01/runs.jsonl": "4c2d0adf0fb8de1daa1d7425c455fa78e9e35c694566607124aa236f12dfd133",
+    "runs/p4_e2_adoption_01/api_telemetry.jsonl": "3461b4de652f697f2e1492a0af6c869539752b69bf4c967ba330c94e58778b51",
+    "runs/p4_e2_adoption_01/runs.jsonl": "c512bf1054e2f33ec789f812c0f30cb271ae9993a32e3878a34cf7faa6c3f546",
+    "runs/p5_adoption_01/api_telemetry.jsonl": "c140f664f7d038824fee99936085380543a0b896c68cfedd347dc3471f0f62bd",
+    "runs/p5_adoption_01/runs.jsonl": "c0d1b42b46172f2f765e2f35af4a1905598cb62b00bb2ac1457bf298925d47d8",
+    "runs/p5_calibration_01/api_telemetry.jsonl": "558ca5cced307e8bf6fec707bb1dd02961bc9c953127f4424b46e25460944a51",
+    "runs/p5_calibration_01/feedback.jsonl": "9ebbbd3974205810cc6e9df62a4209d9934c69198cc68877d9c1ba5f5920cb33",
+    "runs/p5_calibration_01/runs.jsonl": "e3dccd5193bffdb6afa8357b14ad797c0d7d193108dc5df2b4294bf8e584ed92",
+    "runs/p5_calibration_01/snapshots.jsonl": "cb81e6f3e25b9b0295453c95bf5cdff64b58a7cf81a51c371a35deb89b02738e",
+    "runs/p5_generalization_01/api_telemetry.jsonl": "4b7f19f5410862e563b989b3e43b84c4ca4a3ef15a75288668b42fbaac7cd48c",
+    "runs/p5_generalization_01/feedback.jsonl": "69dfd71fcd7e018597fe90e6869093faa9e9c80dd8e1ade65ec95b297d301318",
+    "runs/p5_generalization_01/runs.jsonl": "34880061bc9cb6c72fec95671697703614882f796fb3031a4ccfb84313ba78a2",
+    "runs/p5_generalization_01/snapshots.jsonl": "93dcf21f65b74171919b306a67881160a629170280a00d32f80a6c14e942b6ae",
+    "runs/p5_suppression_01/api_telemetry.jsonl": "42344edd5348a4d0bdc3bcbd4c49cb50c3b4a9551360f541528aefb22deb54ef",
+    "runs/p5_suppression_01/runs.jsonl": "5e11cf9b4cb3128575aba83d0ae7731569894a81e27a9631b64bcd86ae8c2ab4",
+    "runs/pilot_calibration_01/api_telemetry.jsonl": "3c9a0c3105980194508bc956aa046416dacaf5c03be70176d98ff2bef70c0e8e",
+    "runs/pilot_calibration_01/feedback.jsonl": "78268e106d74792ee04e786696212a67c599fc324c90fb63045c0c795d761764",
+    "runs/pilot_calibration_01/runs.jsonl": "629ae6f5ff32120d250e0f85cb42c4407b41fbcad80db18a5c1eb1ae0b8a6a82",
+    "runs/pilot_calibration_01/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "runs/pilot_calibration_01_initial/api_telemetry.jsonl": "4e7199bd354212921a325419371e8faddad7b6a451adb4e9543f14d5b9f83301",
+    "runs/pilot_calibration_01_initial/feedback.jsonl": "45875bcbee7560c2529fbc81e712974d527ccf27a506c128cbbff6733c7cbe43",
+    "runs/pilot_calibration_01_initial/runs.jsonl": "69d92ba86dd5013dc2760b8ebdec27af47d6f288b7b168fa7051ed6de52b9858",
+    "runs/pilot_calibration_01_initial/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "runs/pilot_calibration_02/api_telemetry.jsonl": "2e923303d314621219d0541364c4c5f11d1cea4c790e2375c480ef369d98c969",
+    "runs/pilot_calibration_02/feedback.jsonl": "242a8852f1e7c62ae6a8511ac439826a51c3682d03ea23ef2a06661d4a532cda",
+    "runs/pilot_calibration_02/runs.jsonl": "0e924ea83a4981eb24deeff56a15d7d9561dc8aed3fc35d0c199a2641b4bde93",
+    "runs/pilot_calibration_02/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "smoke_run/runs.jsonl": "624699246bcc31314d9102f1737198ee0190f22e754614004ca7250f7673b5ef"
+  },
+  "tables": {
+    "T1": [
+      "A01_accounting"
+    ],
+    "T2": [
+      "natural.P3",
+      "natural.P5_calibration",
+      "natural.P5_G1"
+    ],
+    "T3": [
+      "natural.P5_G1.K"
+    ],
+    "T4": [
+      "P4.E1",
+      "A02_G2.effects"
+    ],
+    "T5": [
+      "A02_G2.cells"
+    ],
+    "T6": [
+      "A03_A06_G3.cells_24"
+    ],
+    "T7": [
+      "A04_A05_policy.frozen_policy_evaluation"
+    ],
+    "T8": [
+      "A04_A05_policy.prediction_error",
+      "A04_A05_policy.four_strata",
+      "A04_A05_policy.eight_strata"
+    ]
+  }
+}

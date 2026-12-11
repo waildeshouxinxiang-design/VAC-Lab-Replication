@@ -1,0 +1,93 @@
+{
+  "task_ids": [
+    "L2C04",
+    "L2C05",
+    "L2C06",
+    "L3C04",
+    "L3C05",
+    "L3C06",
+    "L2S04",
+    "L2S05",
+    "L2S06",
+    "L3S03",
+    "L3S05",
+    "L3S06"
+  ],
+  "verifier_repeats": 2,
+  "actor_repeats": 2,
+  "baseline_repeats": 4,
+  "oracle_repeats": 4,
+  "max_http_attempts": 5000,
+  "require_native_code_sandbox": true,
+  "verifiers": [
+    {
+      "id": "V1",
+      "family": "OpenAI",
+      "endpoint": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "response_format": "json_object",
+      "reasoning_effort": "none",
+      "temperature": 0.2,
+      "max_tokens": 1200,
+      "timeout": 60,
+      "max_attempts": 2,
+      "input_usd_per_million": 0.75,
+      "output_usd_per_million": 4.5,
+      "service_tier": "default"
+    },
+    {
+      "id": "V2",
+      "family": "DeepSeek",
+      "endpoint": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "model": "deepseek-flash",
+      "response_format": "json_object",
+      "thinking": "disabled",
+      "temperature": 0.2,
+      "max_tokens": 1200,
+      "timeout": 60,
+      "max_attempts": 2,
+      "input_usd_per_million": 0.3,
+      "output_usd_per_million": 1.2
+    },
+    {
+      "id": "Oracle",
+      "oracle": true
+    }
+  ],
+  "actors": [
+    {
+      "id": "A1",
+      "family": "OpenAI",
+      "endpoint": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "response_format": "json_object",
+      "reasoning_effort": "none",
+      "temperature": 0.2,
+      "max_tokens": 1800,
+      "timeout": 60,
+      "max_attempts": 2,
+      "input_usd_per_million": 0.75,
+      "output_usd_per_million": 4.5,
+      "service_tier": "default"
+    },
+    {
+      "id": "A2",
+      "family": "DeepSeek",
+      "endpoint": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "model": "deepseek-flash",
+      "response_format": "json_object",
+      "thinking": "disabled",
+      "temperature": 0.2,
+      "max_tokens": 1800,
+      "timeout": 60,
+      "max_attempts": 2,
+      "input_usd_per_million": 0.3,
+      "output_usd_per_million": 1.2
+    }
+  ],
+  "global_http_ledger": "runs/p5_http_attempt_reservations.jsonl"
+}

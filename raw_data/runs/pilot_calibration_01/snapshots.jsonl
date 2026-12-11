@@ -1,0 +1,4 @@
+{"snapshot_id":"C01-clean","state":"def solve(subtotal, weight):\n    if subtotal >= 100:\n        return 0\n    return max(10, 5 + 2 * weight)\n","state_label":"clean","task_id":"C01"}
+{"snapshot_id":"C01-buggy","state":"def solve(subtotal, weight):\n    if subtotal > 100:\n        return 0\n    return max(10, 5 + 2 * weight)\n","state_label":"buggy","task_id":"C01"}
+{"snapshot_id":"S01-clean","state":{"audit_log":["e1","e2"],"owner":"ops","performed":["e1","e2"]},"state_label":"clean","task_id":"S01"}
+{"snapshot_id":"S01-buggy","state":{"audit_log":["e1"],"owner":"ops","performed":["e1","e2"]},"state_label":"buggy","task_id":"S01"}

@@ -1,0 +1,32 @@
+{
+  "calibration": [
+    "L2C01",
+    "L2C02",
+    "L2C03",
+    "L3C01",
+    "L3C02",
+    "L3C03",
+    "L2S01",
+    "L2S02",
+    "L2S03",
+    "L3S01",
+    "L3S02",
+    "L3S04"
+  ],
+  "heldout": [
+    "L2C04",
+    "L2C05",
+    "L2C06",
+    "L3C04",
+    "L3C05",
+    "L3C06",
+    "L2S04",
+    "L2S05",
+    "L2S06",
+    "L3S03",
+    "L3S05",
+    "L3S06"
+  ],
+  "selection_rule": "Family-disjoint balanced split: code 01-03 calibration; state ledger, capacity, entitlement calibration; remaining families heldout",
+  "task_family_disjoint": true
+}

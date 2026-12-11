@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Frozen P3--P5 model configuration; B0 uses the actor without a verifier, and Oracle is deterministic. P2 Batch 01 is calibration only.}
+\label{tab:v2t1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllll}
+\hline
+Parameter & V1 & A1 & V2 & A2 \\
+\hline
+Provider & OpenAI & OpenAI & DeepSeek & DeepSeek \\
+Model & gpt-5.4-mini-2026-03-17 & gpt-5.4-mini-2026-03-17 & deepseek-flash & deepseek-flash \\
+Endpoint & api.openai.com/v1 & api.openai.com/v1 & api.deepseek.com & api.deepseek.com \\
+API key env & OPENAI\_API\_KEY & OPENAI\_API\_KEY & DEEPSEEK\_API\_KEY & DEEPSEEK\_API\_KEY \\
+Temperature & 0.2 & 0.2 & 0.2 & 0.2 \\
+Response format & json\_object & json\_object & json\_object & json\_object \\
+Reasoning/thinking & none & none & disabled & disabled \\
+Max output tokens & 1200 & 1800 & 1200 & 1800 \\
+Timeout / attempts & 60 s / 2 & 60 s / 2 & 60 s / 2 & 60 s / 2 \\
+USD / million input & 0.75 & 0.75 & 0.30 & 0.30 \\
+USD / million output & 4.50 & 4.50 & 1.20 & 1.20 \\
+Service tier & default & default & N/A & N/A \\
+\hline
+\end{tabular}}
+\end{table}

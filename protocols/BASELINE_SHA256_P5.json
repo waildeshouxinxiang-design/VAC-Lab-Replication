@@ -1,0 +1,23 @@
+{
+  "examples/config_p5_calibration.json": "49bd1e04881de21e0edf5bc6f5db5600779c500adb15a244e95d8dd0f53d5208",
+  "examples/config_p5_generalization.json": "eb5e6b05ccf207fdfb1cf10a4ce042e7405d526dfa44b449e3bfe55d88a61f0c",
+  "protocol/CALIBRATION_TEST_SPLIT.json": "765f791213595cac183af6a9abc21d6e369f27270b2a097b9fad4b690c79097e",
+  "protocol/EVALUATOR_VALIDATION_REPORT.md": "5f42aeabe9245edf3578f4db54fceabe51475daa34cacc2e9729a67ae4375362",
+  "protocol/HARD_TASK_SUITE_v0.2.md": "746d5295f52ddb647994a22ce19a63fae8b89af94acc589d4d938e7eff7e2835",
+  "protocol/P5_EXPERIMENT_PROTOCOL.md": "2cfe3aa0f7abf9135067908a990c407c63435c1e78b5079bfba63b9fae6ae982",
+  "protocol/P5_G2_STIMULI.json": "08927ccc212a7d69a86ee6406d54cd615bff9196948af86cdc87351fc5739d24",
+  "protocol/P5_G3_STIMULI.json": "f8b5f725b00f8dda9d044b3a517337263fd50f6e489d8b874250ab3c8d8b0b14",
+  "protocol/TASK_FAMILY_MANIFEST.json": "6671aabb34de45ede72432d3fbeaa5af36343fee8bbf287a1ec221bdf37f56ec",
+  "tests/test_p5.py": "beaaa007574df812ffb7456f6b6a62f5b405b099e6e9a48774ba80bfef1c8fe4",
+  "vaclab/models.py": "97003d8b80cb5b4ab8ac16567decd552c4d8698048b26104ef2b87facfc1e63b",
+  "vaclab/p5_analyze.py": "0d2f96963d7bf6e3b92a8296e7e8bdff11f06edb238e07efb31e3ced8e65faa4",
+  "vaclab/p5_controlled.py": "1b7f657b64c51d53b26bd3e78343d1c93b06cd6852553363d05a4da81c1ecf8c",
+  "vaclab/p5_evaluate.py": "37b58a9f98202250d3f1f85a65c8aec3582237ebfad2311bcd66800aeee6d080",
+  "vaclab/p5_policy.py": "2abe008a042642d350063a029c73de8340055c98f7916a17ed3e561083d5b322",
+  "vaclab/p5_preflight.py": "c701e165186cab576e0349e492d52c4a1a9f48a3615767c4885ef3c0e9e14cee",
+  "vaclab/p5_prepare.py": "3e85895bd1c320cc4c2cab21744aaa4d22f9683501e76f0f386de7aa02283402",
+  "vaclab/p5_run.py": "aeea21f46a9ebfff5713d0e54722bda930d58cfc31a2c8ff57e53f1e11076993",
+  "vaclab/p5_tasks.py": "24179d74677742be0a533c52d28b171aab8a949c0f6dc922dea607bfe1c9adf4",
+  "vaclab/prompts.py": "9319e23d96c3124ff9e7310c1d4cab45b2a57e4f11889c3a4b12c75dbe3bdc53",
+  "vaclab/worker.py": "96ecbb0ecd754e7aa1fd46d0290d260f715fbeaab43ab352aebc259c582388a6"
+}

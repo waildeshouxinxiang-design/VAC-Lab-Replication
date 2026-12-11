@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Citation metadata are for the submission candidate; confirm publication details before citation."
+title: "VAC-Lab Replication Package RC1"
+type: software
+authors:
+  - name: "Lei Wan"
+repository-code: "https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication"

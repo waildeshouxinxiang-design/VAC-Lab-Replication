@@ -1,0 +1,21 @@
+\begin{landscape}\begingroup\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{3.4cm}ccc>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{3.6cm}rr>{\raggedright\arraybackslash}p{2.7cm}}
+\caption{Formal phase accounting. A base task contributes clean and buggy snapshots. T, P, and E denote transport, protocol, and executor failures. All scheduled branches remain in the denominator; failed or rejected no-change actions score $U=0$. Valid model responses exclude T and P, but include executor-rejected proposals.}\label{tab:v10phases}\\
+\hline Phase and scientific name & Base tasks & Snapshots & $m$ & Feedback conditions & Verifier/Actor repeats & Scheduled & Valid & Failure scoring\\\hline\endfirsthead
+\hline Phase and scientific name & Base tasks & Snapshots & $m$ & Feedback conditions & Verifier/Actor repeats & Scheduled & Valid & Failure scoring\\\hline\endhead
+P3: Exploratory Natural-Feedback Study & 12 & 24 & 3 & V1, V2, B0, Oracle & Real V: 2 verifier x 2 Actor; controls: 4 Actor & 768 & 765 & T3/P0/E1; $U=0$\\
+\hline
+P4-E1: Discovery Repair-Suppression Experiment & 3 & 6 & 3 & B0, F1--F4 & 4 Actor per condition & 240 & 240 & T0/P0/E0; $U=0$\\
+\hline
+P4-E2: Discovery Error-Propagation Experiment & 1 & 2 & 3 & B0, F-Correct, F-Mixed & 2 metadata x 4 Actor & 96 & 96 & T0/P0/E5; $U=0$\\
+\hline
+P5-Cal: Independent Policy Calibration & 12 & 24 & 5 or 6 & V1, V2, B0, Oracle & Real V: 2 verifier x 2 Actor; controls: 4 Actor & 768 & 768 & T0/P0/E7; $U=0$\\
+\hline
+P5-G1: Held-Out Natural-Feedback Evaluation & 12 & 24 & 5 or 6 & V1, V2, B0, Oracle & Real V: 2 verifier x 2 Actor; controls: 4 Actor & 768 & 767 & T0/P1/E9; $U=0$\\
+\hline
+P5-G2: Held-Out Repair-Suppression Replication & 12 & 24 & 5 or 6 & B0, F1--F4 & 2 wording variants; 1 Actor each & 480 & 480 & T0/P0/E0; $U=0$\\
+\hline
+P5-G3: Held-Out Error-Propagation Replication & 6 & 12 & 5 or 6 & B0, F-Correct, F-Mixed & 2 metadata x 2 Actor & 288 & 288 & T0/P0/E5; $U=0$\\
+\hline
+Total formal & -- & -- & -- & -- & -- & 3408 & 3404 & T3/P1; retained\\
+\hline\end{longtable}\endgroup\end{landscape}

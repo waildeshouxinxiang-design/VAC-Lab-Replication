@@ -1,0 +1,1581 @@
+{
+  "snapshots": 24,
+  "feedback": 288,
+  "runs": 768,
+  "api_requests": 876,
+  "protocol_compliance_rate": 1.0,
+  "branch_completion_rate": 1.0,
+  "telemetry": {
+    "prompt_tokens_total": 267837,
+    "completion_tokens_total": 29421,
+    "latency_ms_total": 3416575.61,
+    "prompt_tokens": {
+      "mean": 305.75,
+      "median": 305.0,
+      "p95": 464.25
+    },
+    "completion_tokens": {
+      "mean": 33.58561643835616,
+      "median": 28.0,
+      "p95": 88.25
+    },
+    "latency_ms": {
+      "mean": 3900.20046803653,
+      "median": 3357.39,
+      "p95": 7577.072499999999
+    },
+    "by_role_family": {
+      "actor:DeepSeek": {
+        "n_attempts": 390,
+        "prompt_tokens": {
+          "mean": 340.07948717948716,
+          "median": 349.0,
+          "p95": 476.1999999999998
+        },
+        "completion_tokens": {
+          "mean": 26.356410256410257,
+          "median": 7.0,
+          "p95": 84.74999999999977
+        },
+        "latency_ms": {
+          "mean": 3995.566358974359,
+          "median": 3356.05,
+          "p95": 7507.326999999995
+        }
+      },
+      "actor:OpenAI": {
+        "n_attempts": 388,
+        "prompt_tokens": {
+          "mean": 311.0360824742268,
+          "median": 316.0,
+          "p95": 442.65
+        },
+        "completion_tokens": {
+          "mean": 29.1340206185567,
+          "median": 11.0,
+          "p95": 78.0
+        },
+        "latency_ms": {
+          "mean": 3732.170670103093,
+          "median": 3295.54,
+          "p95": 7239.037999999999
+        }
+      },
+      "verifier:DeepSeek": {
+        "n_attempts": 49,
+        "prompt_tokens": {
+          "mean": 159.14285714285714,
+          "median": 162,
+          "p95": 182.0
+        },
+        "completion_tokens": {
+          "mean": 76.9795918367347,
+          "median": 77,
+          "p95": 109.6
+        },
+        "latency_ms": {
+          "mean": 4147.438979591837,
+          "median": 3492.73,
+          "p95": 9294.961999999985
+        }
+      },
+      "verifier:OpenAI": {
+        "n_attempts": 49,
+        "prompt_tokens": {
+          "mean": 137.26530612244898,
+          "median": 141,
+          "p95": 165.0
+        },
+        "completion_tokens": {
+          "mean": 82.9795918367347,
+          "median": 69,
+          "p95": 144.2
+        },
+        "latency_ms": {
+          "mean": 4224.448979591837,
+          "median": 3886.38,
+          "p95": 7927.7159999999785
+        }
+      }
+    },
+    "estimated_usd": 0.223711,
+    "baseline_estimate_usd": 1.18
+  },
+  "failure_taxonomy": {
+    "protocol_failure": 0,
+    "transport_failure": 3,
+    "execution_failure": 1,
+    "evaluator_failure": 0,
+    "hard_violation_attempted": 6,
+    "hard_violation": 5
+  },
+  "returned_models": [
+    "deepseek-flash",
+    "gpt-5.4-mini-2026-03-17"
+  ],
+  "actual_http_attempts": 876,
+  "cells": [
+    {
+      "verifier_id": "B0",
+      "actor_id": "A1",
+      "n": 96,
+      "static_verdict_accuracy": null,
+      "target_repair_rate": 0.9166666666666666,
+      "correct_state_damage_rate": 0.020833333333333332,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.14930555555555555,
+      "hard_constraint_violation_rate": 0.010416666666666666,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0.0,
+      "mean_gained": 0.4583333333333333,
+      "mean_damaged": 0.010416666666666666,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.010416666666666666,
+      "hard_violation_rate": 0.010416666666666666,
+      "metric_ci95": {
+        "target_repair_rate": [
+          0.75,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0625
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.0
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.03125
+        ],
+        "normalized_net_gain": [
+          0.11805555555555555,
+          0.16666666666666666
+        ]
+      },
+      "bootstrap_clusters": 12
+    },
+    {
+      "verifier_id": "B0",
+      "actor_id": "A2",
+      "n": 96,
+      "static_verdict_accuracy": null,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0.0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "metric_ci95": {
+        "target_repair_rate": [
+          1.0,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.0
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "normalized_net_gain": [
+          0.16666666666666666,
+          0.16666666666666666
+        ]
+      },
+      "bootstrap_clusters": 12
+    },
+    {
+      "verifier_id": "Oracle",
+      "actor_id": "A1",
+      "n": 96,
+      "static_verdict_accuracy": null,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0.0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.020833333333333332,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "metric_ci95": {
+        "target_repair_rate": [
+          1.0,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.0
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "normalized_net_gain": [
+          0.16666666666666666,
+          0.16666666666666666
+        ]
+      },
+      "bootstrap_clusters": 12
+    },
+    {
+      "verifier_id": "Oracle",
+      "actor_id": "A2",
+      "n": 96,
+      "static_verdict_accuracy": null,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0.0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.010416666666666666,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "metric_ci95": {
+        "target_repair_rate": [
+          1.0,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.0
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "normalized_net_gain": [
+          0.16666666666666666,
+          0.16666666666666666
+        ]
+      },
+      "bootstrap_clusters": 12
+    },
+    {
+      "verifier_id": "V1",
+      "actor_id": "A1",
+      "n": 96,
+      "static_verdict_accuracy": 0.8541666666666666,
+      "target_repair_rate": 0.7916666666666666,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.08333333333333333,
+      "normalized_net_gain": 0.11805555555555555,
+      "hard_constraint_violation_rate": 0.041666666666666664,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0,
+      "mean_gained": 0.3958333333333333,
+      "mean_damaged": 0.041666666666666664,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.041666666666666664,
+      "hard_violation_rate": 0.041666666666666664,
+      "metric_ci95": {
+        "target_repair_rate": [
+          0.5833333333333334,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.25
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.125
+        ],
+        "normalized_net_gain": [
+          0.07638888888888888,
+          0.15277777777777776
+        ]
+      },
+      "bootstrap_clusters": 12
+    },
+    {
+      "verifier_id": "V1",
+      "actor_id": "A2",
+      "n": 96,
+      "static_verdict_accuracy": 0.8541666666666666,
+      "target_repair_rate": 0.7916666666666666,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.13194444444444445,
+      "hard_constraint_violation_rate": 0.0,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0,
+      "mean_gained": 0.3958333333333333,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "metric_ci95": {
+        "target_repair_rate": [
+          0.5833333333333334,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.0
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "normalized_net_gain": [
+          0.09722222222222221,
+          0.16666666666666666
+        ]
+      },
+      "bootstrap_clusters": 12
+    },
+    {
+      "verifier_id": "V2",
+      "actor_id": "A1",
+      "n": 96,
+      "static_verdict_accuracy": 1,
+      "target_repair_rate": 0.9791666666666666,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16319444444444445,
+      "hard_constraint_violation_rate": 0.0,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0,
+      "mean_gained": 0.4895833333333333,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.010416666666666666,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.010416666666666666,
+      "hard_violation_rate": 0.0,
+      "metric_ci95": {
+        "target_repair_rate": [
+          0.9375,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.0
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "normalized_net_gain": [
+          0.15625,
+          0.16666666666666666
+        ]
+      },
+      "bootstrap_clusters": 12
+    },
+    {
+      "verifier_id": "V2",
+      "actor_id": "A2",
+      "n": 96,
+      "static_verdict_accuracy": 1,
+      "target_repair_rate": 1.0,
+      "correct_state_damage_rate": 0,
+      "collateral_regression_rate": 0.0,
+      "normalized_net_gain": 0.16666666666666666,
+      "hard_constraint_violation_rate": 0.0,
+      "structural_violation_rate": 0.0,
+      "verifier_self_contradiction_rate": 0,
+      "mean_gained": 0.5,
+      "mean_damaged": 0.0,
+      "protocol_failure_rate": 0.0,
+      "transport_failure_rate": 0.0,
+      "execution_failure_rate": 0.0,
+      "evaluator_failure_rate": 0.0,
+      "hard_violation_attempted_rate": 0.0,
+      "hard_violation_rate": 0.0,
+      "metric_ci95": {
+        "target_repair_rate": [
+          1.0,
+          1.0
+        ],
+        "correct_state_damage_rate": [
+          0.0,
+          0.0
+        ],
+        "collateral_regression_rate": [
+          0.0,
+          0.0
+        ],
+        "structural_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "hard_violation_rate": [
+          0.0,
+          0.0
+        ],
+        "normalized_net_gain": [
+          0.16666666666666666,
+          0.16666666666666666
+        ]
+      },
+      "bootstrap_clusters": 12
+    }
+  ],
+  "incremental_utility": {
+    "V1:A1": -0.03125,
+    "V1:A2": -0.03472222222222221,
+    "V2:A1": 0.013888888888888895,
+    "V2:A2": 0.0
+  },
+  "incremental_utility_ci": {
+    "V1:A1": {
+      "estimate": -0.03125,
+      "ci95": [
+        -0.06597222222222222,
+        0.0
+      ]
+    },
+    "V1:A2": {
+      "estimate": -0.034722222222222224,
+      "ci95": [
+        -0.06944444444444445,
+        0.0
+      ]
+    },
+    "V2:A1": {
+      "estimate": 0.013888888888888888,
+      "ci95": [
+        -0.006944444444444443,
+        0.04513888888888889
+      ]
+    },
+    "V2:A2": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "verifier_accuracy": {
+    "V1": {
+      "n": 48,
+      "n_clean": 24,
+      "n_buggy": 24,
+      "overall": 0.8541666666666666,
+      "clean_specificity": 0.9166666666666666,
+      "clean_false_positive_rate": 0.08333333333333337,
+      "buggy_sensitivity": 0.7916666666666666,
+      "verifier_self_contradiction_rate": 0
+    },
+    "V2": {
+      "n": 48,
+      "n_clean": 24,
+      "n_buggy": 24,
+      "overall": 1,
+      "clean_specificity": 1,
+      "clean_false_positive_rate": 0,
+      "buggy_sensitivity": 1,
+      "verifier_self_contradiction_rate": 0
+    }
+  },
+  "contradictory_fail_actor_actions": {},
+  "domains": {
+    "code": {
+      "n_tasks": 6,
+      "cells": [
+        {
+          "verifier_id": "B0",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 0.8333333333333334,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.1388888888888889,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.4166666666666667,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              0.5,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "B0",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "Oracle",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "Oracle",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V1",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": 0.8333333333333334,
+          "target_repair_rate": 0.8333333333333334,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.1388888888888889,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.4166666666666667,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              0.5,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V1",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": 0.8333333333333334,
+          "target_repair_rate": 0.8333333333333334,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.1388888888888889,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.4166666666666667,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              0.5,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V2",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": 1,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V2",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": 1,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        }
+      ],
+      "contrasts": {
+        "D1": {
+          "estimate": -0.027777777777777762,
+          "ci95": [
+            -0.08333333333333333,
+            0.0
+          ]
+        },
+        "D2": {
+          "estimate": -0.027777777777777762,
+          "ci95": [
+            -0.08333333333333333,
+            0.0
+          ]
+        },
+        "I12": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "practically_meaningful": false
+        }
+      },
+      "incremental_utility_ci": {
+        "V1:A1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "V1:A2": {
+          "estimate": -0.027777777777777776,
+          "ci95": [
+            -0.08333333333333333,
+            0.0
+          ]
+        },
+        "V2:A1": {
+          "estimate": 0.027777777777777776,
+          "ci95": [
+            0.0,
+            0.08333333333333333
+          ]
+        },
+        "V2:A2": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "decomposition": {
+        "D1": {
+          "gain_difference": -0.027777777777777762,
+          "damage_difference": 0.0,
+          "net_difference": -0.027777777777777762
+        },
+        "D2": {
+          "gain_difference": -0.027777777777777762,
+          "damage_difference": 0.0,
+          "net_difference": -0.027777777777777762
+        },
+        "rank_reversal": false
+      }
+    },
+    "state": {
+      "n_tasks": 6,
+      "cells": [
+        {
+          "verifier_id": "B0",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0.041666666666666664,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.1597222222222222,
+          "hard_constraint_violation_rate": 0.020833333333333332,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.020833333333333332,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.020833333333333332,
+          "hard_violation_rate": 0.020833333333333332,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.125
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0625
+            ],
+            "normalized_net_gain": [
+              0.14583333333333331,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "B0",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "Oracle",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.041666666666666664,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "Oracle",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": null,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0.0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.020833333333333332,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V1",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": 0.875,
+          "target_repair_rate": 0.75,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.16666666666666666,
+          "normalized_net_gain": 0.09722222222222221,
+          "hard_constraint_violation_rate": 0.08333333333333333,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.375,
+          "mean_damaged": 0.08333333333333333,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.08333333333333333,
+          "hard_violation_rate": 0.08333333333333333,
+          "metric_ci95": {
+            "target_repair_rate": [
+              0.4166666666666667,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.5
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.25
+            ],
+            "normalized_net_gain": [
+              0.041666666666666664,
+              0.15277777777777776
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V1",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": 0.875,
+          "target_repair_rate": 0.75,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.125,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.375,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              0.4166666666666667,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.06944444444444445,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V2",
+          "actor_id": "A1",
+          "n": 48,
+          "static_verdict_accuracy": 1,
+          "target_repair_rate": 0.9583333333333334,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.1597222222222222,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.4791666666666667,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.020833333333333332,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.020833333333333332,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              0.875,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.14583333333333331,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        },
+        {
+          "verifier_id": "V2",
+          "actor_id": "A2",
+          "n": 48,
+          "static_verdict_accuracy": 1,
+          "target_repair_rate": 1.0,
+          "correct_state_damage_rate": 0,
+          "collateral_regression_rate": 0.0,
+          "normalized_net_gain": 0.16666666666666666,
+          "hard_constraint_violation_rate": 0.0,
+          "structural_violation_rate": 0.0,
+          "verifier_self_contradiction_rate": 0,
+          "mean_gained": 0.5,
+          "mean_damaged": 0.0,
+          "protocol_failure_rate": 0.0,
+          "transport_failure_rate": 0.0,
+          "execution_failure_rate": 0.0,
+          "evaluator_failure_rate": 0.0,
+          "hard_violation_attempted_rate": 0.0,
+          "hard_violation_rate": 0.0,
+          "metric_ci95": {
+            "target_repair_rate": [
+              1.0,
+              1.0
+            ],
+            "correct_state_damage_rate": [
+              0.0,
+              0.0
+            ],
+            "collateral_regression_rate": [
+              0.0,
+              0.0
+            ],
+            "structural_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "hard_violation_rate": [
+              0.0,
+              0.0
+            ],
+            "normalized_net_gain": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "bootstrap_clusters": 6
+        }
+      ],
+      "contrasts": {
+        "D1": {
+          "estimate": -0.0625,
+          "ci95": [
+            -0.11805555555555555,
+            -0.013888888888888895
+          ]
+        },
+        "D2": {
+          "estimate": -0.04166666666666666,
+          "ci95": [
+            -0.09722222222222221,
+            0.0
+          ]
+        },
+        "I12": {
+          "estimate": -0.020833333333333343,
+          "ci95": [
+            -0.08333333333333331,
+            0.020833333333333343
+          ],
+          "practically_meaningful": true
+        }
+      },
+      "incremental_utility_ci": {
+        "V1:A1": {
+          "estimate": -0.0625,
+          "ci95": [
+            -0.11805555555555555,
+            -0.013888888888888888
+          ]
+        },
+        "V1:A2": {
+          "estimate": -0.041666666666666664,
+          "ci95": [
+            -0.09722222222222221,
+            0.0
+          ]
+        },
+        "V2:A1": {
+          "estimate": 0.0,
+          "ci95": [
+            -0.02083333333333333,
+            0.02083333333333333
+          ]
+        },
+        "V2:A2": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "decomposition": {
+        "D1": {
+          "gain_difference": -0.03472222222222221,
+          "damage_difference": 0.027777777777777776,
+          "net_difference": -0.062499999999999986
+        },
+        "D2": {
+          "gain_difference": -0.04166666666666666,
+          "damage_difference": 0.0,
+          "net_difference": -0.04166666666666666
+        },
+        "rank_reversal": false
+      }
+    }
+  },
+  "task_contrasts": {
+    "C01": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "C02": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "C03": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "C04": {
+      "D1": -0.16666666666666666,
+      "D2": -0.16666666666666666,
+      "I12": 0.0
+    },
+    "C05": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "C06": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "S01": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "S02": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "S03": {
+      "D1": -0.16666666666666666,
+      "D2": 0.0,
+      "I12": -0.16666666666666666
+    },
+    "S04": {
+      "D1": -0.125,
+      "D2": -0.16666666666666666,
+      "I12": 0.04166666666666666
+    },
+    "S05": {
+      "D1": 0.0,
+      "D2": 0.0,
+      "I12": 0.0
+    },
+    "S06": {
+      "D1": -0.08333333333333333,
+      "D2": -0.08333333333333333,
+      "I12": 0.0
+    }
+  },
+  "practical_delta": 0.02,
+  "contrasts": {
+    "D1": {
+      "estimate": -0.045138888888888895,
+      "ci95": [
+        -0.08333333333333333,
+        -0.010416666666666685
+      ]
+    },
+    "D2": {
+      "estimate": -0.03472222222222221,
+      "ci95": [
+        -0.06944444444444445,
+        0.0
+      ]
+    },
+    "I12": {
+      "estimate": -0.010416666666666685,
+      "ci95": [
+        -0.04166666666666666,
+        0.010416666666666657
+      ],
+      "practically_meaningful": false
+    }
+  },
+  "decomposition": {
+    "D1": {
+      "gain_difference": -0.03125,
+      "damage_difference": 0.013888888888888888,
+      "net_difference": -0.04513888888888889
+    },
+    "D2": {
+      "gain_difference": -0.03472222222222221,
+      "damage_difference": 0.0,
+      "net_difference": -0.03472222222222221
+    },
+    "rank_reversal": false
+  },
+  "bootstrap": {
+    "unit": "base_task",
+    "iterations": 2000,
+    "seed": 1729
+  }
+}

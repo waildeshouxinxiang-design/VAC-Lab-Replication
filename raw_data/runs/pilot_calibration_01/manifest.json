@@ -1,0 +1,91 @@
+{
+  "version": "0.2.0-local",
+  "engineering_baseline": "VAC-Lab v0.2.0-local",
+  "protocol_version": "0.2",
+  "mode": "live",
+  "config": {
+    "task_ids": [
+      "C01",
+      "S01"
+    ],
+    "verifier_repeats": 2,
+    "actor_repeats": 1,
+    "baseline_repeats": 2,
+    "oracle_repeats": 2,
+    "max_http_attempts": 163,
+    "verifiers": [
+      {
+        "id": "V1",
+        "family": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "api_key_env": "OPENAI_API_KEY",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "response_format": "json_schema",
+        "reasoning_effort": "none",
+        "temperature": 0,
+        "max_tokens": 1200,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.75,
+        "output_usd_per_million": 4.5
+      },
+      {
+        "id": "V2",
+        "family": "DeepSeek",
+        "endpoint": "https://api.deepseek.com",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-flash",
+        "response_format": "json_object",
+        "thinking": "disabled",
+        "temperature": 0,
+        "max_tokens": 1200,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.3,
+        "output_usd_per_million": 1.2
+      }
+    ],
+    "actors": [
+      {
+        "id": "A1",
+        "family": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "api_key_env": "OPENAI_API_KEY",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "response_format": "json_object",
+        "reasoning_effort": "none",
+        "temperature": 0,
+        "max_tokens": 1800,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.75,
+        "output_usd_per_million": 4.5
+      },
+      {
+        "id": "A2",
+        "family": "DeepSeek",
+        "endpoint": "https://api.deepseek.com",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-flash",
+        "response_format": "json_object",
+        "thinking": "disabled",
+        "temperature": 0,
+        "max_tokens": 1800,
+        "timeout": 60,
+        "max_attempts": 2,
+        "input_usd_per_million": 0.3,
+        "output_usd_per_million": 1.2
+      }
+    ]
+  },
+  "config_sha256": "4fae8028545dcf14a4e4a70ccf9b33bece8287eb082627fa232af4b6958481a3",
+  "task_hashes": {
+    "tasks.py": "517409758fabfb5d34d00e1e355bf92b8acbe1634d4e9322d402e47fb30c3eed",
+    "evaluate.py": "07075dc8f5d292711df76f3c1dc476ffaa80f5c04c9c7610f856f92f40a45fc5",
+    "worker.py": "96ecbb0ecd754e7aa1fd46d0290d260f715fbeaab43ab352aebc259c582388a6"
+  },
+  "returned_model_identifiers": [
+    "deepseek-flash",
+    "gpt-5.4-mini-2026-03-17"
+  ]
+}

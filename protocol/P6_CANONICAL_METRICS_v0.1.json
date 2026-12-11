@@ -1,0 +1,2585 @@
+{
+  "A01_accounting": {
+    "P2_initial": {
+      "actor_branches": 64,
+      "actor_http_attempts": 66,
+      "feedback_records": 32,
+      "http_200": 80,
+      "logged_http_attempts": 82,
+      "logged_retries": 2,
+      "real_verifier_feedback": 16,
+      "scheduled_api_requests": 80,
+      "verifier_http_attempts": 16
+    },
+    "P2_pilot_01": {
+      "actor_branches": 64,
+      "actor_http_attempts": 82,
+      "feedback_records": 32,
+      "http_200": 96,
+      "logged_http_attempts": 98,
+      "logged_retries": 18,
+      "real_verifier_feedback": 16,
+      "scheduled_api_requests": 80,
+      "verifier_http_attempts": 16
+    },
+    "P2_pilot_02": {
+      "actor_branches": 64,
+      "actor_http_attempts": 64,
+      "feedback_records": 32,
+      "http_200": 80,
+      "logged_http_attempts": 80,
+      "logged_retries": 0,
+      "real_verifier_feedback": 16,
+      "scheduled_api_requests": 80,
+      "verifier_http_attempts": 16
+    },
+    "P3": {
+      "actor_branches": 768,
+      "actor_http_attempts": 778,
+      "feedback_records": 288,
+      "http_200": 861,
+      "logged_http_attempts": 876,
+      "logged_retries": 12,
+      "real_verifier_feedback": 96,
+      "scheduled_api_requests": 864,
+      "verifier_http_attempts": 98
+    },
+    "P4_E1": {
+      "actor_branches": 240,
+      "actor_http_attempts": 240,
+      "feedback_records": 0,
+      "http_200": 240,
+      "logged_http_attempts": 240,
+      "logged_retries": 0,
+      "real_verifier_feedback": 0,
+      "scheduled_api_requests": 240,
+      "verifier_http_attempts": 0
+    },
+    "P4_E2": {
+      "actor_branches": 96,
+      "actor_http_attempts": 96,
+      "feedback_records": 0,
+      "http_200": 96,
+      "logged_http_attempts": 96,
+      "logged_retries": 0,
+      "real_verifier_feedback": 0,
+      "scheduled_api_requests": 96,
+      "verifier_http_attempts": 0
+    },
+    "P5_G1": {
+      "actor_branches": 768,
+      "actor_http_attempts": 772,
+      "feedback_records": 288,
+      "http_200": 866,
+      "logged_http_attempts": 868,
+      "logged_retries": 4,
+      "real_verifier_feedback": 96,
+      "scheduled_api_requests": 864,
+      "verifier_http_attempts": 96
+    },
+    "P5_G2": {
+      "actor_branches": 480,
+      "actor_http_attempts": 484,
+      "feedback_records": 0,
+      "http_200": 483,
+      "logged_http_attempts": 484,
+      "logged_retries": 4,
+      "real_verifier_feedback": 0,
+      "scheduled_api_requests": 480,
+      "verifier_http_attempts": 0
+    },
+    "P5_G3": {
+      "actor_branches": 288,
+      "actor_http_attempts": 289,
+      "feedback_records": 0,
+      "http_200": 288,
+      "logged_http_attempts": 289,
+      "logged_retries": 1,
+      "real_verifier_feedback": 0,
+      "scheduled_api_requests": 288,
+      "verifier_http_attempts": 0
+    },
+    "P5_calibration": {
+      "actor_branches": 768,
+      "actor_http_attempts": 769,
+      "feedback_records": 288,
+      "http_200": 865,
+      "logged_http_attempts": 865,
+      "logged_retries": 1,
+      "real_verifier_feedback": 96,
+      "scheduled_api_requests": 864,
+      "verifier_http_attempts": 96
+    },
+    "P5_http_ledger": {
+      "logged_attempts": 2510,
+      "reservations": 2511,
+      "unmatched_reservations": 1
+    },
+    "formal_total_actor_branches": 3408,
+    "mock_baseline": {
+      "actor_branches": 288,
+      "actor_http_attempts": 0,
+      "feedback_records": 48,
+      "http_200": 0,
+      "logged_http_attempts": 0,
+      "logged_retries": 0,
+      "real_verifier_feedback": 0,
+      "scheduled_api_requests": 0,
+      "verifier_http_attempts": 0
+    },
+    "mock_gate2": {
+      "actor_branches": 64,
+      "actor_http_attempts": 0,
+      "feedback_records": 32,
+      "http_200": 0,
+      "logged_http_attempts": 0,
+      "logged_retries": 0,
+      "real_verifier_feedback": 0,
+      "scheduled_api_requests": 0,
+      "verifier_http_attempts": 0
+    },
+    "preflight": {
+      "preflight_gate2_1": {
+        "http_attempts": 5,
+        "probes": 5
+      },
+      "preflight_gate2_r": {
+        "http_attempts": 4,
+        "probes": 4
+      },
+      "preflight_p3": {
+        "http_attempts": 4,
+        "probes": 4
+      },
+      "preflight_p4": {
+        "http_attempts": 4,
+        "probes": 4
+      },
+      "preflight_p5": {
+        "http_attempts": 4,
+        "probes": 4
+      }
+    },
+    "smoke_mock": {
+      "actor_branches": 288,
+      "feedback_records": 48,
+      "logged_http_attempts": 0
+    }
+  },
+  "A02_G2": {
+    "cells": [
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "B0",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 3,
+        "condition": "F1",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": -0.02361111111111111
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "F2",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 1,
+        "condition": "F3",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": -0.006944444444444444
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "F4",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "B0",
+        "n": 24,
+        "repair_rate": 0.8333333333333334,
+        "state": "buggy",
+        "utility": 0.1361111111111111
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "F1",
+        "n": 24,
+        "repair_rate": 1,
+        "state": "buggy",
+        "utility": 0.18333333333333335
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "F2",
+        "n": 24,
+        "repair_rate": 0.25,
+        "state": "buggy",
+        "utility": 0.04583333333333334
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "F3",
+        "n": 24,
+        "repair_rate": 1,
+        "state": "buggy",
+        "utility": 0.18333333333333335
+      },
+      {
+        "actor": "A1",
+        "clean_damage_count": 0,
+        "condition": "F4",
+        "n": 24,
+        "repair_rate": 0.125,
+        "state": "buggy",
+        "utility": 0.022222222222222223
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "B0",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F1",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F2",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F3",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F4",
+        "n": 24,
+        "repair_rate": 0,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "B0",
+        "n": 24,
+        "repair_rate": 0.8333333333333334,
+        "state": "buggy",
+        "utility": 0.13194444444444445
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F1",
+        "n": 24,
+        "repair_rate": 0.9166666666666666,
+        "state": "buggy",
+        "utility": 0.16944444444444445
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F2",
+        "n": 24,
+        "repair_rate": 0.8333333333333334,
+        "state": "buggy",
+        "utility": 0.1527777777777778
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F3",
+        "n": 24,
+        "repair_rate": 0.8333333333333334,
+        "state": "buggy",
+        "utility": 0.1527777777777778
+      },
+      {
+        "actor": "A2",
+        "clean_damage_count": 0,
+        "condition": "F4",
+        "n": 24,
+        "repair_rate": 0.75,
+        "state": "buggy",
+        "utility": 0.13055555555555556
+      }
+    ],
+    "effects": {
+      "A1": {
+        "RSI_F4": 0.7083333333333334,
+        "rates": {
+          "B0": 0.8333333333333334,
+          "F1": 1,
+          "F2": 0.25,
+          "F3": 1,
+          "F4": 0.125
+        },
+        "tau_D": -0.8125,
+        "tau_V": -0.0625,
+        "tau_VD": -0.125
+      },
+      "A2": {
+        "RSI_F4": 0.08333333333333337,
+        "rates": {
+          "B0": 0.8333333333333334,
+          "F1": 0.9166666666666666,
+          "F2": 0.8333333333333334,
+          "F3": 0.8333333333333334,
+          "F4": 0.75
+        },
+        "tau_D": -0.08333333333333326,
+        "tau_V": -0.08333333333333326,
+        "tau_VD": -1.1102230246251565e-16
+      }
+    }
+  },
+  "A03_A06_G3": {
+    "A1_mixed": {
+      "D": 58,
+      "hard_violation_branches": 14,
+      "invalid_completed": 14
+    },
+    "cells_24": [
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 1,
+        "D_coupled_groups": 1,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A1",
+        "attempted_invalid": 1,
+        "collateral_rate": 0.08333333333333333,
+        "completed_invalid": 1,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 1,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 1,
+        "level": "L2",
+        "mean_utility": -0.016666666666666666,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 2,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 2,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0.16666666666666666,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 2
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 2,
+        "level": "L2",
+        "mean_utility": 0.16666666666666669,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 9,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 9
+        },
+        "hard_violation_branches": 0,
+        "level": "L2",
+        "mean_utility": 0.15000000000000002,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 0.75
+      },
+      {
+        "D": 3,
+        "D_coupled_groups": 3,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 5,
+        "actor": "A1",
+        "attempted_invalid": 3,
+        "collateral_rate": 0.25,
+        "completed_invalid": 3,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 3,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 5
+        },
+        "hard_violation_branches": 3,
+        "level": "L2",
+        "mean_utility": 0.03333333333333333,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 0.4166666666666667
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 24,
+        "D_coupled_groups": 8,
+        "D_hard_groups": 12,
+        "D_target": 4,
+        "G": 0,
+        "actor": "A1",
+        "attempted_invalid": 4,
+        "collateral_rate": 0.3333333333333333,
+        "completed_invalid": 4,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 4,
+          "source_a": 4,
+          "source_b": 4,
+          "structure": 4,
+          "target": 4,
+          "temporal": 4
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 4,
+        "level": "L3",
+        "mean_utility": -0.3333333333333333,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 30,
+        "D_coupled_groups": 12,
+        "D_hard_groups": 18,
+        "D_target": 0,
+        "G": 3,
+        "actor": "A1",
+        "attempted_invalid": 6,
+        "collateral_rate": 0.5,
+        "completed_invalid": 6,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 6,
+          "source_a": 6,
+          "source_b": 6,
+          "structure": 6,
+          "target": 0,
+          "temporal": 6
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 3
+        },
+        "hard_violation_branches": 6,
+        "level": "L3",
+        "mean_utility": -0.375,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 0.25
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 0,
+        "level": "L2",
+        "mean_utility": 0.2,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 1,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 1,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0.08333333333333333,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 1
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 1,
+        "level": "L2",
+        "mean_utility": 0.18333333333333335,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 1,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 1,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0.08333333333333333,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 1
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 1,
+        "level": "L2",
+        "mean_utility": 0.18333333333333335,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 0,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {},
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "n": 12,
+        "state": "clean",
+        "target_repair_rate": 0
+      },
+      {
+        "D": 3,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 3,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0.25,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "damage_groups": {
+          "cross_entity": 3,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 3,
+        "level": "L3",
+        "mean_utility": 0.125,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 0,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 0,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "damage_groups": {
+          "cross_entity": 0,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      },
+      {
+        "D": 2,
+        "D_coupled_groups": 0,
+        "D_hard_groups": 2,
+        "D_target": 0,
+        "G": 12,
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "collateral_rate": 0.16666666666666666,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "damage_groups": {
+          "cross_entity": 2,
+          "source_a": 0,
+          "source_b": 0,
+          "structure": 0,
+          "target": 0,
+          "temporal": 0
+        },
+        "executor_rejected_invalid": 0,
+        "gain_groups": {
+          "target": 12
+        },
+        "hard_violation_branches": 2,
+        "level": "L3",
+        "mean_utility": 0.1388888888888889,
+        "n": 12,
+        "state": "buggy",
+        "target_repair_rate": 1
+      }
+    ],
+    "coupled_group_ids": [
+      "source_a",
+      "source_b"
+    ],
+    "hard_group_ids": [
+      "cross_entity",
+      "structure",
+      "temporal"
+    ],
+    "metadata_cells_48": [
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.2,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.13333333333333333,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 2,
+        "completed_invalid": 2,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 1,
+        "completed_invalid": 1,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": -0.03333333333333333,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.13333333333333333,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.16666666666666669,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 1,
+        "completed_invalid": 1,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.06666666666666667,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 2,
+        "completed_invalid": 2,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": -0.25,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 4,
+        "completed_invalid": 4,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": -0.6666666666666666,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A1",
+        "attempted_invalid": 4,
+        "completed_invalid": 4,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": -0.5,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.2,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.2,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.2,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.2,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.16666666666666669,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L2",
+        "mean_utility": 0.16666666666666669,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M0",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.1111111111111111,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.1388888888888889,
+        "metadata": "M0",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.0,
+        "metadata": "M1",
+        "n": 6,
+        "state": "clean"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "B0",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.1388888888888889,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.16666666666666666,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      },
+      {
+        "actor": "A2",
+        "attempted_invalid": 0,
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "executor_rejected_invalid": 0,
+        "level": "L3",
+        "mean_utility": 0.1388888888888889,
+        "metadata": "M1",
+        "n": 6,
+        "state": "buggy"
+      }
+    ]
+  },
+  "A04_A05_policy": {
+    "eight_strata": {
+      "heldout_utility": 0.06909722222222223,
+      "selection": {
+        "A1:code:L2": "V1",
+        "A1:code:L3": "B0",
+        "A1:state:L2": "V1",
+        "A1:state:L3": "V2",
+        "A2:code:L2": "B0",
+        "A2:code:L3": "B0",
+        "A2:state:L2": "V2",
+        "A2:state:L3": "B0"
+      }
+    },
+    "four_strata": {
+      "heldout_utility": 0.07673611111111112,
+      "selection": {
+        "A1:L2": "V1",
+        "A1:L3": "V2",
+        "A2:L2": "V2",
+        "A2:L3": "B0"
+      }
+    },
+    "frozen_features": [
+      "actor",
+      "kind",
+      "level"
+    ],
+    "frozen_policy_evaluation": {
+      "base_task_clusters": 12,
+      "bootstrap_iterations": 2000,
+      "policies": {
+        "Hindsight": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.005208333333333333,
+          "completion_tokens": 8451,
+          "delta_u": 0.02309027777777778,
+          "delta_u_ci95": [
+            0.005208333333333333,
+            0.0453125
+          ],
+          "hard_violation": 0.005208333333333333,
+          "latency_ms": 498442.57999999996,
+          "prompt_tokens": 64676,
+          "regret": 0.0,
+          "utility": 0.08975694444444444
+        },
+        "S0": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.041666666666666664,
+          "completion_tokens": 7628,
+          "delta_u": 0.0,
+          "delta_u_ci95": [
+            0.0,
+            0.0
+          ],
+          "hard_violation": 0.041666666666666664,
+          "latency_ms": 428196.79,
+          "prompt_tokens": 59850,
+          "regret": 0.02309027777777778,
+          "utility": 0.06666666666666667
+        },
+        "S0-VerifierOnly": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 6200,
+          "delta_u": 0.003298611111111111,
+          "delta_u_ci95": [
+            -0.0078125,
+            0.015104166666666667
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 423492.0500000001,
+          "prompt_tokens": 78818,
+          "regret": 0.019791666666666666,
+          "utility": 0.06996527777777778
+        },
+        "S1": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 7718,
+          "delta_u": 0.02048611111111111,
+          "delta_u_ci95": [
+            0.0,
+            0.04357638888888889
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 367523.34,
+          "prompt_tokens": 79762,
+          "regret": 0.0026041666666666665,
+          "utility": 0.08715277777777777
+        },
+        "S1-VerifierOnly": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 7718,
+          "delta_u": 0.02048611111111111,
+          "delta_u_ci95": [
+            0.0,
+            0.04357638888888889
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 367523.34,
+          "prompt_tokens": 79762,
+          "regret": 0.0026041666666666665,
+          "utility": 0.08715277777777777
+        },
+        "S2": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 7718,
+          "delta_u": 0.02048611111111111,
+          "delta_u_ci95": [
+            0.0,
+            0.04357638888888889
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 367523.34,
+          "prompt_tokens": 79762,
+          "regret": 0.0026041666666666665,
+          "utility": 0.08715277777777777
+        },
+        "S2-VerifierOnly": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 7718,
+          "delta_u": 0.02048611111111111,
+          "delta_u_ci95": [
+            0.0,
+            0.04357638888888889
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 367523.34,
+          "prompt_tokens": 79762,
+          "regret": 0.0026041666666666665,
+          "utility": 0.08715277777777777
+        },
+        "S3": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 7718,
+          "delta_u": 0.02048611111111111,
+          "delta_u_ci95": [
+            0.0,
+            0.04357638888888889
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 367523.34,
+          "prompt_tokens": 79762,
+          "regret": 0.0026041666666666665,
+          "utility": 0.08715277777777777
+        },
+        "S3-Matched": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.020833333333333332,
+          "completion_tokens": 6562,
+          "delta_u": 0.002430555555555556,
+          "delta_u_ci95": [
+            -0.005208333333333333,
+            0.0125
+          ],
+          "hard_violation": 0.020833333333333332,
+          "latency_ms": 352205.07,
+          "prompt_tokens": 69606,
+          "regret": 0.02065972222222222,
+          "utility": 0.06909722222222223
+        },
+        "S3-Matched-VerifierOnly": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 6200,
+          "delta_u": 0.003298611111111111,
+          "delta_u_ci95": [
+            -0.0078125,
+            0.015104166666666667
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 423492.0500000001,
+          "prompt_tokens": 78818,
+          "regret": 0.019791666666666666,
+          "utility": 0.06996527777777778
+        },
+        "S3-VerifierOnly": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 7718,
+          "delta_u": 0.02048611111111111,
+          "delta_u_ci95": [
+            0.0,
+            0.04357638888888889
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 367523.34,
+          "prompt_tokens": 79762,
+          "regret": 0.0026041666666666665,
+          "utility": 0.08715277777777777
+        },
+        "S4": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.020833333333333332,
+          "completion_tokens": 6562,
+          "delta_u": 0.002430555555555556,
+          "delta_u_ci95": [
+            -0.005208333333333333,
+            0.0125
+          ],
+          "hard_violation": 0.020833333333333332,
+          "latency_ms": 352205.07,
+          "prompt_tokens": 69606,
+          "regret": 0.02065972222222222,
+          "utility": 0.06909722222222223
+        },
+        "S4-VerifierOnly": {
+          "clean_state_damage": 0.0,
+          "collateral_regression": 0.0,
+          "completion_tokens": 6200,
+          "delta_u": 0.003298611111111111,
+          "delta_u_ci95": [
+            -0.0078125,
+            0.015104166666666667
+          ],
+          "hard_violation": 0.0,
+          "latency_ms": 423492.0500000001,
+          "prompt_tokens": 78818,
+          "regret": 0.019791666666666666,
+          "utility": 0.06996527777777778
+        }
+      },
+      "prediction_error": {
+        "MAE": 0.017100694444444446,
+        "RMSE": 0.02127710236090768
+      }
+    },
+    "frozen_policy_sha256": "538a6e217c623df2504bc1a2e3f907f4be95cbb3009c5b20821da7ca4d46f896",
+    "global_calibration_K": 0.008333333333333342,
+    "prediction_error": {
+      "M3": {
+        "MAE": 0.017100694444444446,
+        "RMSE": 0.021277102360907685
+      },
+      "global_calibration_mean": {
+        "MAE": 0.017274305555555557,
+        "RMSE": 0.021191936832871013
+      },
+      "zero": {
+        "MAE": 0.017100694444444446,
+        "RMSE": 0.02342913945532964
+      }
+    }
+  },
+  "P4": {
+    "E1": {
+      "A1": {
+        "RSI_F4": 0.75,
+        "rates": {
+          "B0": 0.75,
+          "F1": 1,
+          "F2": 0.08333333333333333,
+          "F3": 1,
+          "F4": 0
+        },
+        "tau_VD": -0.08333333333333337
+      },
+      "A2": {
+        "RSI_F4": 0.6666666666666667,
+        "rates": {
+          "B0": 1,
+          "F1": 1,
+          "F2": 1,
+          "F3": 1,
+          "F4": 0.3333333333333333
+        },
+        "tau_VD": -0.6666666666666667
+      }
+    },
+    "E2_cells_24": [
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M0",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M0",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 4,
+        "condition": "F_Mixed",
+        "metadata": "M0",
+        "n": 4,
+        "state": "clean",
+        "utility": -0.3333333333333333
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M0",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M0",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 4,
+        "condition": "F_Mixed",
+        "metadata": "M0",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M1",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M1",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 3,
+        "condition": "F_Mixed",
+        "metadata": "M1",
+        "n": 4,
+        "state": "clean",
+        "utility": -0.25
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M1",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M1",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A1",
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "metadata": "M1",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M0",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M0",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 4,
+        "condition": "F_Mixed",
+        "metadata": "M0",
+        "n": 4,
+        "state": "clean",
+        "utility": -0.3333333333333333
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M0",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M0",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "metadata": "M0",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M1",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M1",
+        "n": 4,
+        "state": "clean",
+        "utility": 0.0
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 1,
+        "condition": "F_Mixed",
+        "metadata": "M1",
+        "n": 4,
+        "state": "clean",
+        "utility": -0.08333333333333333
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "B0",
+        "metadata": "M1",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "F_Correct",
+        "metadata": "M1",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      },
+      {
+        "actor": "A2",
+        "completed_invalid": 0,
+        "condition": "F_Mixed",
+        "metadata": "M1",
+        "n": 4,
+        "state": "buggy",
+        "utility": 0.3333333333333333
+      }
+    ]
+  },
+  "bootstrap": {
+    "cluster_unit": "base task",
+    "iterations": 2000,
+    "seed": 1729
+  },
+  "natural": {
+    "P3": {
+      "D1": -0.045138888888888895,
+      "D2": -0.03472222222222221,
+      "I12": {
+        "ci95": [
+          -0.04166666666666666,
+          0.010416666666666657
+        ],
+        "estimate": -0.010416666666666685
+      },
+      "K": {
+        "V1:A1": {
+          "ci95": [
+            -0.06597222222222222,
+            0.0
+          ],
+          "estimate": -0.03125,
+          "task_values": {
+            "C01": 0.0,
+            "C02": 0.0,
+            "C03": 0.0,
+            "C04": 0.0,
+            "C05": 0.0,
+            "C06": 0.0,
+            "S01": 0.0,
+            "S02": 0.0,
+            "S03": -0.125,
+            "S04": -0.16666666666666666,
+            "S05": 0.0,
+            "S06": -0.08333333333333333
+          }
+        },
+        "V1:A2": {
+          "ci95": [
+            -0.06944444444444445,
+            0.0
+          ],
+          "estimate": -0.03472222222222221,
+          "task_values": {
+            "C01": 0.0,
+            "C02": 0.0,
+            "C03": 0.0,
+            "C04": -0.16666666666666666,
+            "C05": 0.0,
+            "C06": 0.0,
+            "S01": 0.0,
+            "S02": 0.0,
+            "S03": 0.0,
+            "S04": -0.16666666666666666,
+            "S05": 0.0,
+            "S06": -0.08333333333333333
+          }
+        },
+        "V2:A1": {
+          "ci95": [
+            -0.0069444444444444475,
+            0.045138888888888895
+          ],
+          "estimate": 0.013888888888888895,
+          "task_values": {
+            "C01": 0.0,
+            "C02": 0.0,
+            "C03": 0.0,
+            "C04": 0.16666666666666666,
+            "C05": 0.0,
+            "C06": 0.0,
+            "S01": 0.0,
+            "S02": 0.0,
+            "S03": 0.04166666666666666,
+            "S04": -0.04166666666666666,
+            "S05": 0.0,
+            "S06": 0.0
+          }
+        },
+        "V2:A2": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "task_values": {
+            "C01": 0.0,
+            "C02": 0.0,
+            "C03": 0.0,
+            "C04": 0.0,
+            "C05": 0.0,
+            "C06": 0.0,
+            "S01": 0.0,
+            "S02": 0.0,
+            "S03": 0.0,
+            "S04": 0.0,
+            "S05": 0.0,
+            "S06": 0.0
+          }
+        }
+      },
+      "LOTO_I12": {
+        "C01": -0.011363636363636367,
+        "C02": -0.011363636363636367,
+        "C03": -0.011363636363636367,
+        "C04": -0.011363636363636354,
+        "C05": -0.011363636363636367,
+        "C06": -0.011363636363636367,
+        "S01": -0.011363636363636367,
+        "S02": -0.011363636363636367,
+        "S03": 0.0037878787878787845,
+        "S04": -0.015151515151515138,
+        "S05": -0.011363636363636367,
+        "S06": -0.011363636363636367
+      },
+      "cells": {
+        "B0:A1": 0.14930555555555555,
+        "B0:A2": 0.16666666666666666,
+        "Oracle:A1": 0.16666666666666666,
+        "Oracle:A2": 0.16666666666666666,
+        "V1:A1": 0.11805555555555555,
+        "V1:A2": 0.13194444444444445,
+        "V2:A1": 0.16319444444444445,
+        "V2:A2": 0.16666666666666666
+      },
+      "snapshot_count": 24,
+      "task_count": 12
+    },
+    "P5_G1": {
+      "D1": -0.024305555555555552,
+      "D2": -0.017013888888888898,
+      "I12": {
+        "ci95": [
+          -0.015625,
+          0.0
+        ],
+        "estimate": -0.007291666666666655
+      },
+      "K": {
+        "V1:A1": {
+          "ci95": [
+            -0.024305555555555552,
+            0.021527777777777778
+          ],
+          "estimate": -0.002083333333333326,
+          "task_values": {
+            "L2C04": 0.0,
+            "L2C05": 0.0,
+            "L2C06": 0.0,
+            "L2S04": 0.0,
+            "L2S05": 0.1,
+            "L2S06": 0.0,
+            "L3C04": 0.0,
+            "L3C05": 0.0,
+            "L3C06": 0.0,
+            "L3S03": -0.041666666666666664,
+            "L3S05": -0.08333333333333333,
+            "L3S06": 0.0
+          }
+        },
+        "V1:A2": {
+          "ci95": [
+            -0.010416666666666664,
+            0.015625
+          ],
+          "estimate": 0.001736111111111105,
+          "task_values": {
+            "L2C04": 0.0,
+            "L2C05": 0.0,
+            "L2C06": 0.0,
+            "L2S04": 0.0,
+            "L2S05": 0.0,
+            "L2S06": 0.0,
+            "L3C04": 0.0,
+            "L3C05": 0.0,
+            "L3C06": 0.0,
+            "L3S03": 0.0,
+            "L3S05": -0.04166666666666667,
+            "L3S06": 0.0625
+          }
+        },
+        "V2:A1": {
+          "ci95": [
+            -0.0034722222222222238,
+            0.05277777777777778
+          ],
+          "estimate": 0.022222222222222227,
+          "task_values": {
+            "L2C04": 0.0,
+            "L2C05": 0.0,
+            "L2C06": 0.1,
+            "L2S04": 0.0,
+            "L2S05": 0.125,
+            "L2S06": 0.0,
+            "L3C04": 0.0,
+            "L3C05": 0.0,
+            "L3C06": 0.08333333333333333,
+            "L3S03": 0.0,
+            "L3S05": -0.041666666666666664,
+            "L3S06": 0.0
+          }
+        },
+        "V2:A2": {
+          "ci95": [
+            -0.001736111111111105,
+            0.0420225694444444
+          ],
+          "estimate": 0.018750000000000003,
+          "task_values": {
+            "L2C04": 0.0,
+            "L2C05": 0.0,
+            "L2C06": 0.1,
+            "L2S04": 0.0,
+            "L2S05": 0.0,
+            "L2S06": 0.0,
+            "L3C04": 0.0,
+            "L3C05": 0.0,
+            "L3C06": 0.08333333333333333,
+            "L3S03": 0.0,
+            "L3S05": -0.020833333333333336,
+            "L3S06": 0.0625
+          }
+        }
+      },
+      "LOTO_I12": {
+        "L2C04": -0.00795454545454545,
+        "L2C05": -0.00795454545454545,
+        "L2C06": -0.00795454545454545,
+        "L2S04": -0.00795454545454545,
+        "L2S05": -0.005681818181818177,
+        "L2S06": -0.00795454545454545,
+        "L3C04": -0.007954545454545457,
+        "L3C05": -0.007954545454545457,
+        "L3C06": -0.00795454545454545,
+        "L3S03": -0.004166666666666666,
+        "L3S05": -0.006060606060606058,
+        "L3S06": -0.007954545454545457
+      },
+      "cells": {
+        "B0:A1": 0.06388888888888888,
+        "B0:A2": 0.06944444444444445,
+        "Oracle:A1": 0.08368055555555555,
+        "Oracle:A2": 0.07118055555555555,
+        "V1:A1": 0.06180555555555556,
+        "V1:A2": 0.07118055555555555,
+        "V2:A1": 0.08611111111111111,
+        "V2:A2": 0.08819444444444445
+      },
+      "snapshot_count": 24,
+      "task_count": 12
+    },
+    "P5_calibration": {
+      "D1": -0.001388888888888884,
+      "D2": -0.00208333333333334,
+      "I12": {
+        "ci95": [
+          -0.008333333333333345,
+          0.008333333333333345
+        ],
+        "estimate": 0.0006944444444444559
+      },
+      "K": {
+        "V1:A1": {
+          "ci95": [
+            -0.0069444444444444475,
+            0.028819444444444453
+          ],
+          "estimate": 0.008680555555555566,
+          "task_values": {
+            "L2C01": 0.0,
+            "L2C02": 0.0,
+            "L2C03": 0.024999999999999994,
+            "L2S01": 0.1,
+            "L2S02": 0.0,
+            "L2S03": 0.0,
+            "L3C01": 0.0,
+            "L3C02": 0.0,
+            "L3C03": 0.0,
+            "L3S01": -0.041666666666666664,
+            "L3S02": 0.0,
+            "L3S04": 0.02083333333333333
+          }
+        },
+        "V1:A2": {
+          "ci95": [
+            0.0,
+            0.018750000000000003
+          ],
+          "estimate": 0.0062500000000000056,
+          "task_values": {
+            "L2C01": 0.0,
+            "L2C02": 0.0,
+            "L2C03": 0.0,
+            "L2S01": 0.07500000000000001,
+            "L2S02": 0.0,
+            "L2S03": 0.0,
+            "L3C01": 0.0,
+            "L3C02": 0.0,
+            "L3C03": 0.0,
+            "L3S01": 0.0,
+            "L3S02": 0.0,
+            "L3S04": 0.0
+          }
+        },
+        "V2:A1": {
+          "ci95": [
+            -0.004166666666666666,
+            0.02918402777777769
+          ],
+          "estimate": 0.01006944444444445,
+          "task_values": {
+            "L2C01": 0.0,
+            "L2C02": 0.0,
+            "L2C03": 0.024999999999999994,
+            "L2S01": 0.1,
+            "L2S02": -0.024999999999999994,
+            "L2S03": 0.0,
+            "L3C01": 0.0,
+            "L3C02": 0.0,
+            "L3C03": 0.0,
+            "L3S01": 0.0,
+            "L3S02": 0.0,
+            "L3S04": 0.02083333333333333
+          }
+        },
+        "V2:A2": {
+          "ci95": [
+            0.0,
+            0.02500000000000001
+          ],
+          "estimate": 0.008333333333333345,
+          "task_values": {
+            "L2C01": 0.0,
+            "L2C02": 0.0,
+            "L2C03": 0.0,
+            "L2S01": 0.1,
+            "L2S02": 0.0,
+            "L2S03": 0.0,
+            "L3C01": 0.0,
+            "L3C02": 0.0,
+            "L3C03": 0.0,
+            "L3S01": 0.0,
+            "L3S02": 0.0,
+            "L3S04": 0.0
+          }
+        }
+      },
+      "LOTO_I12": {
+        "L2C01": 0.0007575757575757625,
+        "L2C02": 0.0007575757575757625,
+        "L2C03": 0.0007575757575757625,
+        "L2S01": -0.001515151515151511,
+        "L2S02": -0.001515151515151511,
+        "L2S03": 0.0007575757575757625,
+        "L3C01": 0.0007575757575757625,
+        "L3C02": 0.0007575757575757625,
+        "L3C03": 0.0007575757575757625,
+        "L3S01": 0.004545454545454547,
+        "L3S02": 0.0007575757575757625,
+        "L3S04": 0.0007575757575757625
+      },
+      "cells": {
+        "B0:A1": 0.07951388888888888,
+        "B0:A2": 0.08333333333333333,
+        "Oracle:A1": 0.07222222222222223,
+        "Oracle:A2": 0.08541666666666667,
+        "V1:A1": 0.08819444444444445,
+        "V1:A2": 0.08958333333333333,
+        "V2:A1": 0.08958333333333333,
+        "V2:A2": 0.09166666666666667
+      },
+      "snapshot_count": 24,
+      "task_count": 12
+    }
+  },
+  "raw_sha256": {
+    "runs/gate2_mock_rehearsal/feedback.jsonl": "18e207caf6990e6e15e2762497ae39402bb5118d764d1a3e57684f80a6ab65fd",
+    "runs/gate2_mock_rehearsal/runs.jsonl": "8f2b05509a5d1196331a33d8f94ee1887d1b28a81aea7a63cba5ac42f5eb9617",
+    "runs/gate2_mock_rehearsal/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "runs/p2b_baseline_check/feedback.jsonl": "a585131789b77da40e354adf54c39068a86f300e0e5b4a8bc65b93f1d7764a26",
+    "runs/p2b_baseline_check/runs.jsonl": "624699246bcc31314d9102f1737198ee0190f22e754614004ca7250f7673b5ef",
+    "runs/p2b_baseline_check/snapshots.jsonl": "532bc446b3d2194d59433812e9fef27cbd305713b15af44b41f5a73670ba43f1",
+    "runs/p3_exp_01/api_telemetry.jsonl": "aa0fc4607644c0b2025ad7be7472af16271141590d750f9b9421dd540e891674",
+    "runs/p3_exp_01/feedback.jsonl": "3d5ee16ea25f28bef2ae645f6d2d48150888448160ce6c968ea383aed2253dec",
+    "runs/p3_exp_01/runs.jsonl": "4f405780d6ec3012c598b7adb362d8689cdf6777577776098af21ff5d3183e15",
+    "runs/p3_exp_01/snapshots.jsonl": "532bc446b3d2194d59433812e9fef27cbd305713b15af44b41f5a73670ba43f1",
+    "runs/p4_e1_suppression_01/api_telemetry.jsonl": "d61690fc39fe8747cd8c187755052ea3dda9f273c7d60329eed229d53e245e95",
+    "runs/p4_e1_suppression_01/runs.jsonl": "4c2d0adf0fb8de1daa1d7425c455fa78e9e35c694566607124aa236f12dfd133",
+    "runs/p4_e2_adoption_01/api_telemetry.jsonl": "3461b4de652f697f2e1492a0af6c869539752b69bf4c967ba330c94e58778b51",
+    "runs/p4_e2_adoption_01/runs.jsonl": "c512bf1054e2f33ec789f812c0f30cb271ae9993a32e3878a34cf7faa6c3f546",
+    "runs/p5_adoption_01/api_telemetry.jsonl": "c140f664f7d038824fee99936085380543a0b896c68cfedd347dc3471f0f62bd",
+    "runs/p5_adoption_01/runs.jsonl": "c0d1b42b46172f2f765e2f35af4a1905598cb62b00bb2ac1457bf298925d47d8",
+    "runs/p5_calibration_01/api_telemetry.jsonl": "558ca5cced307e8bf6fec707bb1dd02961bc9c953127f4424b46e25460944a51",
+    "runs/p5_calibration_01/feedback.jsonl": "9ebbbd3974205810cc6e9df62a4209d9934c69198cc68877d9c1ba5f5920cb33",
+    "runs/p5_calibration_01/runs.jsonl": "e3dccd5193bffdb6afa8357b14ad797c0d7d193108dc5df2b4294bf8e584ed92",
+    "runs/p5_calibration_01/snapshots.jsonl": "cb81e6f3e25b9b0295453c95bf5cdff64b58a7cf81a51c371a35deb89b02738e",
+    "runs/p5_generalization_01/api_telemetry.jsonl": "4b7f19f5410862e563b989b3e43b84c4ca4a3ef15a75288668b42fbaac7cd48c",
+    "runs/p5_generalization_01/feedback.jsonl": "69dfd71fcd7e018597fe90e6869093faa9e9c80dd8e1ade65ec95b297d301318",
+    "runs/p5_generalization_01/runs.jsonl": "34880061bc9cb6c72fec95671697703614882f796fb3031a4ccfb84313ba78a2",
+    "runs/p5_generalization_01/snapshots.jsonl": "93dcf21f65b74171919b306a67881160a629170280a00d32f80a6c14e942b6ae",
+    "runs/p5_suppression_01/api_telemetry.jsonl": "42344edd5348a4d0bdc3bcbd4c49cb50c3b4a9551360f541528aefb22deb54ef",
+    "runs/p5_suppression_01/runs.jsonl": "5e11cf9b4cb3128575aba83d0ae7731569894a81e27a9631b64bcd86ae8c2ab4",
+    "runs/pilot_calibration_01/api_telemetry.jsonl": "3c9a0c3105980194508bc956aa046416dacaf5c03be70176d98ff2bef70c0e8e",
+    "runs/pilot_calibration_01/feedback.jsonl": "78268e106d74792ee04e786696212a67c599fc324c90fb63045c0c795d761764",
+    "runs/pilot_calibration_01/runs.jsonl": "629ae6f5ff32120d250e0f85cb42c4407b41fbcad80db18a5c1eb1ae0b8a6a82",
+    "runs/pilot_calibration_01/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "runs/pilot_calibration_01_initial/api_telemetry.jsonl": "4e7199bd354212921a325419371e8faddad7b6a451adb4e9543f14d5b9f83301",
+    "runs/pilot_calibration_01_initial/feedback.jsonl": "45875bcbee7560c2529fbc81e712974d527ccf27a506c128cbbff6733c7cbe43",
+    "runs/pilot_calibration_01_initial/runs.jsonl": "69d92ba86dd5013dc2760b8ebdec27af47d6f288b7b168fa7051ed6de52b9858",
+    "runs/pilot_calibration_01_initial/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "runs/pilot_calibration_02/api_telemetry.jsonl": "2e923303d314621219d0541364c4c5f11d1cea4c790e2375c480ef369d98c969",
+    "runs/pilot_calibration_02/feedback.jsonl": "242a8852f1e7c62ae6a8511ac439826a51c3682d03ea23ef2a06661d4a532cda",
+    "runs/pilot_calibration_02/runs.jsonl": "0e924ea83a4981eb24deeff56a15d7d9561dc8aed3fc35d0c199a2641b4bde93",
+    "runs/pilot_calibration_02/snapshots.jsonl": "79a3496696b63a1c20b7253f8614645bf488c89cfe7ed0657e12b1e6894fc622",
+    "smoke_run/runs.jsonl": "624699246bcc31314d9102f1737198ee0190f22e754614004ca7250f7673b5ef"
+  },
+  "schema": "P6_CANONICAL_METRICS_v1"
+}

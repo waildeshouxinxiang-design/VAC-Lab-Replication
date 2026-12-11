@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Static verifier verdict performance. Rates use 24 buggy and 24 clean feedback records per verifier and phase.}
+\label{tab:v2t3}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllllllll}
+\hline
+Phase & Verifier & n & Accuracy & Buggy sens. & Clean spec. & FN rate & FP rate & FN actor branches \\
+\hline
+P3 & V1 & 48 & 0.8542 & 0.7917 & 0.9167 & 0.2083 & 0.0833 & 20 \\
+P3 & V2 & 48 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 0.0000 & 0 \\
+P5\_calibration & V1 & 48 & 0.8958 & 0.7917 & 1.0000 & 0.2083 & 0.0000 & 20 \\
+P5\_calibration & V2 & 48 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 0.0000 & 0 \\
+P5\_G1 & V1 & 48 & 0.8333 & 0.7500 & 0.9167 & 0.2500 & 0.0833 & 24 \\
+P5\_G1 & V2 & 48 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 0.0000 & 0 \\
+\hline
+\end{tabular}}
+\end{table}
