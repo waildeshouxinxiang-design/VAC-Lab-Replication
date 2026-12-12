@@ -115,13 +115,10 @@ def build() -> dict:
         "On Linux and macOS, candidate-code execution falls back to a timed "
         "subprocess without Windows AppContainer kernel confinement. Cross-platform "
         "reproduction has not been independently validated for this release.\n\n"
-        "## License\n\n"
-        "Original source code, tests, and runtime configuration are licensed under "
-        "the MIT License (LICENSE-CODE). Original research data, stimuli, metrics, "
-        "manuscript, tables, figures, and documentation are licensed under Creative "
-        "Commons Attribution 4.0 International (CC BY 4.0; LICENSE-DATA). The ZIP "
-        "archives contain both kinds of material; each file follows its category. "
-        "Third-party material retains any separate license or notice.\n",
+        "License: Code is licensed under the MIT License; datasets, trajectories, "
+        "and documentation are licensed under CC-BY-4.0. Author: Lei Wan "
+        "(Department of Information Science, Nanchang University College of Science "
+        "and Technology, Jiujiang, Jiangxi, China; 3946482335@qq.com).\n",
         encoding="utf-8")
     (p/"reproduce_offline.py").write_text(
         '"""Reproduce the RC1 submission from frozen records without model calls."""\n'
@@ -130,32 +127,27 @@ def build() -> dict:
         "print(json.dumps(verify(Path(__file__).resolve().parent), "
         "ensure_ascii=False, sort_keys=True))\n",
         encoding="utf-8")
-    (p/"LICENSE").write_text(
-        "VAC-Lab Replication Package: dual license\n\n"
-        "Copyright (c) 2026 Lei Wan.\n\n"
-        "Original source code, tests, and runtime configuration: MIT License. "
-        "See LICENSE-CODE.\n"
-        "Original research data, stimuli, metrics, manuscript, tables, figures, "
-        "and documentation: Creative Commons Attribution 4.0 International "
-        "(CC BY 4.0). See LICENSE-DATA and "
-        "https://creativecommons.org/licenses/by/4.0/.\n"
-        "ZIP archives contain both categories; the applicable license follows "
-        "each contained file. Third-party material retains any separate terms.\n",
-        encoding="utf-8")
+    copy(ROOT/"LICENSE", p/"LICENSE")
     copy(ROOT/"protocol/licenses/MIT.txt", p/"LICENSE-CODE")
     copy(ROOT/"protocol/licenses/CC-BY-4.0.txt", p/"LICENSE-DATA")
-    citation_authors = "".join(
-        "  - name: " + json.dumps(author["name"], ensure_ascii=False) + "\n"
-        + ("    orcid: " + json.dumps("https://orcid.org/" + author["orcid"])
-           + "\n" if author.get("orcid") else "")
-        for author in metadata["authors"])
+    if len(metadata["authors"]) != 1:
+        raise ValueError("The locked citation metadata requires one author")
+    author = metadata["authors"][0]
+    given_name, family_name = author["name"].rsplit(" ", 1)
     (p/"CITATION.cff").write_text(
-        'cff-version: 1.2.0\nmessage: "Citation metadata are for the '
-        'submission candidate; confirm publication details before citation."\n'
-        'title: "VAC-Lab Replication Package RC1"\ntype: software\n'
-        'authors:\n' + citation_authors
-        + ("repository-code: " + json.dumps(repository_url) + "\n" if repository_url else ""),
+        'cff-version: 1.2.0\n'
+        'message: "If you use this software or dataset, please cite it using the metadata from this file."\n'
+        'title: "VAC-Lab: Replication Package for When Verifier Feedback Harms LLM-Based State Revision"\n'
+        'type: software\n'
+        'license: MIT\n'
+        'authors:\n'
+        '  - family-names: ' + json.dumps(family_name) + '\n'
+        '    given-names: ' + json.dumps(given_name) + '\n'
+        '    affiliation: ' + json.dumps(author["affiliation"]) + '\n'
+        '    email: ' + json.dumps(author["email"]) + '\n'
+        'repository-code: ' + json.dumps(repository_url) + '\n',
         encoding="utf-8")
+    shutil.copy2(p/"CITATION.cff", ROOT/"CITATION.cff")
     hashes = {}
     for source in sorted(p.rglob("*")):
         if not source.is_file() or "__pycache__" in source.parts or source.suffix == ".pyc":

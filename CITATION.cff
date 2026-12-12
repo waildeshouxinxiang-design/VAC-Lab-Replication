@@ -1,8 +1,11 @@
 cff-version: 1.2.0
-message: "Citation metadata are for the submission candidate; confirm publication details before citation."
-title: "VAC-Lab Replication Package RC1"
+message: "If you use this software or dataset, please cite it using the metadata from this file."
+title: "VAC-Lab: Replication Package for When Verifier Feedback Harms LLM-Based State Revision"
 type: software
+license: MIT
 authors:
-  - name: "Lei Wan"
-    orcid: "https://orcid.org/0009-0003-6151-1197"
+  - family-names: "Wan"
+    given-names: "Lei"
+    affiliation: "Department of Information Science, Nanchang University College of Science and Technology, Jiujiang, Jiangxi, China"
+    email: "3946482335@qq.com"
 repository-code: "https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication"

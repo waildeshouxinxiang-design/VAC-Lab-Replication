@@ -2,7 +2,7 @@
   "authors": [
     {
       "name": "Lei Wan",
-      "affiliation": "Department of Information Science, Nanchang University College of Science and Technology, Gongqingcheng, Jiujiang 332020, Jiangxi, China",
+      "affiliation": "Department of Information Science, Nanchang University College of Science and Technology, Jiujiang, Jiangxi, China",
       "email": "3946482335@qq.com",
       "orcid": "0009-0003-6151-1197",
       "corresponding": true
@@ -11,7 +11,7 @@
   "funding": "No funding was received to assist with the preparation of this manuscript.",
   "competing_interests": "The author has no competing interests to declare that are relevant to the content of this article.",
   "author_contributions": "Lei Wan is the sole author of this study and is responsible for the study conception, experimental design, validation of empirical findings, and approval of the final manuscript.",
-  "data_availability_statement": "The complete replication package—including frozen raw trajectories, task suites, deterministic stimuli, evaluator implementations, analysis scripts, and offline reproduction runner—is publicly available at https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication.",
+  "data_availability_statement": "The complete replication package---including frozen raw trajectories, task suites, deterministic stimuli, original and predicate-isolated evaluator implementations, analysis and figure-generation scripts, and a one-command offline reproduction runner---is publicly available at \\url{https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication}.",
   "ai_usage_disclosure": "In accordance with Springer Nature policies on large language model usage, the author discloses that generative AI assistants were used to assist in experimental harness implementation, statistical script generation, and language editing during manuscript preparation. All experimental trajectories, evaluator source code, and statistical outputs were deterministically verified offline, and the author assumes full responsibility for the integrity of the data and the final text.",
   "data_availability_url": "https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication"
 }

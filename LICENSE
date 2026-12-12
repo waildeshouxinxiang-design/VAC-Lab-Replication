@@ -1,7 +1,11 @@
-VAC-Lab Replication Package: dual license
+MIT License (for all software, scripts, and evaluator code) & CC-BY-4.0 (for all datasets, experimental trajectories, stimuli, and documentation)
 
-Copyright (c) 2026 Lei Wan.
+Copyright (c) 2026 Lei Wan
 
-Original source code, tests, and runtime configuration: MIT License. See LICENSE-CODE.
-Original research data, stimuli, metrics, manuscript, tables, figures, and documentation: Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE-DATA and https://creativecommons.org/licenses/by/4.0/.
-ZIP archives contain both categories; the applicable license follows each contained file. Third-party material retains any separate terms.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Data, experimental trajectories, and documentation in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/).

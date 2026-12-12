@@ -90,32 +90,24 @@ def render_tex(source: str, data: dict) -> str:
     author_lines = []
     for author in authors:
         affiliation_parts = author["affiliation"].split(", ")
-        if len(affiliation_parts) >= 5:
-            affiliation_lines = [affiliation_parts[0], affiliation_parts[1],
-                                 ", ".join(affiliation_parts[2:4]),
-                                 ", ".join(affiliation_parts[4:])]
-        elif len(affiliation_parts) >= 3:
+        if len(affiliation_parts) >= 3:
             affiliation_lines = [affiliation_parts[0], affiliation_parts[1],
                                  ", ".join(affiliation_parts[2:])]
         else:
             affiliation_lines = [author["affiliation"]]
-        fields = [tex_escape(author["name"])] + [
+        name = tex_escape(author["name"])
+        if author["corresponding"]:
+            name += (r"\thanks{Corresponding author. E-mail: \texttt{"
+                     + tex_escape(author["email"]) + "}}")
+        fields = [name] + [
             tex_escape(line) for line in affiliation_lines]
         if author["corresponding"]:
-            fields.append("Corresponding author: " + r"\texttt{"
-                          + tex_escape(author["email"]) + "}")
-        if author.get("orcid"):
-            orcid = author["orcid"]
-            fields.append("ORCID: " + r"\href{https://orcid.org/" + orcid
-                          + "}{" + orcid + "}")
+            fields.append(r"\texttt{" + tex_escape(author["email"]) + "}")
         author_lines.append(r"\\".join(fields))
     source = replace_one(source, r"^\\author\{[^\r\n]*\}",
                          r"\author{" + r"\and ".join(author_lines) + "}")
     source = replace_one(source, r"^\\date\{[^\r\n]*\}", r"\date{}")
-    before, url, after = data["data_availability_statement"].partition(
-        data["data_availability_url"])
-    availability = (tex_escape(before) + r"\url{" + url + "}"
-                    + tex_escape(after))
+    availability = data["data_availability_statement"]
     declarations = (
         r"\section*{Declarations}" + "\n"
         + r"\textbf{Funding.} " + tex_escape(data["funding"]) + r"\par" + "\n"
@@ -132,8 +124,6 @@ def render_tex(source: str, data: dict) -> str:
 
 def render_cover(template: str, data: dict) -> str:
     author = next(item for item in data["authors"] if item["corresponding"])
-    orcid_header = ("**ORCID:** https://orcid.org/" + author["orcid"] + "  "
-                    if author.get("orcid") else "")
     repository_url = data.get("data_availability_url")
     repository_sentence = (
         f"The complete replication package is publicly available at {repository_url}."
@@ -142,7 +132,6 @@ def render_cover(template: str, data: dict) -> str:
     )
     return template.format(author_name=author["name"],
                            affiliation=author["affiliation"], email=author["email"],
-                           orcid_header=orcid_header,
                            repository_sentence=repository_sentence)
 
 

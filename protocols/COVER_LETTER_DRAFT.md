@@ -1,9 +1,8 @@
 # Cover letter draft — Empirical Software Engineering
 
 **To:** The Editors-in-Chief, *Empirical Software Engineering*  
-**From:** Lei Wan, Department of Information Science, Nanchang University College of Science and Technology, Gongqingcheng, Jiujiang 332020, Jiangxi, China  
+**From:** Lei Wan, Department of Information Science, Nanchang University College of Science and Technology, Jiujiang, Jiangxi, China  
 **Corresponding email:** 3946482335@qq.com  
-**ORCID:** https://orcid.org/0009-0003-6151-1197  
 **Subject:** Submission of “When Verifier Feedback Harms LLM-Based State Revision: Repair Suppression, Error Propagation, and Measurement Validity”
 
 Dear Editors-in-Chief,
@@ -21,5 +20,5 @@ Thank you for considering the manuscript.
 Sincerely,
 
 Lei Wan  
-Department of Information Science, Nanchang University College of Science and Technology, Gongqingcheng, Jiujiang 332020, Jiangxi, China  
+Department of Information Science, Nanchang University College of Science and Technology, Jiujiang, Jiangxi, China  
 3946482335@qq.com
