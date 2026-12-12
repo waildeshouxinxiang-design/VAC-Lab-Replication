@@ -1,0 +1,907 @@
+{
+  "entries": [
+    {
+      "key": "huang2024selfcorrect",
+      "bib": {
+        "author": "Jie Huang and Xinyun Chen and Swaroop Mishra and Huaixiu Steven Zheng and Adams Wei Yu and Xinying Song and Denny Zhou",
+        "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+        "year": "2024",
+        "url": "https://openreview.net/forum?id=IkmD3fKBPQ"
+      },
+      "source": {
+        "source": "manual",
+        "url": "https://openreview.net/forum?id=IkmD3fKBPQ"
+      },
+      "issues": []
+    },
+    {
+      "key": "kamoi2024survey",
+      "bib": {
+        "author": "Ryo Kamoi and Yusen Zhang and Nan Zhang and Jiawei Han and Rui Zhang",
+        "title": "When Can {LLM}s Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of {LLM}s",
+        "year": "2024",
+        "doi": "10.1162/tacl_a_00713",
+        "url": "https://aclanthology.org/2024.tacl-1.78/"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1162/tacl_a_00713",
+        "title": "When Can LLMs\n                    <i>Actually</i>\n                    Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+        "year": 2024,
+        "authors": [
+          "Ryo Kamoi",
+          "Yusen Zhang",
+          "Nan Zhang",
+          "Jiawei Han",
+          "Rui Zhang"
+        ],
+        "doi": "10.1162/tacl_a_00713"
+      },
+      "issues": []
+    },
+    {
+      "key": "zheng2023judge",
+      "bib": {
+        "author": "Lianmin Zheng and Wei-Lin Chiang and Ying Sheng and Siyuan Zhuang and Zhanghao Wu and Yonghao Zhuang and Zi Lin and Zhuohan Li and Dacheng Li and Eric P. Xing and Hao Zhang and Joseph E. Gonzalez and Ion Stoica",
+        "title": "Judging {LLM}-as-a-Judge with {MT}-Bench and Chatbot Arena",
+        "year": "2023",
+        "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html"
+      },
+      "source": {
+        "source": "manual",
+        "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html"
+      },
+      "issues": []
+    },
+    {
+      "key": "smith2015overfitting",
+      "bib": {
+        "author": "Edward K. Smith and Earl T. Barr and Claire Le Goues and Yuriy Brun",
+        "title": "Is the Cure Worse Than the Disease? Overfitting in Automated Program Repair",
+        "year": "2015",
+        "doi": "10.1145/2786805.2786825",
+        "url": "https://people.cs.umass.edu/~brun/pubs/pubs/Smith15fse.pdf"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1145/2786805.2786825",
+        "title": "Is the cure worse than the disease? overfitting in automated program repair",
+        "year": 2015,
+        "authors": [
+          "Edward K. Smith",
+          "Earl T. Barr",
+          "Claire Le Goues",
+          "Yuriy Brun"
+        ],
+        "doi": "10.1145/2786805.2786825"
+      },
+      "issues": []
+    },
+    {
+      "key": "ray2026structured",
+      "bib": {
+        "author": "Jaideep Ray and Ankit Goyal",
+        "title": "Structured Feedback Improves Repair in an {LLM} Agent Loop",
+        "year": "2026",
+        "eprint": "2607.14167",
+        "url": "https://arxiv.org/abs/2607.14167"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2607.14167",
+        "title": "Structured Feedback Improves Repair in an LLM Agent Loop",
+        "year": 2026,
+        "authors": [
+          "Jaideep Ray",
+          "Ankit Goyal"
+        ],
+        "id": "http://arxiv.org/abs/2607.14167v1"
+      },
+      "issues": []
+    },
+    {
+      "key": "baltes2027guidelines",
+      "bib": {
+        "author": "Sebastian Baltes and Florian Angermeir and Chetan Arora and Marvin Mu\\~noz Bar\\'on and Chunyang Chen and Lukas B\\\"ohme and Fabio Calefato and Neil Ernst and Davide Falessi and Brian Fitzgerald and Davide Fucci and Junda He and Christoph Treude and Marcos Kalinowski and Stefano Lambiase and Daniel Russo and Mircea Lungu and Cristina Martinez Montes and Lutz Prechelt and Paul Ralph and Rijnard van Tonder and Stefan Wagner",
+        "title": "Guidelines for empirical studies in software engineering involving large language models",
+        "year": "2027",
+        "doi": "10.1007/s10664-026-10922-3",
+        "url": "https://link.springer.com/article/10.1007/s10664-026-10922-3"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1007/s10664-026-10922-3",
+        "title": "Guidelines for empirical studies in software\u00a0engineering involving large\u00a0language\u00a0models",
+        "year": 2027,
+        "authors": [
+          "Sebastian Baltes",
+          "Florian Angermeir",
+          "Chetan Arora",
+          "Marvin Mu\u00f1oz Bar\u00f3n",
+          "Chunyang Chen",
+          "Lukas B\u00f6hme",
+          "Fabio Calefato",
+          "Neil Ernst",
+          "Davide Falessi",
+          "Brian Fitzgerald",
+          "Davide Fucci",
+          "Junda He",
+          "Christoph Treude",
+          "Marcos Kalinowski",
+          "Stefano Lambiase",
+          "Daniel Russo",
+          "Mircea Lungu",
+          "Cristina Martinez\u00a0Montes",
+          "Lutz Prechelt",
+          "Paul Ralph",
+          "Rijnard van\u00a0Tonder",
+          "Stefan Wagner"
+        ],
+        "doi": "10.1007/s10664-026-10922-3"
+      },
+      "issues": []
+    },
+    {
+      "key": "tang2025realcritic",
+      "bib": {
+        "author": "Zhengyang Tang and Ziniu Li and Zhenyang Xiao and Tian Ding and Ruoyu Sun and Benyou Wang and Dayiheng Liu and Fei Huang and Tianyu Liu and Bowen Yu and Junyang Lin",
+        "title": "{RealCritic}: Towards Effectiveness-Driven Evaluation of Language Model Critiques",
+        "year": "2025",
+        "eprint": "2501.14492",
+        "url": "https://arxiv.org/abs/2501.14492"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2501.14492",
+        "title": "RealCritic: Towards Effectiveness-Driven Evaluation of Language Model Critiques",
+        "year": 2025,
+        "authors": [
+          "Zhengyang Tang",
+          "Ziniu Li",
+          "Zhenyang Xiao",
+          "Tian Ding",
+          "Ruoyu Sun",
+          "Benyou Wang",
+          "Dayiheng Liu",
+          "Fei Huang",
+          "Tianyu Liu",
+          "Bowen Yu",
+          "Junyang Lin"
+        ],
+        "id": "http://arxiv.org/abs/2501.14492v1"
+      },
+      "issues": []
+    },
+    {
+      "key": "dai2025feedbackeval",
+      "bib": {
+        "author": "Dekun Dai and MingWei Liu and Anji Li and Jialun Cao and Yanlin Wang and Chong Wang and Xin Peng and Zibin Zheng",
+        "title": "{FeedbackEval}: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks",
+        "year": "2025",
+        "eprint": "2504.06939",
+        "url": "https://arxiv.org/abs/2504.06939"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2504.06939",
+        "title": "FeedbackEval: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks",
+        "year": 2025,
+        "authors": [
+          "Dekun Dai",
+          "MingWei Liu",
+          "Anji Li",
+          "Jialun Cao",
+          "Yanlin Wang",
+          "Chong Wang",
+          "Xin Peng",
+          "Zibin Zheng"
+        ],
+        "id": "http://arxiv.org/abs/2504.06939v2"
+      },
+      "issues": []
+    },
+    {
+      "key": "yang2026diagnostics",
+      "bib": {
+        "author": "Junyi Yang",
+        "title": "When Diagnostics Mislead in Verified Code Repair",
+        "year": "2026",
+        "eprint": "2612.02545",
+        "url": "https://arxiv.org/abs/2612.02545"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.02545",
+        "title": "When Diagnostics Mislead in Verified Code Repair",
+        "year": 2026,
+        "authors": [
+          "Junyi Yang"
+        ],
+        "id": "http://arxiv.org/abs/2612.02545v1"
+      },
+      "issues": []
+    },
+    {
+      "key": "jin2026overcorrection",
+      "bib": {
+        "author": "Haolin Jin and Huaming Chen",
+        "title": "Are {LLM}s Reliable Code Reviewers? Systematic Overcorrection in Requirement Conformance Judgement",
+        "year": "2026",
+        "doi": "10.1007/s10515-026-00638-5",
+        "url": "https://doi.org/10.1007/s10515-026-00638-5"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1007/s10515-026-00638-5",
+        "title": "Are LLMs reliable code reviewers? systematic overcorrection in requirement conformance judgement",
+        "year": 2026,
+        "authors": [
+          "Haolin Jin",
+          "Huaming Chen"
+        ],
+        "doi": "10.1007/s10515-026-00638-5"
+      },
+      "issues": []
+    },
+    {
+      "key": "kim2026inducing",
+      "bib": {
+        "author": "Jindae Kim",
+        "title": "Inducing Code Change in {LLM} Self-Debugging: Effects on Program Repair",
+        "year": "2026",
+        "doi": "10.3390/ai7100392",
+        "url": "https://doi.org/10.3390/ai7100392"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.3390/ai7100392",
+        "title": "Inducing Code Change in LLM Self-Debugging: Effects on Program Repair",
+        "year": 2026,
+        "authors": [
+          "Jindae Kim"
+        ],
+        "doi": "10.3390/ai7100392"
+      },
+      "issues": []
+    },
+    {
+      "key": "qi2015patch",
+      "bib": {
+        "author": "Zichao Qi and Fan Long and Sara Achour and Martin Rinard",
+        "title": "An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems",
+        "year": "2015",
+        "doi": "10.1145/2771783.2771791",
+        "url": "https://doi.org/10.1145/2771783.2771791"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1145/2771783.2771791",
+        "title": "An analysis of patch plausibility and correctness for generate-and-validate patch generation systems",
+        "year": 2015,
+        "authors": [
+          "Zichao Qi",
+          "Fan Long",
+          "Sara Achour",
+          "Martin Rinard"
+        ],
+        "doi": "10.1145/2771783.2771791"
+      },
+      "issues": []
+    },
+    {
+      "key": "legoues2019apr",
+      "bib": {
+        "author": "Claire Le Goues and Michael Pradel and Abhik Roychoudhury",
+        "title": "Automated Program Repair",
+        "year": "2019",
+        "doi": "10.1145/3318162",
+        "url": "https://doi.org/10.1145/3318162"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1145/3318162",
+        "title": "Automated program repair",
+        "year": 2019,
+        "authors": [
+          "Claire Le Goues",
+          "Michael Pradel",
+          "Abhik Roychoudhury"
+        ],
+        "doi": "10.1145/3318162"
+      },
+      "issues": []
+    },
+    {
+      "key": "xia2023apr",
+      "bib": {
+        "author": "Chunqiu Steven Xia and Yuxiang Wei and Lingming Zhang",
+        "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+        "year": "2023",
+        "doi": "10.1109/ICSE48619.2023.00129",
+        "url": "https://doi.org/10.1109/ICSE48619.2023.00129"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1109/ICSE48619.2023.00129",
+        "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+        "year": 2023,
+        "authors": [
+          "Chunqiu Steven Xia",
+          "Yuxiang Wei",
+          "Lingming Zhang"
+        ],
+        "doi": "10.1109/icse48619.2023.00129"
+      },
+      "issues": []
+    },
+    {
+      "key": "jimenez2024swebench",
+      "bib": {
+        "author": "Carlos E. Jimenez and John Yang and Alexander Wettig and Shunyu Yao and Kexin Pei and Ofir Press and Karthik Narasimhan",
+        "title": "{SWE}-bench: Can Language Models Resolve Real-World {GitHub} Issues?",
+        "year": "2024",
+        "eprint": "2310.06770",
+        "url": "https://arxiv.org/abs/2310.06770"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2310.06770",
+        "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+        "year": 2023,
+        "authors": [
+          "Carlos E. Jimenez",
+          "John Yang",
+          "Alexander Wettig",
+          "Shunyu Yao",
+          "Kexin Pei",
+          "Ofir Press",
+          "Karthik Narasimhan"
+        ],
+        "id": "http://arxiv.org/abs/2310.06770v3"
+      },
+      "issues": [
+        "year"
+      ]
+    },
+    {
+      "key": "sharma2024sycophancy",
+      "bib": {
+        "author": "Sharma, Mrinank and Tong, Meg and Korbak, Tomasz and Duvenaud, David and Askell, Amanda and Bowman, Samuel R. and Cheng, Newton and Durmus, Esin and Hatfield-Dodds, Zac and Johnston, Scott R. and Kravec, Shauna and Maxwell, Timothy and McCandlish, Sam and Ndousse, Kamal and Rausch, Oliver and Schiefer, Nicholas and Yan, Da and Zhang, Miranda and Perez, Ethan",
+        "title": "Towards Understanding Sycophancy in Language Models",
+        "year": "2024",
+        "eprint": "2310.13548",
+        "url": "https://arxiv.org/abs/2310.13548"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2310.13548",
+        "title": "Towards Understanding Sycophancy in Language Models",
+        "year": 2023,
+        "authors": [
+          "Mrinank Sharma",
+          "Meg Tong",
+          "Tomasz Korbak",
+          "David Duvenaud",
+          "Amanda Askell",
+          "Samuel R. Bowman",
+          "Newton Cheng",
+          "Esin Durmus",
+          "Zac Hatfield-Dodds",
+          "Scott R. Johnston",
+          "Shauna Kravec",
+          "Timothy Maxwell",
+          "Sam McCandlish",
+          "Kamal Ndousse",
+          "Oliver Rausch",
+          "Nicholas Schiefer",
+          "Da Yan",
+          "Miranda Zhang",
+          "Ethan Perez"
+        ],
+        "id": "http://arxiv.org/abs/2310.13548v4"
+      },
+      "issues": [
+        "year"
+      ]
+    },
+    {
+      "key": "wei2023sycophancy",
+      "bib": {
+        "author": "Jerry Wei and Da Huang and Yifeng Lu and Denny Zhou and Quoc V. Le",
+        "title": "Simple Synthetic Data Reduces Sycophancy in Large Language Models",
+        "year": "2023",
+        "eprint": "2308.03958",
+        "url": "https://arxiv.org/abs/2308.03958"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2308.03958",
+        "title": "Simple synthetic data reduces sycophancy in large language models",
+        "year": 2023,
+        "authors": [
+          "Jerry Wei",
+          "Da Huang",
+          "Yifeng Lu",
+          "Denny Zhou",
+          "Quoc V. Le"
+        ],
+        "id": "http://arxiv.org/abs/2308.03958v2"
+      },
+      "issues": []
+    },
+    {
+      "key": "perez2023modelwritten",
+      "bib": {
+        "author": "Perez, Ethan and Ringer, Sam and Lukosiute, Kamile and Nguyen, Karina and Chen, Edwin and Heiner, Scott and Pettit, Craig and Olsson, Catherine and Kundu, Sandipan and Kadavath, Saurav and Jones, Andy and Chen, Anna and Mann, Benjamin and Israel, Brian and Seethor, Bryan and McKinnon, Cameron and Olah, Christopher and Yan, Da and Amodei, Daniela and Amodei, Dario and Drain, Dawn and Li, Dustin and Tran-Johnson, Eli and Khundadze, Guro and Kernion, Jackson and Landis, James and Kerr, Jamie and Mueller, Jared and Hyun, Jeeyoon and Landau, Joshua and Ndousse, Kamal and Goldberg, Landon and Lovitt, Liane and Lucas, Martin and Sellitto, Michael and Zhang, Miranda and Kingsland, Neerav and Elhage, Nelson and Joseph, Nicholas and Mercado, Noemi and DasSarma, Nova and Rausch, Oliver and Larson, Robin and McCandlish, Sam and Johnston, Scott and Kravec, Shauna and El Showk, Sheer and Lanham, Tamera and Telleen-Lawton, Timothy and Brown, Tom and Henighan, Tom and Hume, Tristan and Bai, Yuntao and Hatfield-Dodds, Zac and Clark, Jack and Bowman, Samuel R. and Askell, Amanda and Grosse, Roger and Hernandez, Danny and Ganguli, Deep and Hubinger, Evan and Schiefer, Nicholas and Kaplan, Jared",
+        "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+        "year": "2023",
+        "doi": "10.18653/v1/2023.findings-acl.847",
+        "url": "https://aclanthology.org/2023.findings-acl.847/"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.18653/v1/2023.findings-acl.847",
+        "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+        "year": 2023,
+        "authors": [
+          "Ethan Perez",
+          "Sam Ringer",
+          "Kamile Lukosiute",
+          "Karina Nguyen",
+          "Edwin Chen",
+          "Scott Heiner",
+          "Craig Pettit",
+          "Catherine Olsson",
+          "Sandipan Kundu",
+          "Saurav Kadavath",
+          "Andy Jones",
+          "Anna Chen",
+          "Benjamin Mann",
+          "Brian Israel",
+          "Bryan Seethor",
+          "Cameron McKinnon",
+          "Christopher Olah",
+          "Da Yan",
+          "Daniela Amodei",
+          "Dario Amodei",
+          "Dawn Drain",
+          "Dustin Li",
+          "Eli Tran-Johnson",
+          "Guro Khundadze",
+          "Jackson Kernion",
+          "James Landis",
+          "Jamie Kerr",
+          "Jared Mueller",
+          "Jeeyoon Hyun",
+          "Joshua Landau",
+          "Kamal Ndousse",
+          "Landon Goldberg",
+          "Liane Lovitt",
+          "Martin Lucas",
+          "Michael Sellitto",
+          "Miranda Zhang",
+          "Neerav Kingsland",
+          "Nelson Elhage",
+          "Nicholas Joseph",
+          "Noemi Mercado",
+          "Nova DasSarma",
+          "Oliver Rausch",
+          "Robin Larson",
+          "Sam McCandlish",
+          "Scott Johnston",
+          "Shauna Kravec",
+          "Sheer El Showk",
+          "Tamera Lanham",
+          "Timothy Telleen-Lawton",
+          "Tom Brown",
+          "Tom Henighan",
+          "Tristan Hume",
+          "Yuntao Bai",
+          "Zac Hatfield-Dodds",
+          "Jack Clark",
+          "Samuel R. Bowman",
+          "Amanda Askell",
+          "Roger Grosse",
+          "Danny Hernandez",
+          "Deep Ganguli",
+          "Evan Hubinger",
+          "Nicholas Schiefer",
+          "Jared Kaplan"
+        ],
+        "doi": "10.18653/v1/2023.findings-acl.847"
+      },
+      "issues": []
+    },
+    {
+      "key": "madaan2023selfrefine",
+      "bib": {
+        "author": "Madaan, Aman and Tandon, Niket and Gupta, Prakhar and Hallinan, Skyler and Gao, Luyu and Wiegreffe, Sarah and Alon, Uri and Dziri, Nouha and Prabhumoye, Shrimai and Yang, Yiming and Gupta, Shashank and Majumder, Bodhisattwa Prasad and Hermann, Katherine and Welleck, Sean and Yazdanbakhsh, Amir and Clark, Peter",
+        "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+        "year": "2023",
+        "eprint": "2303.17651",
+        "url": "https://arxiv.org/abs/2303.17651"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2303.17651",
+        "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+        "year": 2023,
+        "authors": [
+          "Aman Madaan",
+          "Niket Tandon",
+          "Prakhar Gupta",
+          "Skyler Hallinan",
+          "Luyu Gao",
+          "Sarah Wiegreffe",
+          "Uri Alon",
+          "Nouha Dziri",
+          "Shrimai Prabhumoye",
+          "Yiming Yang",
+          "Shashank Gupta",
+          "Bodhisattwa Prasad Majumder",
+          "Katherine Hermann",
+          "Sean Welleck",
+          "Amir Yazdanbakhsh",
+          "Peter Clark"
+        ],
+        "id": "http://arxiv.org/abs/2303.17651v2"
+      },
+      "issues": []
+    },
+    {
+      "key": "shinn2023reflexion",
+      "bib": {
+        "author": "Shinn, Noah and Cassano, Federico and Berman, Edward and Gopinath, Ashwin and Narasimhan, Karthik and Yao, Shunyu",
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "year": "2023",
+        "eprint": "2303.11366",
+        "url": "https://arxiv.org/abs/2303.11366"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2303.11366",
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "year": 2023,
+        "authors": [
+          "Noah Shinn",
+          "Federico Cassano",
+          "Edward Berman",
+          "Ashwin Gopinath",
+          "Karthik Narasimhan",
+          "Shunyu Yao"
+        ],
+        "id": "http://arxiv.org/abs/2303.11366v4"
+      },
+      "issues": []
+    },
+    {
+      "key": "chen2024selfdebug",
+      "bib": {
+        "author": "Xinyun Chen and Maxwell Lin and Nathanael Schaerli and Denny Zhou",
+        "title": "Teaching Large Language Models to Self-Debug",
+        "year": "2024",
+        "url": "https://openreview.net/forum?id=KuPixIqPiq"
+      },
+      "source": {
+        "source": "manual",
+        "url": "https://openreview.net/forum?id=KuPixIqPiq"
+      },
+      "issues": []
+    },
+    {
+      "key": "gou2024critic",
+      "bib": {
+        "author": "Gou, Zhibin and Shao, Zhihong and Gong, Yeyun and Shen, Yelong and Yang, Yujiu and Duan, Nan and Chen, Weizhu",
+        "title": "{CRITIC}: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+        "year": "2024",
+        "eprint": "2305.11738",
+        "url": "https://openreview.net/forum?id=WSrRF5Wy6v"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2305.11738",
+        "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+        "year": 2023,
+        "authors": [
+          "Zhibin Gou",
+          "Zhihong Shao",
+          "Yeyun Gong",
+          "Yelong Shen",
+          "Yujiu Yang",
+          "Nan Duan",
+          "Weizhu Chen"
+        ],
+        "id": "http://arxiv.org/abs/2305.11738v4"
+      },
+      "issues": [
+        "year"
+      ]
+    },
+    {
+      "key": "kitchenham2007review",
+      "bib": {
+        "author": "Barbara Kitchenham and Stuart Charters",
+        "title": "Guidelines for Performing Systematic Literature Reviews in Software Engineering",
+        "year": "2007",
+        "url": "https://www.elsevier.com/__data/promis_misc/525444systematicreviewsguide.pdf"
+      },
+      "source": {
+        "source": "manual",
+        "url": "https://www.elsevier.com/__data/promis_misc/525444systematicreviewsguide.pdf"
+      },
+      "issues": []
+    },
+    {
+      "key": "wieringa2006classification",
+      "bib": {
+        "author": "Roel Wieringa and Neil Maiden and Nancy Mead and Colette Rolland",
+        "title": "Requirements engineering paper classification and evaluation criteria: a proposal and a discussion",
+        "year": "2006",
+        "doi": "10.1007/s00766-005-0021-6",
+        "url": "https://doi.org/10.1007/s00766-005-0021-6"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1007/s00766-005-0021-6",
+        "title": "Requirements engineering paper classification and evaluation criteria: a proposal and a discussion",
+        "year": 2006,
+        "authors": [
+          "Roel Wieringa",
+          "Neil Maiden",
+          "Nancy Mead",
+          "Colette Rolland"
+        ],
+        "doi": "10.1007/s00766-005-0021-6"
+      },
+      "issues": []
+    },
+    {
+      "key": "ralph2020standards",
+      "bib": {
+        "author": "Ralph, Paul and Ali, Nauman bin and Baltes, Sebastian and Bianculli, Domenico and Diaz, Jessica and Dittrich, Yvonne and Ernst, Neil and Felderer, Michael and Feldt, Robert and Filieri, Antonio and de Fran\\c{c}a, Breno Bernard Nicolau and Furia, Carlo Alberto and Gay, Greg and Gold, Nicolas and Graziotin, Daniel and He, Pinjia and Hoda, Rashina and Juristo, Natalia and Kitchenham, Barbara and Lenarduzzi, Valentina and Mart\\'inez, Jorge and Melegati, Jorge and Mendez, Daniel and Menzies, Tim and Molleri, Jefferson and Pfahl, Dietmar and Robbes, Romain and Russo, Daniel and Saarim\\\"aki, Nyyti and Sarro, Federica and Siegmund, Janet and Spinellis, Diomidis and Staron, Miroslaw and Stol, Klaas and Storey, Margaret-Anne and Taibi, Davide and Tamburri, Damian and Torchiano, Marco and Treude, Christoph and Turhan, Burak and Wang, Xiaofeng and Vegas, Sira",
+        "title": "Empirical Standards for Software Engineering Research",
+        "year": "2020",
+        "eprint": "2010.03525",
+        "url": "https://arxiv.org/abs/2010.03525"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2010.03525",
+        "title": "Empirical Standards for Software Engineering Research",
+        "year": 2020,
+        "authors": [
+          "Paul Ralph",
+          "Nauman bin Ali",
+          "Sebastian Baltes",
+          "Domenico Bianculli",
+          "Jessica Diaz",
+          "Yvonne Dittrich",
+          "Neil Ernst",
+          "Michael Felderer",
+          "Robert Feldt",
+          "Antonio Filieri",
+          "Breno Bernard Nicolau de Fran\u00e7a",
+          "Carlo Alberto Furia",
+          "Greg Gay",
+          "Nicolas Gold",
+          "Daniel Graziotin",
+          "Pinjia He",
+          "Rashina Hoda",
+          "Natalia Juristo",
+          "Barbara Kitchenham",
+          "Valentina Lenarduzzi",
+          "Jorge Mart\u00ednez",
+          "Jorge Melegati",
+          "Daniel Mendez",
+          "Tim Menzies",
+          "Jefferson Molleri",
+          "Dietmar Pfahl",
+          "Romain Robbes",
+          "Daniel Russo",
+          "Nyyti Saarim\u00e4ki",
+          "Federica Sarro",
+          "Davide Taibi",
+          "Janet Siegmund",
+          "Diomidis Spinellis",
+          "Miroslaw Staron",
+          "Klaas Stol",
+          "Margaret-Anne Storey",
+          "Davide Taibi",
+          "Damian Tamburri",
+          "Marco Torchiano",
+          "Christoph Treude",
+          "Burak Turhan",
+          "Xiaofeng Wang",
+          "Sira Vegas"
+        ],
+        "id": "http://arxiv.org/abs/2010.03525v2"
+      },
+      "issues": [
+        "author_surnames"
+      ]
+    },
+    {
+      "key": "wohlin2012experimentation",
+      "bib": {
+        "author": "Claes Wohlin and Per Runeson and Martin H\\\"ost and Magnus C. Ohlsson and Bj\\\"orn Regnell and Anders Wessl\\'en",
+        "title": "Experimentation in Software Engineering",
+        "year": "2012",
+        "doi": "10.1007/978-3-642-29044-2",
+        "url": "https://doi.org/10.1007/978-3-642-29044-2"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1007/978-3-642-29044-2",
+        "title": "Experimentation in Software Engineering",
+        "year": 2012,
+        "authors": [
+          "Claes Wohlin",
+          "Per Runeson",
+          "Martin H\u00f6st",
+          "Magnus C. Ohlsson",
+          "Bj\u00f6rn Regnell",
+          "Anders Wessl\u00e9n"
+        ],
+        "doi": "10.1007/978-3-642-29044-2"
+      },
+      "issues": []
+    },
+    {
+      "key": "tyen2024location",
+      "bib": {
+        "author": "Tyen, Gladys and Mansoor, Hassan and Carbune, Victor and Chen, Peter and Mak, Tony",
+        "title": "{LLM}s Cannot Find Reasoning Errors, but Can Correct Them Given the Error Location",
+        "year": "2024",
+        "doi": "10.18653/v1/2024.findings-acl.826",
+        "url": "https://aclanthology.org/2024.findings-acl.826/"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.18653/v1/2024.findings-acl.826",
+        "title": "LLMs cannot find reasoning errors, but can correct them given the error location",
+        "year": 2024,
+        "authors": [
+          "Gladys Tyen",
+          "Hassan Mansoor",
+          "Victor Carbune",
+          "Peter Chen",
+          "Tony Mak"
+        ],
+        "doi": "10.18653/v1/2024.findings-acl.826"
+      },
+      "issues": []
+    },
+    {
+      "key": "olausson2024selfrepair",
+      "bib": {
+        "author": "Olausson, Theo X. and Inala, Jeevana Priya and Wang, Chenglong and Gao, Jianfeng and Solar-Lezama, Armando",
+        "title": "Is Self-Repair a Silver Bullet for Code Generation?",
+        "year": "2024",
+        "eprint": "2306.09896",
+        "url": "https://arxiv.org/abs/2306.09896"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2306.09896",
+        "title": "Is Self-Repair a Silver Bullet for Code Generation?",
+        "year": 2023,
+        "authors": [
+          "Theo X. Olausson",
+          "Jeevana Priya Inala",
+          "Chenglong Wang",
+          "Jianfeng Gao",
+          "Armando Solar-Lezama"
+        ],
+        "id": "http://arxiv.org/abs/2306.09896v5"
+      },
+      "issues": [
+        "year"
+      ]
+    },
+    {
+      "key": "gloaguen2026act",
+      "bib": {
+        "author": "Thibaud Gloaguen and Niels M\\\"undler and Mark M\\\"uller and Veselin Raychev and Martin Vechev",
+        "title": "Coding Agents Don't Know When to Act",
+        "year": "2026",
+        "eprint": "2605.07769",
+        "url": "https://arxiv.org/abs/2605.07769"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2605.07769",
+        "title": "Coding Agents Don't Know When to Act",
+        "year": 2026,
+        "authors": [
+          "Thibaud Gloaguen",
+          "Niels M\u00fcndler",
+          "Mark M\u00fcller",
+          "Veselin Raychev",
+          "Martin Vechev"
+        ],
+        "id": "http://arxiv.org/abs/2605.07769v1"
+      },
+      "issues": []
+    },
+    {
+      "key": "chae2024coffeegym",
+      "bib": {
+        "author": "Chae, Hyungjoo and Kwon, Taeyoon and Moon, Seungjun and Song, Yongho and Kang, Dongjin and Ong, Kai Tzu-iunn and Kwak, Beong-woo and Bae, Seonghyeon and Hwang, Seung-won and Yeo, Jinyoung",
+        "title": "{Coffee-Gym}: An Environment for Evaluating and Improving Natural Language Feedback on Erroneous Code",
+        "year": "2024",
+        "doi": "10.18653/v1/2024.emnlp-main.1254",
+        "url": "https://aclanthology.org/2024.emnlp-main.1254/"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-main.1254",
+        "title": "Coffee-Gym: An Environment for Evaluating and Improving Natural Language Feedback on Erroneous Code",
+        "year": 2024,
+        "authors": [
+          "Hyungjoo Chae",
+          "Taeyoon Kwon",
+          "Seungjun Moon",
+          "Yongho Song",
+          "Dongjin Kang",
+          "Kai Tzu-iunn Ong",
+          "Beong-woo Kwak",
+          "Seonghyeon Bae",
+          "Seung-won Hwang",
+          "Jinyoung Yeo"
+        ],
+        "doi": "10.18653/v1/2024.emnlp-main.1254"
+      },
+      "issues": []
+    },
+    {
+      "key": "lalonde2026revisiting",
+      "bib": {
+        "author": "Louis Lalonde and Wassim Keddache and Thomas Perron Touchette and Leuson Da Silva and Foutse Khomh",
+        "title": "Revisiting Feedback-Driven LLM Code Repair: A Replication and Exploratory Java Extension",
+        "year": "2026",
+        "eprint": "2609.00362",
+        "doi": "10.48550/arXiv.2609.00362",
+        "url": "https://arxiv.org/abs/2609.00362"
+      },
+      "source": {
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2609.00362",
+        "title": "Revisiting Feedback-Driven LLM Code Repair: A Replication and Exploratory Java Extension",
+        "year": 2026,
+        "authors": [
+          "Louis Lalonde",
+          "Wassim Keddache",
+          "Thomas Perron Touchette",
+          "Leuson Da Silva",
+          "Foutse Khomh"
+        ],
+        "id": "http://arxiv.org/abs/2609.00362v1"
+      },
+      "issues": []
+    },
+    {
+      "key": "barr2015oracle",
+      "bib": {
+        "author": "Earl T. Barr and Mark Harman and Phil McMinn and Muzammil Shahbaz and Shin Yoo",
+        "title": "The Oracle Problem in Software Testing: A Survey",
+        "year": "2015",
+        "doi": "10.1109/TSE.2014.2372785"
+      },
+      "source": {
+        "source": "Crossref",
+        "url": "https://doi.org/10.1109/TSE.2014.2372785",
+        "title": "The Oracle Problem in Software Testing: A Survey",
+        "year": 2015,
+        "authors": [
+          "Earl T. Barr",
+          "Mark Harman",
+          "Phil McMinn",
+          "Muzammil Shahbaz",
+          "Shin Yoo"
+        ],
+        "doi": "10.1109/tse.2014.2372785"
+      },
+      "issues": []
+    }
+  ]
+}

@@ -1,4 +1,14 @@
-MIT License (for all software, scripts, and evaluator code) & CC-BY-4.0 (for all datasets, experimental trajectories, stimuli, and documentation)
+VAC-Lab licensing boundaries
+
+The MIT License below applies to original VAC-Lab source code, evaluators, analysis scripts, tests, and runtime configuration. It does not license the datasets, third-party model responses, or manuscript.
+
+Experimental task specifications, stimuli, summary tables and metrics, and original research documentation are licensed under the Creative Commons Attribution 4.0 International License (CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/).
+
+Raw third-party API model responses in runs/ (raw_data/runs/ in the replication archive) are released for academic reproducibility subject to the respective model providers' terms of use. This LICENSE grants no additional rights to those responses.
+
+Manuscript files in manuscript/ remain under the author's copyright for journal publication. They are not covered by the MIT or CC-BY-4.0 grants above.
+
+MIT License
 
 Copyright (c) 2026 Lei Wan
 
@@ -8,4 +18,3 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Data, experimental trajectories, and documentation in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/).

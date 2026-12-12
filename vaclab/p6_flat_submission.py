@@ -77,6 +77,8 @@ def build() -> dict:
         shutil.copy2(source, STAGE/name)
     (STAGE/f"{NAME}.tex").write_text(tex, encoding="utf-8")
     shutil.copy2(manuscript/"references.bib", STAGE/"references.bib")
+    for name in ("Title_Page.tex", "Title_Page.pdf"):
+        shutil.copy2(manuscript/name, STAGE/name)
     assert all((STAGE/name).is_file() for name in filenames)
     assert not re.search(r"\\(?:input|includegraphics)(?:\[[^]]*\])?\{[^}]*[/\\]", tex)
     # Generate the bibliography, then compile once more from the same clean
@@ -90,7 +92,8 @@ def build() -> dict:
     pdf = compile_tex(STAGE)
     bbl = STAGE/f"{NAME}.bbl"
     assert bbl.is_file() and bbl.stat().st_size > 100
-    members = [STAGE/f"{NAME}.tex", STAGE/"references.bib", bbl]
+    members = [STAGE/f"{NAME}.tex", STAGE/"references.bib", bbl,
+               STAGE/"Title_Page.tex", STAGE/"Title_Page.pdf"]
     members += [STAGE/name for name in sorted(filenames)]
     assert len({p.name for p in members}) == len(members)
     with zipfile.ZipFile(ZIP, "w", compression=zipfile.ZIP_DEFLATED,
@@ -137,6 +140,22 @@ def verify_clean(zip_path: Path, target: Path, reference_pdf: Path) -> dict:
     assert all((target/p).is_file() for p in tables+figures)
     assert (target/"references.bib").is_file()
     assert (target/f"{NAME}.bbl").is_file()
+    assert (target/"Title_Page.tex").is_file()
+    assert (target/"Title_Page.pdf").is_file()
+    title_reference = reference_pdf.parent/"Title_Page.pdf"
+    if digest(target/"Title_Page.pdf") != digest(title_reference):
+        raise AssertionError("Packaged title-page PDF differs from the manuscript PDF")
+    compiler = shutil.which("tectonic")
+    if not compiler:
+        raise RuntimeError("Tectonic is required for the title-page verification")
+    title = subprocess.run([compiler, "--only-cached", "Title_Page.tex"], cwd=target,
+                           capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", env=child_env(), timeout=180)
+    if title.returncode:
+        raise RuntimeError(title.stdout[-4000:] + title.stderr[-4000:])
+    title_exact = digest(target/"Title_Page.pdf") == digest(title_reference)
+    if not title_exact:
+        raise AssertionError("Title-page PDF differs from the manuscript PDF")
     pdf = compile_tex(target)
     byte_exact = digest(pdf) == digest(reference_pdf)
     if byte_exact:
@@ -152,7 +171,7 @@ def verify_clean(zip_path: Path, target: Path, reference_pdf: Path) -> dict:
               "all_zip_entries_flat": True, "tables_resolved": len(tables),
               "figures_resolved": len(figures), "bbl_present": True,
               "pdf_byte_exact": byte_exact, "pdf_layout_exact": layout_exact,
-              "pdf_sha256": digest(pdf)}
+              "pdf_sha256": digest(pdf), "title_page_pdf_exact": title_exact}
     (target/"FLAT_SOURCE_VERIFICATION.json").write_text(
         json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2)+"\n",
         encoding="utf-8")

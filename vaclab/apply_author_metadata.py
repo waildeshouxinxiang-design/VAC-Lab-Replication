@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 import shutil
+import subprocess
 from pathlib import Path
 
 from . import p6_flat_submission, p6_package_rc1
@@ -69,7 +70,8 @@ def load_metadata(root: Path) -> dict:
                 raise ValueError(f"Invalid ORCID check digit: {orcid}")
     for field in ("funding", "competing_interests", "author_contributions",
                   "data_availability_url", "data_availability_statement",
-                  "ai_usage_disclosure"):
+                  "ai_usage_disclosure", "release_tag", "ethics_approval",
+                  "consent_to_participate", "consent_for_publication"):
         if not isinstance(data.get(field), str) or not data[field].strip():
             raise ValueError(f"Missing metadata field: {field}")
     if data["data_availability_url"] not in data["data_availability_statement"]:
@@ -103,6 +105,8 @@ def render_tex(source: str, data: dict) -> str:
             tex_escape(line) for line in affiliation_lines]
         if author["corresponding"]:
             fields.append(r"\texttt{" + tex_escape(author["email"]) + "}")
+        if author.get("orcid"):
+            fields.append(r"ORCID: \texttt{" + tex_escape(author["orcid"]) + "}")
         author_lines.append(r"\\".join(fields))
     source = replace_one(source, r"^\\author\{[^\r\n]*\}",
                          r"\author{" + r"\and ".join(author_lines) + "}")
@@ -112,6 +116,9 @@ def render_tex(source: str, data: dict) -> str:
         r"\section*{Declarations}" + "\n"
         + r"\textbf{Funding.} " + tex_escape(data["funding"]) + r"\par" + "\n"
         + r"\textbf{Competing interests.} " + tex_escape(data["competing_interests"]) + r"\par" + "\n"
+        + r"\textbf{Ethics approval.} " + tex_escape(data["ethics_approval"]) + r"\par" + "\n"
+        + r"\textbf{Consent to participate.} " + tex_escape(data["consent_to_participate"]) + r"\par" + "\n"
+        + r"\textbf{Consent for publication.} " + tex_escape(data["consent_for_publication"]) + r"\par" + "\n"
         + r"\textbf{Author contributions.} " + tex_escape(data["author_contributions"]) + r"\par" + "\n"
         + r"\textbf{Data and code availability.} " + availability + r"\par" + "\n"
         + r"\textbf{AI usage disclosure.} " + tex_escape(data["ai_usage_disclosure"]) + "\n\n"
@@ -119,14 +126,74 @@ def render_tex(source: str, data: dict) -> str:
     source = replace_one(source,
                          r"\\section\*\{Declarations\}.*?(?=\\bibliographystyle\{plain\})",
                          declarations)
+    workflow = (
+        r"\subsection{Human--AI collaborative research workflow}" + "\n"
+        "Generative AI assistants supported literature exploration, hypothesis and "
+        "experimental-design refinement, mathematical formulation, harness "
+        "implementation, statistical auditing, manuscript drafting, language "
+        "editing, and internal cross-review. The human author set the research "
+        "scope, authorized experimental stage gates and public release, reviewed "
+        "the resulting evidence, and retains responsibility for the scientific "
+        "claims. Frozen trajectories, evaluator outputs, tables, and figures were "
+        "checked through deterministic offline reproduction. These checks do "
+        "not replace independent human annotation or establish the correctness "
+        "of every task requirement. Research-assistant use was separate from "
+        "the two API model families evaluated as Verifier and Actor.\n\n"
+    )
+    if r"\subsection{Human--AI collaborative research workflow}" in source:
+        source = replace_one(source,
+            r"\\subsection\{Human--AI collaborative research workflow\}.*?(?=\\subsection\{Calibration discoveries and measurement validity\})",
+            workflow)
+    else:
+        source = replace_one(source,
+            r"(?=\\subsection\{Calibration discoveries and measurement validity\})",
+            workflow)
     return source
+
+
+def render_title_page(article: str) -> str:
+    """Make the separate editorial title-page upload from the article itself."""
+    def required(pattern: str) -> str:
+        match = re.search(pattern, article, flags=re.MULTILINE | re.DOTALL)
+        if not match:
+            raise ValueError(f"Title-page source missing {pattern}")
+        return match.group(0).strip()
+    title = required(r"^\\title\{[^\r\n]*\}")
+    author = required(r"^\\author\{[^\r\n]*\}")
+    abstract = required(r"\\begin\{abstract\}.*?\\end\{abstract\}")
+    keywords = required(r"^\\noindent\\textbf\{Keywords:\}[^\r\n]*")
+    declarations = required(
+        r"\\section\*\{Declarations\}.*?(?=\\bibliographystyle\{plain\})")
+    return (r"\documentclass[11pt]{article}" + "\n"
+            + r"\usepackage[margin=0.9in]{geometry}" + "\n"
+            + r"\usepackage{amsmath}" + "\n"
+            + r"\usepackage[hidelinks]{hyperref}" + "\n"
+            + title + "\n" + author + "\n" + r"\date{}" + "\n"
+            + r"\begin{document}" + "\n" + r"\maketitle" + "\n"
+            + abstract + "\n" + keywords + "\n\n"
+            + r"\clearpage" + "\n" + declarations + "\n"
+            + r"\end{document}" + "\n")
+
+
+def compile_title_page(root: Path) -> str:
+    compiler = shutil.which("tectonic")
+    if not compiler:
+        raise RuntimeError("Tectonic is required for the separate title-page PDF")
+    completed = subprocess.run(
+        [compiler, "--only-cached", "Title_Page.tex"], cwd=root / "manuscript",
+        capture_output=True, text=True, encoding="utf-8", errors="replace",
+        env=p6_flat_submission.child_env(), timeout=180)
+    if completed.returncode:
+        raise RuntimeError(completed.stdout[-4000:] + completed.stderr[-4000:])
+    return digest(root / "manuscript/Title_Page.pdf")
 
 
 def render_cover(template: str, data: dict) -> str:
     author = next(item for item in data["authors"] if item["corresponding"])
     repository_url = data.get("data_availability_url")
     repository_sentence = (
-        f"The complete replication package is publicly available at {repository_url}."
+        f"The complete replication package is publicly available at {repository_url} "
+        f"(release tag: {data['release_tag']})."
         if repository_url else
         "The complete replication package is provided as supplementary material for peer review."
     )
@@ -143,6 +210,10 @@ def apply(root: Path) -> dict:
     updated = render_tex(source, data)
     if source != updated:
         tex_path.write_text(updated, encoding="utf-8", newline="\n")
+    title_path = root / "manuscript/Title_Page.tex"
+    title = render_title_page(updated)
+    if not title_path.is_file() or title_path.read_text(encoding="utf-8") != title:
+        title_path.write_text(title, encoding="utf-8", newline="\n")
     template = (root / "protocol/COVER_LETTER_TEMPLATE.md").read_text(encoding="utf-8")
     cover_path = root / "protocol/COVER_LETTER_DRAFT.md"
     cover = render_cover(template, data)
@@ -160,6 +231,7 @@ def main() -> None:
     if not args.no_build:
         if ROOT != p6_flat_submission.ROOT or ROOT != p6_package_rc1.ROOT:
             raise RuntimeError("Package builders must target the same workspace")
+        result["title_page_pdf_sha256"] = compile_title_page(ROOT)
         result["flat"] = p6_flat_submission.build()
         shutil.copy2(p6_flat_submission.STAGE / f"{NAME}.pdf",
                      ROOT / "manuscript" / f"{NAME}.pdf")

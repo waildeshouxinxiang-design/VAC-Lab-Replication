@@ -1,4 +1,10 @@
-# v1.0 submission-candidate final artifact gate
+> **Historical Archive Note:** This document records an intermediate pre-release checkpoint and is superseded by the final publication metadata in the root README.md, CITATION.cff, and ACR_R2_MANUSCRIPT_v1.0-SUBMISSION-CANDIDATE.pdf.
+
+# v1.0 submission-candidate artifact gate (historical)
+
+Current status: the replication repository is public at https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication. Human-confirmed author metadata and licensing terms now appear in the root README.md, LICENSE, and current manuscript. The checkpoints below describe the earlier local candidate; the present release must be checked against its own rebuilt artifacts.
+
+## Archived checkpoint
 
 The following nine checks are based on the fresh dual-archive extraction tests, 50 passing local tests, SHA-256 comparisons, compilation, and rendered PDF inspection. They certify a **local submission candidate**, not an actual journal upload or public-release authorization.
 

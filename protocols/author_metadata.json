@@ -8,10 +8,14 @@
       "corresponding": true
     }
   ],
-  "funding": "No funding was received to assist with the preparation of this manuscript.",
+  "funding": "No external funding was received for conducting this study or preparing this manuscript. All research-related expenses, including commercial API usage costs, were borne personally by the author.",
   "competing_interests": "The author has no competing interests to declare that are relevant to the content of this article.",
-  "author_contributions": "Lei Wan is the sole author of this study and is responsible for the study conception, experimental design, validation of empirical findings, and approval of the final manuscript.",
-  "data_availability_statement": "The complete replication package---including frozen raw trajectories, task suites, deterministic stimuli, original and predicate-isolated evaluator implementations, analysis and figure-generation scripts, and a one-command offline reproduction runner---is publicly available at \\url{https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication}.",
-  "ai_usage_disclosure": "In accordance with Springer Nature policies on large language model usage, the author discloses that generative AI assistants were used to assist in experimental harness implementation, statistical script generation, and language editing during manuscript preparation. All experimental trajectories, evaluator source code, and statistical outputs were deterministically verified offline, and the author assumes full responsibility for the integrity of the data and the final text.",
-  "data_availability_url": "https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication"
+  "ethics_approval": "Not applicable. This study involved controlled computational experiments on synthetic software and structured-state tasks and did not involve human participants, human data, or animals.",
+  "consent_to_participate": "Not applicable.",
+  "consent_for_publication": "Not applicable.",
+  "author_contributions": "Lei Wan is the sole author of this study. The author directed the research questions and experimental stages, authorized the study and public release, validated the empirical findings, and approved the final manuscript. Generative AI assistance with literature exploration, design refinement, mathematical formulation, implementation, statistical auditing, drafting, and internal review is disclosed separately.",
+  "data_availability_statement": "The complete replication package---including frozen raw trajectories, task suites, deterministic stimuli, original and predicate-isolated evaluator implementations, analysis and figure-generation scripts, and a one-command offline reproduction runner---is publicly available at \\url{https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication}.\\par\\noindent Release tag: \\texttt{v1.0-emse-submission}.",
+  "ai_usage_disclosure": "Generative AI assistants supported literature exploration, hypothesis and experimental design refinement, mathematical formulation, experimental harness implementation, statistical auditing, manuscript drafting, language editing, and internal cross-review under the author's direction and stage-gate authorization. Saved trajectories, evaluator source code, and reported numerical outputs were checked through deterministic offline reproduction. The author retains full responsibility for the scientific interpretation, data integrity, and final text.",
+  "data_availability_url": "https://github.com/waildeshouxinxiang-design/VAC-Lab-Replication",
+  "release_tag": "v1.0-emse-submission"
 }

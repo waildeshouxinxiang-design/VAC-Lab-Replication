@@ -73,6 +73,7 @@ def build() -> dict:
                  "ACR_R2_MANUSCRIPT_v0.4-RC1.pdf",
                  "ACR_R2_MANUSCRIPT_v1.0-SUBMISSION-CANDIDATE.tex",
                  "ACR_R2_MANUSCRIPT_v1.0-SUBMISSION-CANDIDATE.pdf",
+                 "Title_Page.tex", "Title_Page.pdf",
                  "references.bib", "references_v04.bib"):
         copy(ROOT/"manuscript"/name, p/"manuscript"/name)
     for folder in ("tables_v02", "tables_v04", "tables_v10",
@@ -94,10 +95,11 @@ def build() -> dict:
         +
         "From this extracted directory, run one command:\n\n"
         "    python reproduce_offline.py\n\n"
-        "Requires Python 3.11 or later and Tectonic with its LaTeX bundle cached or "
-        "installed locally. The runner uses Tectonic's --only-cached mode and does not "
-        "call model APIs. It verifies the SHA-256 inventory, replays 3,408 saved Actor "
-        "branches through both evaluators, reconstructs the six-task G3 paired "
+        "Requires Python 3.11 or later. The full Windows reproduction additionally "
+        "requires Tectonic with its LaTeX bundle cached or installed locally; "
+        "Tectonic runs in --only-cached mode. Neither path calls model APIs. "
+        "On Windows, the runner verifies the SHA-256 inventory, replays "
+        "3,408 saved Actor branches through both evaluators, reconstructs the six-task G3 paired "
         "bootstrap and 60-row semantic audit, regenerates seven vector figure pairs "
         "and eleven RC1 TeX tables, derives the preserved RC1 TeX source, and compiles "
         "its PDF using the frozen RC1 bibliography. It also regenerates the new "
@@ -110,20 +112,30 @@ def build() -> dict:
         "## Platform note on code sandbox replay\n\n"
         "Candidate Python code (C01-C06 and L2C01-L3C06) was originally evaluated "
         "on Windows 11 using native AppContainer zero-capability tokens and "
-        "suspended Job Objects (vaclab/windows_sandbox.py). The offline runner "
-        "replays saved actions and recomputes check outcomes without model API calls. "
-        "On Linux and macOS, candidate-code execution falls back to a timed "
-        "subprocess without Windows AppContainer kernel confinement. Cross-platform "
-        "reproduction has not been independently validated for this release.\n\n"
-        "License: Code is licensed under the MIT License; datasets, trajectories, "
-        "and documentation are licensed under CC-BY-4.0. Author: Lei Wan "
+        "suspended Job Objects (vaclab/windows_sandbox.py). On Linux and macOS, "
+        "python reproduce_offline.py uses the saved check vectors for deterministic "
+        "trajectory and metric reanalysis without executing model-generated code. "
+        "Do not invoke raw candidate-code re-execution on those hosts without an "
+        "OS-level sandbox or container. The non-Windows path does not reproduce "
+        "the Windows evaluator replay or PDF build.\n\n"
+        "## License scope\n\n"
+        "Original VAC-Lab source code, evaluators, and analysis scripts are MIT-licensed. "
+        "Experimental task specifications, stimuli, and summary tables/metrics are "
+        "CC-BY-4.0-licensed. Raw third-party API model responses in raw_data/runs/ "
+        "are released for academic reproducibility subject to the respective model "
+        "providers' terms of use. Manuscript files in manuscript/ remain under the "
+        "author's copyright for journal publication. See LICENSE for boundaries.\n\n"
+        "Author: Lei Wan "
         "(Department of Information Science, Nanchang University College of Science "
         "and Technology, Jiujiang, Jiangxi, China; 3946482335@qq.com).\n",
         encoding="utf-8")
     (p/"reproduce_offline.py").write_text(
         '"""Reproduce the RC1 submission from frozen records without model calls."""\n'
-        "import json\nfrom pathlib import Path\n"
-        "from vaclab.p6_submission_reproduce import verify\n"
+        "import json\nimport os\nfrom pathlib import Path\n"
+        "if os.name == 'nt':\n"
+        "    from vaclab.p6_submission_reproduce import verify\n"
+        "else:\n"
+        "    from vaclab.p6_safe_reanalysis import verify\n"
         "print(json.dumps(verify(Path(__file__).resolve().parent), "
         "ensure_ascii=False, sort_keys=True))\n",
         encoding="utf-8")
@@ -140,11 +152,13 @@ def build() -> dict:
         'title: "VAC-Lab: Replication Package for When Verifier Feedback Harms LLM-Based State Revision"\n'
         'type: software\n'
         'license: MIT\n'
+        'abstract: "Replication package with original VAC-Lab code under MIT and task specifications, stimuli, and summary tables/metrics under CC-BY-4.0. Raw third-party API model responses remain subject to provider terms; manuscript files remain under the author\'s copyright. See LICENSE for file-level scope."\n'
         'authors:\n'
         '  - family-names: ' + json.dumps(family_name) + '\n'
         '    given-names: ' + json.dumps(given_name) + '\n'
         '    affiliation: ' + json.dumps(author["affiliation"]) + '\n'
         '    email: ' + json.dumps(author["email"]) + '\n'
+        '    orcid: ' + json.dumps("https://orcid.org/" + author["orcid"]) + '\n'
         'repository-code: ' + json.dumps(repository_url) + '\n',
         encoding="utf-8")
     shutil.copy2(p/"CITATION.cff", ROOT/"CITATION.cff")
@@ -157,7 +171,8 @@ def build() -> dict:
                 or "reproduction_work" in rel.parts or "submission_work" in rel.parts):
             continue
         if rel.as_posix() in ("audit/reproduction_rc1.json",
-                              "audit/reproduction_submission.json"):
+                              "audit/reproduction_submission.json",
+                              "audit/safe_reanalysis.json"):
             continue
         data = source.read_bytes()
         if SECRET.search(data):
@@ -174,7 +189,8 @@ def build() -> dict:
             rel = source.relative_to(p)
             if ("reproduction_work" in rel.parts or "submission_work" in rel.parts
                     or rel.as_posix() in ("audit/reproduction_rc1.json",
-                                         "audit/reproduction_submission.json")):
+                                         "audit/reproduction_submission.json",
+                                         "audit/safe_reanalysis.json")):
                 continue
             archive.write(source, arcname=f"{p.name}/{rel.as_posix()}")
     with zipfile.ZipFile(ZIP) as archive:
